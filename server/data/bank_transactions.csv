@@ -1,0 +1,531 @@
+id,reference,date,amount,currency,counterparty,category,description,status
+24afb821-f8d7-4ae1-a6ff-3cd49394f86f,TXN-001000,2023-12-31T12:00:00,17471.7,USD,PayPal Holdings,ecommerce,"Payment from PayPal Holdings - ecommerce",settled
+c729b0e1-72ed-4cdb-8429-8446727df199,TXN-001001,2024-01-02T05:00:00,1117.7,USD,Adyen NV,invoice,"Payment from Adyen NV - invoice",settled
+e6740753-7984-4624-8b6e-726d74099574,TXN-001002,2024-01-13T12:00:00,31322.23,USD,Klarna AB,refund,"Payment from Klarna AB - refund",settled
+8e819601-5330-47bc-a2b2-f44350a8bd04,TXN-001003,2024-01-09T07:00:00,32285.57,USD,Braintree,marketplace,"Payment from Braintree - marketplace",settled
+d9bd189d-18f4-4cc9-9a2d-3fb3545d7340,TXN-001004,2023-12-18T01:00:00,48087.37,USD,Revolut Business,transfer,"Payment from Revolut Business - transfer",settled
+f838300c-e5ed-4e0c-b8b5-36ff0831012b,TXN-001005,2024-01-09T20:00:00,4264.73,GBP,Adyen NV,transfer,"Payment from Adyen NV - transfer",settled
+15839693-9397-4fa0-b19e-772333af6fea,TXN-001006,2024-01-13T10:00:00,26611.37,EUR,Mollie BV,subscription,"Payment from Mollie BV - subscription",settled
+ad6972bd-3682-4c53-bd24-cea563821b16,TXN-001007,2023-12-24T19:00:00,18174.57,GBP,Stripe Inc,ecommerce,"Payment from Stripe Inc - ecommerce",settled
+250b1144-56f9-4f49-adbc-2b957c04d1be,TXN-001008,2023-12-28T03:00:00,28359.06,EUR,Worldpay Ltd,subscription,"Payment from Worldpay Ltd - subscription",settled
+dc685110-f4ad-4010-bf0a-e95020480f00,TXN-001009,2024-01-10T11:00:00,3463.39,EUR,Worldpay Ltd,marketplace,"Payment from Worldpay Ltd - marketplace",pending
+6665d03b-e9de-4303-aa7d-f1cb95ede494,TXN-001010,2023-12-23T09:00:00,39749.88,USD,Checkout.com,invoice,"Payment from Checkout.com - invoice",settled
+f7bc656e-e94a-4caf-8bc7-735fbf798df1,TXN-001011,2023-12-28T06:00:00,45555.56,GBP,Checkout.com,subscription,"Payment from Checkout.com - subscription",settled
+0b928034-0ff2-497e-a5e2-f8fb100f9af2,TXN-001012,2023-12-22T15:00:00,8769.46,USD,PayPal Holdings,transfer,"Payment from PayPal Holdings - transfer",settled
+3e7f484e-0214-4fdd-8151-f86f0cdba663,TXN-001013,2024-01-02T02:00:00,6322.87,USD,Klarna AB,invoice,"Payment from Klarna AB - invoice",settled
+59d8901c-5529-48b2-99e9-6919c774e630,TXN-001014,2024-01-11T12:00:00,10768.66,EUR,Adyen NV,subscription,"Payment from Adyen NV - subscription",settled
+8d00feb1-f61b-4341-8c30-963ec9918f3d,TXN-001015,2023-12-20T10:00:00,44176.71,EUR,Mollie BV,marketplace,"Payment from Mollie BV - marketplace",settled
+c103e2fe-e003-4779-9136-aca55cd41758,TXN-001016,2023-12-17T20:00:00,2727.01,EUR,Wise Payments,subscription,"Payment from Wise Payments - subscription",pending
+1f96b2cb-ef76-40b0-a30f-59249f1001db,TXN-001017,2023-12-21T06:00:00,20385.01,EUR,PayPal Holdings,invoice,"Payment from PayPal Holdings - invoice",settled
+daed4090-0aca-4985-8f78-48624bdfe850,TXN-001018,2024-01-12T23:00:00,39441.28,EUR,Braintree,transfer,"Payment from Braintree - transfer",settled
+d4b125b7-2ba2-42ff-a525-b46a7cad39dd,TXN-001019,2023-12-20T03:00:00,45374.87,USD,Klarna AB,refund,"Payment from Klarna AB - refund",settled
+00539aed-3452-4726-90f8-9a6c6c7050a1,TXN-001020,2024-01-06T18:00:00,26680.86,USD,Klarna AB,transfer,"Payment from Klarna AB - transfer",settled
+628b82d4-0cb9-42f2-b45f-2636a9835dfe,TXN-001021,2024-01-07T22:00:00,9094.39,EUR,Square Payments,subscription,"Payment from Square Payments - subscription",settled
+ad7ccab9-743f-431c-9d8e-76ebcaf8c1d3,TXN-001022,2023-12-17T12:00:00,38072.55,USD,Square Payments,refund,"Payment from Square Payments - refund",settled
+51cfd1b5-68e1-4d18-a430-4faa27f6dd10,TXN-001023,2024-01-15T06:00:00,22588.91,EUR,Klarna AB,subscription,"Payment from Klarna AB - subscription",settled
+7ac78b04-6711-4aec-b99d-d5ffc7e9abb3,TXN-001024,2023-12-20T01:00:00,16805.31,EUR,Klarna AB,invoice,"Payment from Klarna AB - invoice",settled
+473cae7e-7145-4294-ab6e-5dbab9fa34af,TXN-001025,2023-12-17T04:00:00,12871.42,EUR,Worldpay Ltd,ecommerce,"Payment from Worldpay Ltd - ecommerce",settled
+77197f73-a166-4b96-877c-7b75e09207c9,TXN-001026,2023-12-18T18:00:00,4423.75,EUR,Mollie BV,refund,"Payment from Mollie BV - refund",settled
+0486e270-7a6b-4159-8704-bc8697d036b3,TXN-001027,2024-01-01T08:00:00,884.89,EUR,Checkout.com,marketplace,"Payment from Checkout.com - marketplace",settled
+a7f0a320-40ae-46df-8a80-c497d3c97797,TXN-001028,2024-01-07T17:00:00,48801.17,USD,Klarna AB,subscription,"Payment from Klarna AB - subscription",settled
+43c66b73-b7e0-4307-a4f1-12bec14f1896,TXN-001029,2024-01-15T15:00:00,27936.67,USD,TransferWise,marketplace,"Payment from TransferWise - marketplace",settled
+b6920ad4-d7aa-4eda-9e29-4c4d8aa76ddb,TXN-001030,2024-01-03T08:00:00,47664.26,USD,Square Payments,marketplace,"Payment from Square Payments - marketplace",settled
+4c18a010-acb5-4e49-a3ab-890650cd34b4,TXN-001031,2023-12-26T18:00:00,46139.63,USD,Braintree,subscription,"Payment from Braintree - subscription",settled
+f041880f-e5f9-4cba-81a3-f3bce5343993,TXN-001032,2023-12-26T09:00:00,15927.03,GBP,PayPal Holdings,refund,"Payment from PayPal Holdings - refund",settled
+1d16ef8b-2387-48c4-b067-55e887108fed,TXN-001033,2024-01-03T21:00:00,36442.9,GBP,Adyen NV,refund,"Payment from Adyen NV - refund",settled
+1ea62ad2-fd07-4ded-8457-73844539800a,TXN-001034,2024-01-01T02:00:00,18311.24,EUR,Braintree,subscription,"Payment from Braintree - subscription",settled
+efd78fbd-95c2-4fcd-a845-e261f2bc8c0f,TXN-001035,2023-12-24T17:00:00,14680.58,USD,Stripe Inc,subscription,"Payment from Stripe Inc - subscription",settled
+4b58dc51-67bc-40df-ac8f-ab94bb1150d0,TXN-001036,2023-12-23T05:00:00,39894.84,USD,Klarna AB,transfer,"Payment from Klarna AB - transfer",settled
+e655e32e-6265-46b6-bf6f-45bbbdce2716,TXN-001037,2023-12-22T21:00:00,36793.68,EUR,Wise Payments,ecommerce,"Payment from Wise Payments - ecommerce",settled
+f1b78629-6db5-48d6-b4ec-b824055a866d,TXN-001038,2023-12-26T00:00:00,17745.92,USD,PayPal Holdings,marketplace,"Payment from PayPal Holdings - marketplace",settled
+513105b9-92d5-4a98-b9e8-255b71e00d24,TXN-001039,2023-12-25T12:00:00,7136.69,GBP,Wise Payments,invoice,"Payment from Wise Payments - invoice",settled
+14ad085d-f424-4689-bbf8-85683b9556a6,TXN-001040,2024-01-09T21:00:00,14146.62,EUR,Wise Payments,marketplace,"Payment from Wise Payments - marketplace",settled
+7d6722d8-ee5d-451e-aa24-70497465b1af,TXN-001041,2023-12-31T09:00:00,24440.65,GBP,Mollie BV,invoice,"Payment from Mollie BV - invoice",pending
+2afbc0ba-20c1-4fb0-8d07-b9fb13f6aae8,TXN-001042,2023-12-18T15:00:00,42060.08,GBP,Klarna AB,refund,"Payment from Klarna AB - refund",settled
+1e2dd334-b421-47ca-87de-bbac02294a92,TXN-001043,2023-12-21T04:00:00,32639.58,EUR,Worldpay Ltd,invoice,"Payment from Worldpay Ltd - invoice",settled
+6cb9e0ac-1705-478c-8ee4-2623073f4336,TXN-001044,2024-01-12T14:00:00,20767.25,GBP,Checkout.com,refund,"Payment from Checkout.com - refund",settled
+2acf059a-d3e0-4ddc-87d0-f91c3ea17f81,TXN-001045,2024-01-02T01:00:00,40381.69,USD,Klarna AB,invoice,"Payment from Klarna AB - invoice",settled
+337738a6-3ca4-4e66-83ab-f3e062329cc0,TXN-001046,2024-01-10T13:00:00,26159.4,GBP,TransferWise,subscription,"Payment from TransferWise - subscription",settled
+0ce82e01-2108-4d0f-b346-6ff8096e6f51,TXN-001047,2024-01-01T07:00:00,38707.14,USD,Adyen NV,marketplace,"Payment from Adyen NV - marketplace",settled
+ef54401a-41ec-4dad-9867-25b519df2bd2,TXN-001048,2024-01-04T15:00:00,32495.96,GBP,Klarna AB,transfer,"Payment from Klarna AB - transfer",settled
+5a179110-19b4-4978-aa63-c61ad266268c,TXN-001049,2024-01-14T11:00:00,22745.95,GBP,Revolut Business,transfer,"Payment from Revolut Business - transfer",settled
+aba3e800-6400-43e3-b8a8-ef1ba85b6fd7,TXN-001050,2023-12-19T03:00:00,16432.15,GBP,PayPal Holdings,marketplace,"Payment from PayPal Holdings - marketplace",settled
+f1692750-0fa2-4a61-bfbe-6cf4ec57d6f0,TXN-001051,2024-01-02T19:00:00,36703.46,EUR,Braintree,ecommerce,"Payment from Braintree - ecommerce",settled
+58dedc3d-4d61-48fc-8a8f-ea628cb865f2,TXN-001052,2023-12-25T17:00:00,20771.88,EUR,Wise Payments,transfer,"Payment from Wise Payments - transfer",settled
+d83bebe2-a7f3-474c-8f5d-25f583c6f920,TXN-001053,2024-01-04T04:00:00,5452.16,GBP,Wise Payments,marketplace,"Payment from Wise Payments - marketplace",pending
+3aa07440-3e2b-43ef-b7f8-702e412b8fa8,TXN-001054,2023-12-18T22:00:00,47180.02,EUR,Braintree,marketplace,"Payment from Braintree - marketplace",settled
+533ae839-ade3-47e1-a680-d646afbbfff7,TXN-001055,2023-12-26T12:00:00,40339.99,GBP,Worldpay Ltd,transfer,"Payment from Worldpay Ltd - transfer",settled
+90bf3a29-44b8-4809-8b07-adbda4a92ea8,TXN-001056,2024-01-08T04:00:00,28526.02,USD,Checkout.com,subscription,"Payment from Checkout.com - subscription",settled
+18661279-5de3-4d06-b6e8-8fb93bab47c2,TXN-001057,2024-01-15T19:00:00,10409.94,GBP,Klarna AB,refund,"Payment from Klarna AB - refund",settled
+b997801a-9c92-47da-873f-53a088288b68,TXN-001058,2024-01-05T18:00:00,10967.59,USD,TransferWise,transfer,"Payment from TransferWise - transfer",settled
+f1897901-367a-4e3c-bb9b-14ddb8c7ff0e,TXN-001059,2023-12-25T14:00:00,21917.43,EUR,Mollie BV,ecommerce,"Payment from Mollie BV - ecommerce",settled
+590899f6-220a-4016-853d-6294f2f2f3a1,TXN-001060,2023-12-25T03:00:00,5562.29,GBP,Revolut Business,subscription,"Payment from Revolut Business - subscription",settled
+daa6cc98-0bc2-4ac9-9a2e-afe5b67893cd,TXN-001061,2024-01-15T07:00:00,18751.74,USD,Revolut Business,ecommerce,"Payment from Revolut Business - ecommerce",settled
+fc3ff41d-2a6d-4200-b3a2-2ed79451789b,TXN-001062,2024-01-03T23:00:00,47074.31,GBP,Braintree,invoice,"Payment from Braintree - invoice",settled
+9a3073cb-5227-4b3c-a5a5-ef626d8159f7,TXN-001063,2024-01-15T01:00:00,16222.89,EUR,Adyen NV,invoice,"Payment from Adyen NV - invoice",settled
+10a93004-5274-45ba-b86e-299c90adb25f,TXN-001064,2024-01-12T01:00:00,26535.93,GBP,Mollie BV,transfer,"Payment from Mollie BV - transfer",settled
+3323072c-1d8f-47ab-89a5-339eabe3d0d3,TXN-001065,2023-12-19T02:00:00,24155.45,GBP,Klarna AB,marketplace,"Payment from Klarna AB - marketplace",pending
+c552e67a-3983-43a3-ab70-9d02228dd0b0,TXN-001066,2023-12-25T10:00:00,33297.8,GBP,Adyen NV,subscription,"Payment from Adyen NV - subscription",settled
+8c31e076-e76e-46fd-a7b0-b3d49fb794dd,TXN-001067,2024-01-06T10:00:00,48135.94,EUR,Adyen NV,ecommerce,"Payment from Adyen NV - ecommerce",settled
+ea575e67-71ac-4df7-8e77-843e87ce8a0b,TXN-001068,2023-12-22T23:00:00,6003.25,USD,Adyen NV,ecommerce,"Payment from Adyen NV - ecommerce",settled
+e451269d-bf1d-4d89-98f3-58c174d4943a,TXN-001069,2024-01-05T18:00:00,1424.96,GBP,Revolut Business,invoice,"Payment from Revolut Business - invoice",settled
+80dc2d3b-e278-4e74-abb8-7bb5dc3021ea,TXN-001070,2023-12-23T12:00:00,49567.93,EUR,Braintree,invoice,"Payment from Braintree - invoice",settled
+fed8778e-b07d-44f8-b182-8641e9557abe,TXN-001071,2023-12-19T22:00:00,9592.63,GBP,Stripe Inc,ecommerce,"Payment from Stripe Inc - ecommerce",settled
+b2d05419-b5d8-490a-9031-354d3943b85b,TXN-001072,2023-12-30T01:00:00,43670.76,GBP,Worldpay Ltd,subscription,"Payment from Worldpay Ltd - subscription",settled
+11f4e662-556d-446e-9c99-d5c95a30581f,TXN-001073,2023-12-29T15:00:00,36322.32,EUR,Square Payments,ecommerce,"Payment from Square Payments - ecommerce",settled
+c0ea5822-d610-4896-83c5-77c29d57a9ce,TXN-001074,2023-12-23T19:00:00,39634.25,EUR,Wise Payments,ecommerce,"Payment from Wise Payments - ecommerce",settled
+12ccb2ac-e8bb-4a52-a263-d06c475e327c,TXN-001075,2024-01-05T19:00:00,5137.16,USD,Square Payments,invoice,"Payment from Square Payments - invoice",settled
+566fe821-372d-44c7-a7b6-542a23757470,TXN-001076,2023-12-22T09:00:00,45482.28,GBP,Klarna AB,marketplace,"Payment from Klarna AB - marketplace",settled
+39165d6b-f76a-4343-b099-56a4ecd33ea7,TXN-001077,2024-01-12T17:00:00,16519.95,EUR,TransferWise,marketplace,"Payment from TransferWise - marketplace",settled
+e5f5814c-6844-4477-8fb9-15bbc6a4bf2e,TXN-001078,2023-12-17T19:00:00,42157.21,USD,PayPal Holdings,marketplace,"Payment from PayPal Holdings - marketplace",settled
+4e7b4eba-1c6e-4635-b996-a1edf7ee4b71,TXN-001079,2024-01-03T00:00:00,35671.21,EUR,PayPal Holdings,subscription,"Payment from PayPal Holdings - subscription",settled
+d7fd7ee6-ff93-400d-9301-9041767cda2f,TXN-001080,2023-12-29T20:00:00,27994.73,EUR,Worldpay Ltd,marketplace,"Payment from Worldpay Ltd - marketplace",pending
+e852f112-affd-4485-9a12-35fd4e7664f2,TXN-001081,2023-12-27T05:00:00,3314.86,USD,Revolut Business,subscription,"Payment from Revolut Business - subscription",settled
+af5e3381-bdc8-4ac4-a53f-c9bc33a02289,TXN-001082,2024-01-03T13:00:00,26744.65,USD,Klarna AB,ecommerce,"Payment from Klarna AB - ecommerce",pending
+58adf148-9d2a-4ffb-be16-21191a86749d,TXN-001083,2024-01-03T00:00:00,27798.79,USD,Revolut Business,ecommerce,"Payment from Revolut Business - ecommerce",settled
+3b314a12-bcc3-4a15-8e88-852b8d3a1e1a,TXN-001084,2024-01-03T03:00:00,7798.85,EUR,Mollie BV,ecommerce,"Payment from Mollie BV - ecommerce",settled
+514a94f9-cc8d-462d-962d-540dc2e1f178,TXN-001085,2023-12-24T08:00:00,26992.31,EUR,Square Payments,ecommerce,"Payment from Square Payments - ecommerce",settled
+d442271d-13a0-43f0-9b2e-65b647a04e9a,TXN-001086,2023-12-19T13:00:00,39821.61,EUR,Square Payments,refund,"Payment from Square Payments - refund",settled
+6d022965-8854-461a-917c-46e7095160cb,TXN-001087,2024-01-10T13:00:00,27781.73,USD,TransferWise,ecommerce,"Payment from TransferWise - ecommerce",settled
+3661e34c-0263-408c-b1c1-1f671386975e,TXN-001088,2024-01-12T09:00:00,45718.84,USD,Checkout.com,invoice,"Payment from Checkout.com - invoice",settled
+60516093-7b8e-4ef9-8100-06f9edce16e8,TXN-001089,2023-12-27T12:00:00,20.12,USD,PayPal Holdings,refund,"Payment from PayPal Holdings - refund",pending
+219629ce-6609-487c-b788-693c9b4c8ecf,TXN-001090,2024-01-10T22:00:00,41151.74,GBP,Wise Payments,marketplace,"Payment from Wise Payments - marketplace",pending
+fd5d9f29-6880-4c11-922a-8c2e570e0c81,TXN-001091,2024-01-01T22:00:00,9911.57,GBP,Braintree,invoice,"Payment from Braintree - invoice",settled
+05f8580d-48ab-48be-96f8-7d19afb5face,TXN-001092,2024-01-09T05:00:00,37331.32,GBP,Checkout.com,refund,"Payment from Checkout.com - refund",settled
+9b848be7-042f-4594-bcb0-a89571ac1319,TXN-001093,2024-01-04T16:00:00,13178.78,EUR,Worldpay Ltd,transfer,"Payment from Worldpay Ltd - transfer",settled
+2c24082c-222a-4b52-83c5-6a22138be98f,TXN-001094,2024-01-07T21:00:00,28073.11,EUR,Square Payments,invoice,"Payment from Square Payments - invoice",settled
+bd596a9c-ad7c-4f3f-b139-c642553b8f88,TXN-001095,2024-01-05T13:00:00,28075.64,GBP,Mollie BV,transfer,"Payment from Mollie BV - transfer",settled
+6b032acf-3af5-42cb-a6e9-7e2e85611b60,TXN-001096,2024-01-09T11:00:00,42749.5,EUR,Stripe Inc,marketplace,"Payment from Stripe Inc - marketplace",settled
+5638b7d7-a501-4e6f-941e-e455ae0b9c71,TXN-001097,2024-01-04T15:00:00,12088.9,USD,Mollie BV,transfer,"Payment from Mollie BV - transfer",settled
+f257571f-2f12-444d-93cf-e38bcf8ca09a,TXN-001098,2024-01-02T16:00:00,41204.95,GBP,Wise Payments,subscription,"Payment from Wise Payments - subscription",settled
+d4fa9b31-5ae2-4b02-bc74-75c85859ad07,TXN-001099,2023-12-17T05:00:00,42548.18,EUR,PayPal Holdings,transfer,"Payment from PayPal Holdings - transfer",settled
+a5da67b3-e891-4330-90ba-905014ee08e1,TXN-001100,2024-01-03T17:00:00,16012.77,EUR,TransferWise,marketplace,"Payment from TransferWise - marketplace",settled
+a3300b10-0fcd-4816-8ade-cb3a30db55f5,TXN-001101,2024-01-03T16:00:00,465.9,EUR,Braintree,marketplace,"Payment from Braintree - marketplace",settled
+cba8bb30-3f3d-4af8-877d-1d5dcf74deb3,TXN-001102,2023-12-28T18:00:00,25420.62,GBP,Worldpay Ltd,ecommerce,"Payment from Worldpay Ltd - ecommerce",settled
+ccc9888a-82dd-4c8a-84fc-ec504061582f,TXN-001103,2023-12-27T05:00:00,47034.19,GBP,Square Payments,invoice,"Payment from Square Payments - invoice",settled
+df633f11-583a-481f-973b-8c54cda168c9,TXN-001104,2024-01-12T11:00:00,16756.05,GBP,Checkout.com,transfer,"Payment from Checkout.com - transfer",settled
+6382d62e-35ed-4b73-bba5-07d79ed53280,TXN-001105,2024-01-04T00:00:00,6793.98,USD,Checkout.com,transfer,"Payment from Checkout.com - transfer",settled
+2cb043f9-bf27-4479-9704-83b3dfd0341b,TXN-001106,2023-12-27T04:00:00,37022.61,USD,Adyen NV,invoice,"Payment from Adyen NV - invoice",settled
+bdea131b-8715-4166-b648-7bb73b928d02,TXN-001107,2023-12-19T23:00:00,48328.56,USD,Square Payments,ecommerce,"Payment from Square Payments - ecommerce",settled
+cf54d980-25d5-4db8-92a0-544568801d68,TXN-001108,2023-12-22T08:00:00,47931.69,GBP,TransferWise,invoice,"Payment from TransferWise - invoice",settled
+a9a0ad53-20be-448e-908f-079091e38793,TXN-001109,2024-01-11T08:00:00,47753.23,USD,Mollie BV,invoice,"Payment from Mollie BV - invoice",settled
+9268f7b6-6264-4c7e-a34a-e464ad0799ef,TXN-001110,2024-01-12T23:00:00,36223.48,USD,Revolut Business,marketplace,"Payment from Revolut Business - marketplace",settled
+9d429409-bcb0-4b17-818d-1bba6f6ea6d3,TXN-001111,2024-01-06T01:00:00,23827.13,EUR,Revolut Business,transfer,"Payment from Revolut Business - transfer",settled
+1a1255ec-916d-4239-bede-3f743b796e5d,TXN-001112,2023-12-23T10:00:00,9498.63,USD,Mollie BV,invoice,"Payment from Mollie BV - invoice",settled
+3411e6d0-cc24-4190-a303-956bf830551b,TXN-001113,2024-01-12T23:00:00,42730.69,EUR,Wise Payments,ecommerce,"Payment from Wise Payments - ecommerce",settled
+a826b016-880e-4a0b-90a3-3e788f30a7d2,TXN-001114,2024-01-04T03:00:00,11153.38,GBP,Square Payments,ecommerce,"Payment from Square Payments - ecommerce",settled
+c97ec52b-38e1-4c58-825e-3b74e5a12ffc,TXN-001115,2024-01-01T10:00:00,16731.56,EUR,Adyen NV,subscription,"Payment from Adyen NV - subscription",settled
+6c5b7ce6-7c8e-4325-9db5-0c8c3af3e544,TXN-001116,2024-01-13T08:00:00,41950.1,EUR,Square Payments,ecommerce,"Payment from Square Payments - ecommerce",settled
+20b2badd-0cdf-4303-8b51-ffb90bdd2517,TXN-001117,2024-01-02T11:00:00,16525.24,EUR,TransferWise,marketplace,"Payment from TransferWise - marketplace",settled
+faf44a63-9f30-4402-ba45-b343901b9a7f,TXN-001118,2024-01-09T08:00:00,41985.04,EUR,Square Payments,refund,"Payment from Square Payments - refund",settled
+505ddf3e-b737-4be0-b255-792e53faf4f4,TXN-001119,2023-12-19T02:00:00,31092.17,EUR,Klarna AB,invoice,"Payment from Klarna AB - invoice",settled
+323ba304-5905-4e6f-bc6e-c78b5e1c709c,TXN-001120,2023-12-17T13:00:00,16062.43,USD,Mollie BV,transfer,"Payment from Mollie BV - transfer",settled
+9c54bb72-264d-42a2-82d8-7927508f9ac5,TXN-001121,2023-12-30T22:00:00,30575.9,GBP,Square Payments,ecommerce,"Payment from Square Payments - ecommerce",settled
+3bad80a2-fca3-479b-bc04-dde347b92c9d,TXN-001122,2024-01-12T11:00:00,8262.37,USD,Revolut Business,marketplace,"Payment from Revolut Business - marketplace",settled
+509e7588-3329-45c9-9825-4cc4f863cf83,TXN-001123,2024-01-14T18:00:00,17995.06,GBP,Checkout.com,subscription,"Payment from Checkout.com - subscription",settled
+d0d298e3-7db0-48e8-b5e4-ab35870b9b45,TXN-001124,2023-12-27T23:00:00,13360.62,EUR,Wise Payments,refund,"Payment from Wise Payments - refund",settled
+2539dfe3-f72a-457c-9d9e-f6246a259cd2,TXN-001125,2024-01-10T05:00:00,8829.14,USD,TransferWise,transfer,"Payment from TransferWise - transfer",settled
+f0d94b5f-38ab-4108-ad74-101cfcea5ab2,TXN-001126,2023-12-24T07:00:00,2659.97,EUR,PayPal Holdings,ecommerce,"Payment from PayPal Holdings - ecommerce",pending
+595f25c3-2b88-4a41-a58b-680b463d1554,TXN-001127,2023-12-29T22:00:00,24881.27,USD,Worldpay Ltd,ecommerce,"Payment from Worldpay Ltd - ecommerce",settled
+a2f0f5d3-9efe-406f-a2b5-2c3cf7ce2a9c,TXN-001128,2023-12-28T09:00:00,2098.5,EUR,Adyen NV,refund,"Payment from Adyen NV - refund",pending
+72fd5c86-d648-4ec5-b71a-7b84471c078b,TXN-001129,2024-01-07T15:00:00,20182.01,USD,Braintree,refund,"Payment from Braintree - refund",pending
+21efbe01-f5f3-479c-82bf-7cbf379f499f,TXN-001130,2024-01-02T13:00:00,48891.27,EUR,TransferWise,ecommerce,"Payment from TransferWise - ecommerce",settled
+5560e83f-4bd7-4440-a61c-d301537a9d59,TXN-001131,2024-01-09T22:00:00,20319.8,USD,Revolut Business,ecommerce,"Payment from Revolut Business - ecommerce",settled
+a53ef6bb-857a-47c0-93ac-4f0749454376,TXN-001132,2023-12-22T23:00:00,37992.51,USD,Stripe Inc,transfer,"Payment from Stripe Inc - transfer",settled
+8372b2e1-10b5-4276-b7f0-ed1357337a03,TXN-001133,2023-12-22T11:00:00,6452.79,USD,Stripe Inc,ecommerce,"Payment from Stripe Inc - ecommerce",settled
+50b44751-006b-420e-9794-d29952eb4555,TXN-001134,2024-01-02T00:00:00,9226.66,USD,Braintree,marketplace,"Payment from Braintree - marketplace",settled
+ce73c511-031d-45d1-ba44-3d905b91a560,TXN-001135,2023-12-23T06:00:00,11243.1,EUR,Checkout.com,marketplace,"Payment from Checkout.com - marketplace",settled
+3a74fefb-1001-4341-8fda-ac8ba214d991,TXN-001136,2024-01-10T10:00:00,45865.53,EUR,Square Payments,marketplace,"Payment from Square Payments - marketplace",settled
+7aad4ba5-aad1-4f4b-a261-fba1222fda7a,TXN-001137,2023-12-26T13:00:00,37470.49,GBP,Revolut Business,invoice,"Payment from Revolut Business - invoice",settled
+f16c4600-b459-46e7-b888-433e0a177944,TXN-001138,2024-01-02T03:00:00,38405.81,USD,Braintree,transfer,"Payment from Braintree - transfer",settled
+73f7ef93-28ca-45d3-ba9d-7670719ce5ae,TXN-001139,2024-01-04T18:00:00,13147.78,GBP,Revolut Business,marketplace,"Payment from Revolut Business - marketplace",settled
+6e2bca92-058e-485a-9029-aaa5ceed96cf,TXN-001140,2024-01-14T09:00:00,19240.72,GBP,Revolut Business,invoice,"Payment from Revolut Business - invoice",settled
+372931e1-b79c-40e5-a5bc-d55216c52b46,TXN-001141,2023-12-29T09:00:00,31669.75,EUR,Mollie BV,subscription,"Payment from Mollie BV - subscription",settled
+a4e2585b-0da9-4be4-abab-7516488777e8,TXN-001142,2023-12-26T20:00:00,48466.01,GBP,Adyen NV,refund,"Payment from Adyen NV - refund",pending
+7dfd2ed9-1282-484a-8f7c-b29380b0f3bf,TXN-001143,2024-01-10T21:00:00,17938.04,USD,Braintree,subscription,"Payment from Braintree - subscription",settled
+e342a103-9205-4929-a9c4-a1df0fc79987,TXN-001144,2024-01-06T21:00:00,6691.37,USD,TransferWise,invoice,"Payment from TransferWise - invoice",settled
+1a2b64a2-553e-4975-b138-ac5de69d0d2c,TXN-001145,2023-12-19T01:00:00,24056.23,USD,PayPal Holdings,transfer,"Payment from PayPal Holdings - transfer",settled
+9fe585d4-0780-4a57-a35a-f14db2f74462,TXN-001146,2024-01-07T06:00:00,36514.01,USD,Klarna AB,ecommerce,"Payment from Klarna AB - ecommerce",settled
+221e1a69-2c22-4361-8844-7204b70b5f8c,TXN-001147,2023-12-19T18:00:00,1001.72,USD,Mollie BV,invoice,"Payment from Mollie BV - invoice",settled
+013e8aab-e351-44f0-b6bc-dfbb6de9d733,TXN-001148,2024-01-02T10:00:00,28895.54,USD,Klarna AB,ecommerce,"Payment from Klarna AB - ecommerce",pending
+418c3fff-fc39-4bdf-8902-df8805d7caee,TXN-001149,2023-12-25T20:00:00,1559.88,EUR,Wise Payments,subscription,"Payment from Wise Payments - subscription",settled
+15485b7d-ec03-41a2-a631-5eb43727a000,TXN-001150,2023-12-25T10:00:00,40789.81,EUR,Mollie BV,invoice,"Payment from Mollie BV - invoice",settled
+b8b5ed60-a263-477b-8e92-2098fa3a9e11,TXN-001151,2023-12-23T13:00:00,3391.01,USD,Checkout.com,subscription,"Payment from Checkout.com - subscription",settled
+e22aeb03-94e2-4a00-859f-88e9282f6db0,TXN-001152,2024-01-14T03:00:00,7502.73,EUR,Mollie BV,ecommerce,"Payment from Mollie BV - ecommerce",settled
+d3b63d7d-6741-420d-97e3-a399299e6676,TXN-001153,2024-01-04T22:00:00,34815.51,USD,Mollie BV,refund,"Payment from Mollie BV - refund",settled
+85780e52-2ba9-4ff3-a4c3-137bbbbea8a9,TXN-001154,2024-01-05T04:00:00,12555.48,GBP,TransferWise,subscription,"Payment from TransferWise - subscription",settled
+0d85a7fd-d8b4-4fa5-9928-384b0c595be4,TXN-001155,2024-01-09T17:00:00,8470.41,USD,PayPal Holdings,subscription,"Payment from PayPal Holdings - subscription",settled
+99e20287-1dcd-4c4e-b48e-8beb0d5ad090,TXN-001156,2023-12-29T23:00:00,17643,EUR,Stripe Inc,marketplace,"Payment from Stripe Inc - marketplace",settled
+00b19fd4-322a-4c32-af4b-85998ea8f714,TXN-001157,2023-12-18T23:00:00,30650.2,USD,Checkout.com,transfer,"Payment from Checkout.com - transfer",settled
+8c29d9a2-11b7-43ff-b52a-f5556f8062a7,TXN-001158,2024-01-09T05:00:00,35024.18,EUR,Adyen NV,refund,"Payment from Adyen NV - refund",settled
+451407a7-2318-4b13-8c25-7b3a4635f5ac,TXN-001159,2023-12-18T15:00:00,37012.93,USD,Wise Payments,ecommerce,"Payment from Wise Payments - ecommerce",settled
+af27a37f-780c-4863-a4ff-eeb80b9e81f2,TXN-001160,2024-01-05T17:00:00,33786.79,GBP,PayPal Holdings,ecommerce,"Payment from PayPal Holdings - ecommerce",settled
+4ba132d4-761a-4f06-b090-c6578d139af1,TXN-001161,2024-01-15T20:00:00,10304.48,USD,Adyen NV,marketplace,"Payment from Adyen NV - marketplace",settled
+67e5417c-ba61-4b91-9bed-e29ca96a28c4,TXN-001162,2023-12-18T02:00:00,12616.5,USD,Revolut Business,ecommerce,"Payment from Revolut Business - ecommerce",settled
+63ae6a1f-6586-4670-87d6-53e9e4566bd0,TXN-001163,2023-12-31T00:00:00,49747.42,GBP,Revolut Business,marketplace,"Payment from Revolut Business - marketplace",settled
+4dc957dd-b5ef-4292-82d7-7ae51c935541,TXN-001164,2024-01-06T20:00:00,16416.12,GBP,Adyen NV,marketplace,"Payment from Adyen NV - marketplace",settled
+e9bb04da-4131-4c2b-a8d3-bfc33cba4e15,TXN-001165,2023-12-31T00:00:00,28687.94,USD,Revolut Business,transfer,"Payment from Revolut Business - transfer",settled
+cad59458-7b1b-4b5f-bae2-57e4c9e77fc5,TXN-001166,2024-01-02T17:00:00,85.32,GBP,Worldpay Ltd,subscription,"Payment from Worldpay Ltd - subscription",settled
+c2efc24c-108a-4970-9dd4-e53828d6cfc2,TXN-001167,2023-12-31T20:00:00,43542.88,EUR,Klarna AB,subscription,"Payment from Klarna AB - subscription",pending
+97e18e9d-3a50-4704-a201-a0322b4a7da5,TXN-001168,2024-01-02T20:00:00,18005.13,USD,Mollie BV,transfer,"Payment from Mollie BV - transfer",settled
+df29f6f3-82e4-4554-9e74-e002bb2f016f,TXN-001169,2024-01-07T17:00:00,26791.94,USD,Braintree,marketplace,"Payment from Braintree - marketplace",settled
+28e1ad06-667e-49ab-8ebe-5b398efcac14,TXN-001170,2024-01-08T12:00:00,29883.23,EUR,Klarna AB,invoice,"Payment from Klarna AB - invoice",settled
+6d8f6239-fce0-4fa5-84eb-7a31c84ed92c,TXN-001171,2023-12-22T21:00:00,12624.52,GBP,Revolut Business,transfer,"Payment from Revolut Business - transfer",settled
+4ef4bffe-9f36-4d6b-afd1-5047676124b4,TXN-001172,2023-12-21T22:00:00,24003.23,GBP,Worldpay Ltd,marketplace,"Payment from Worldpay Ltd - marketplace",settled
+cff86a0a-c757-4dad-a5fe-dd74956e138a,TXN-001173,2023-12-31T03:00:00,6096.84,EUR,Checkout.com,marketplace,"Payment from Checkout.com - marketplace",settled
+501b79d0-df0a-4ce6-ac26-005bfbf3f431,TXN-001174,2024-01-11T13:00:00,9473.29,EUR,PayPal Holdings,transfer,"Payment from PayPal Holdings - transfer",settled
+23c34d7e-e1c8-46bf-af3d-93dd4171a09b,TXN-001175,2024-01-10T12:00:00,36933.97,GBP,Square Payments,refund,"Payment from Square Payments - refund",settled
+c39c58d4-2da6-4402-8f16-3395fdce763d,TXN-001176,2023-12-27T04:00:00,15433.25,EUR,TransferWise,invoice,"Payment from TransferWise - invoice",settled
+79a8d80d-255a-484c-8f35-1cf52180fade,TXN-001177,2023-12-30T07:00:00,38630.83,USD,Worldpay Ltd,ecommerce,"Payment from Worldpay Ltd - ecommerce",settled
+cc5cff99-e9b4-433d-8ada-86d5ae8bc83c,TXN-001178,2024-01-01T01:00:00,28843.46,USD,Mollie BV,subscription,"Payment from Mollie BV - subscription",settled
+2936961e-8ee5-4479-9fa9-9c7bc0215175,TXN-001179,2023-12-24T18:00:00,8825.39,EUR,Wise Payments,transfer,"Payment from Wise Payments - transfer",settled
+a90f0371-5401-4226-9dda-a95ffa5ba6ff,TXN-001180,2024-01-02T22:00:00,17016.47,GBP,Checkout.com,transfer,"Payment from Checkout.com - transfer",settled
+d1ab9f54-84d8-439a-a469-55e7ccf39430,TXN-001181,2023-12-26T13:00:00,11673.91,GBP,Adyen NV,transfer,"Payment from Adyen NV - transfer",settled
+11416889-e7d9-4183-9cfa-67013e1002ce,TXN-001182,2024-01-14T09:00:00,46306.67,USD,Wise Payments,ecommerce,"Payment from Wise Payments - ecommerce",settled
+9d18484f-d828-43b8-ac45-53dc6520e004,TXN-001183,2024-01-03T03:00:00,40053.07,GBP,TransferWise,transfer,"Payment from TransferWise - transfer",settled
+ea5a1769-ee5f-4c50-a20a-58cbb545fc20,TXN-001184,2023-12-25T02:00:00,36037.42,GBP,Klarna AB,subscription,"Payment from Klarna AB - subscription",settled
+7957bd18-55b0-4b30-929c-a496cddcc3a4,TXN-001185,2024-01-13T11:00:00,35216.95,GBP,Revolut Business,marketplace,"Payment from Revolut Business - marketplace",settled
+e65a0d5d-c8c6-4a7b-aabb-646cc98a0f66,TXN-001186,2023-12-21T23:00:00,29422.59,EUR,Worldpay Ltd,invoice,"Payment from Worldpay Ltd - invoice",settled
+b74407a6-1fe2-424c-98b4-b43e04a53090,TXN-001187,2024-01-01T17:00:00,11192.95,GBP,Mollie BV,refund,"Payment from Mollie BV - refund",settled
+a4802700-bfbe-46e5-92b6-d18cfa1c6794,TXN-001188,2024-01-03T08:00:00,33918.19,USD,Braintree,subscription,"Payment from Braintree - subscription",settled
+c173919b-ba89-4dbc-9d11-3ea4ac3ce4e6,TXN-001189,2023-12-30T18:00:00,32019.57,USD,Mollie BV,ecommerce,"Payment from Mollie BV - ecommerce",settled
+95692bac-ef51-44f4-bad3-c91e8c787882,TXN-001190,2024-01-02T02:00:00,49741.97,GBP,Revolut Business,marketplace,"Payment from Revolut Business - marketplace",pending
+6d3ec069-da35-42b1-b96e-4a8afaec663d,TXN-001191,2024-01-11T10:00:00,9994.37,EUR,PayPal Holdings,refund,"Payment from PayPal Holdings - refund",settled
+ef8343f2-c7d5-4b28-a280-8d2ccb9f5aed,TXN-001192,2023-12-29T19:00:00,35954.99,EUR,Adyen NV,marketplace,"Payment from Adyen NV - marketplace",settled
+02cfb438-fc50-4398-b75a-050de515b580,TXN-001193,2024-01-08T22:00:00,34506.53,USD,TransferWise,refund,"Payment from TransferWise - refund",settled
+ff3a5c42-1576-4062-af6c-731bed1df225,TXN-001194,2024-01-06T16:00:00,30531.68,USD,Checkout.com,transfer,"Payment from Checkout.com - transfer",pending
+033a353f-7403-42ac-9980-d823e107755b,TXN-001195,2024-01-07T23:00:00,8508.08,EUR,Braintree,ecommerce,"Payment from Braintree - ecommerce",settled
+e5190485-ea41-468e-ba59-a56340400de1,TXN-001196,2024-01-05T06:00:00,8789.53,EUR,Revolut Business,marketplace,"Payment from Revolut Business - marketplace",settled
+e73d0c01-cd2b-4c13-9c7d-adee61a3c7ca,TXN-001197,2024-01-05T06:00:00,15762.88,GBP,TransferWise,ecommerce,"Payment from TransferWise - ecommerce",settled
+74b9d0cc-5c2b-4988-8584-40dc09d78ff2,TXN-001198,2023-12-25T02:00:00,39524.36,EUR,Klarna AB,ecommerce,"Payment from Klarna AB - ecommerce",settled
+8e27d846-03ee-496b-82a5-212c9f526c36,TXN-001199,2023-12-22T22:00:00,25955.07,USD,Square Payments,marketplace,"Payment from Square Payments - marketplace",settled
+536193f3-8a45-4e50-86b9-fa3c8f94b01f,TXN-001200,2024-01-08T08:00:00,37929.8,GBP,Checkout.com,transfer,"Payment from Checkout.com - transfer",pending
+b3ece862-107b-4004-a899-c67653dbd8d6,TXN-001201,2024-01-05T17:00:00,37253.21,GBP,Klarna AB,invoice,"Payment from Klarna AB - invoice",settled
+5994d224-d747-4080-a700-a8201e40ccd5,TXN-001202,2024-01-10T16:00:00,1728,GBP,Stripe Inc,subscription,"Payment from Stripe Inc - subscription",pending
+45b11cee-0039-48f7-9483-decf8cb8e4c2,TXN-001203,2024-01-11T13:00:00,17187.77,EUR,Klarna AB,invoice,"Payment from Klarna AB - invoice",settled
+85c20b81-acd9-4684-a30f-8f2c7e566e9c,TXN-001204,2024-01-06T20:00:00,47764.25,GBP,PayPal Holdings,invoice,"Payment from PayPal Holdings - invoice",settled
+62011d75-7cb4-4373-adc9-7ed6fcc9c08b,TXN-001205,2024-01-10T03:00:00,21296.62,EUR,Revolut Business,refund,"Payment from Revolut Business - refund",pending
+959a27b8-8658-4587-a2cc-29bf3d03d49d,TXN-001206,2023-12-31T00:00:00,1679.29,GBP,Adyen NV,ecommerce,"Payment from Adyen NV - ecommerce",settled
+bda02c36-fe9f-43c6-973b-5be04b2673bb,TXN-001207,2024-01-13T08:00:00,35386.07,USD,Wise Payments,marketplace,"Payment from Wise Payments - marketplace",settled
+bd912c27-79b4-4864-b9dd-95983f7bf683,TXN-001208,2024-01-15T05:00:00,25720.32,USD,Stripe Inc,invoice,"Payment from Stripe Inc - invoice",pending
+a828a230-af8f-4ca4-9937-c7717fbca42a,TXN-001209,2023-12-25T08:00:00,1362.42,EUR,Revolut Business,transfer,"Payment from Revolut Business - transfer",pending
+e357d4a4-bc31-48da-95be-2b4b2e98d2f2,TXN-001210,2023-12-19T13:00:00,40913.92,GBP,Klarna AB,ecommerce,"Payment from Klarna AB - ecommerce",settled
+379a89b9-1c84-4f6f-bb8d-abd4588bf229,TXN-001211,2024-01-14T00:00:00,3550.66,GBP,Worldpay Ltd,ecommerce,"Payment from Worldpay Ltd - ecommerce",settled
+8454d35d-b487-45e9-a1a1-30f15e38c68e,TXN-001212,2023-12-17T13:00:00,34811.73,GBP,Stripe Inc,refund,"Payment from Stripe Inc - refund",settled
+5da4229f-07b8-47fe-83ff-ad02aeff8018,TXN-001213,2024-01-08T12:00:00,14449,EUR,TransferWise,transfer,"Payment from TransferWise - transfer",settled
+3208c7df-2243-4cc2-94f1-dc2d71c6ea37,TXN-001214,2024-01-05T21:00:00,925.03,EUR,Wise Payments,transfer,"Payment from Wise Payments - transfer",settled
+b3921be7-7d3c-4404-81fb-47499ceb2f16,TXN-001215,2024-01-03T12:00:00,39221.43,USD,Checkout.com,refund,"Payment from Checkout.com - refund",settled
+f5e2931b-1e0c-4cda-b4f8-49a77009181a,TXN-001216,2024-01-03T05:00:00,4498.41,EUR,Checkout.com,refund,"Payment from Checkout.com - refund",settled
+2c897551-cda1-44e2-9265-1bfb725a4c9d,TXN-001217,2023-12-17T03:00:00,11466.73,USD,Checkout.com,transfer,"Payment from Checkout.com - transfer",settled
+d474c2d6-864d-4f59-828d-bece2f2647bc,TXN-001218,2024-01-03T13:00:00,49543.31,GBP,Stripe Inc,ecommerce,"Payment from Stripe Inc - ecommerce",settled
+0503aed7-c8f0-4e8a-b249-65c47d587373,TXN-001219,2024-01-06T15:00:00,496.9,EUR,Wise Payments,transfer,"Payment from Wise Payments - transfer",settled
+55857236-a0b6-4e40-ae8c-bd6cf7363d81,TXN-001220,2024-01-15T10:00:00,36790.71,GBP,Stripe Inc,ecommerce,"Payment from Stripe Inc - ecommerce",settled
+582e8b6d-5ae3-4b09-bd17-bf92ae2be1b6,TXN-001221,2023-12-26T21:00:00,12036.88,EUR,Square Payments,refund,"Payment from Square Payments - refund",settled
+30b91eb7-a897-4e62-a653-ef9c5a9331b5,TXN-001222,2023-12-25T01:00:00,4834.45,EUR,PayPal Holdings,transfer,"Payment from PayPal Holdings - transfer",settled
+79046869-3bfe-4cd7-9e61-82a13f639415,TXN-001223,2023-12-25T03:00:00,14717.93,GBP,Mollie BV,subscription,"Payment from Mollie BV - subscription",pending
+2b19b012-7735-4fa9-a005-87b5c25f4ba5,TXN-001224,2023-12-20T15:00:00,49620.79,USD,Checkout.com,refund,"Payment from Checkout.com - refund",pending
+854ae126-05de-4e4c-afa4-260d76f120df,TXN-001225,2023-12-31T18:00:00,17385.88,GBP,PayPal Holdings,refund,"Payment from PayPal Holdings - refund",settled
+48006c7a-08a8-4514-bf64-2a3bb117819d,TXN-001226,2023-12-19T14:00:00,34758.94,EUR,Revolut Business,subscription,"Payment from Revolut Business - subscription",settled
+2d957d88-d0d3-46aa-b477-b86a73a92224,TXN-001227,2023-12-24T15:00:00,24181.11,GBP,Adyen NV,marketplace,"Payment from Adyen NV - marketplace",settled
+88407e39-acb7-4be2-9585-3d2fdb8712d8,TXN-001228,2023-12-25T02:00:00,26234.61,USD,Checkout.com,transfer,"Payment from Checkout.com - transfer",settled
+afda7876-c23d-4e17-a7ad-08955d69b9da,TXN-001229,2024-01-14T09:00:00,34170.33,GBP,Stripe Inc,invoice,"Payment from Stripe Inc - invoice",settled
+1e2f4a55-5c71-4219-ba3d-9aa05b91e735,TXN-001230,2023-12-18T03:00:00,13992.05,EUR,Klarna AB,subscription,"Payment from Klarna AB - subscription",settled
+6a7a4912-b5b6-42c3-8314-a40a8f6170d5,TXN-001231,2024-01-02T15:00:00,12094.6,EUR,Klarna AB,ecommerce,"Payment from Klarna AB - ecommerce",settled
+6d18d2ba-2ae6-45fa-aa7e-87a4e8a15863,TXN-001232,2023-12-20T12:00:00,49814.3,GBP,Braintree,subscription,"Payment from Braintree - subscription",settled
+39e43603-7476-470a-945f-24b11baa7b33,TXN-001233,2024-01-09T19:00:00,12445.66,GBP,Worldpay Ltd,subscription,"Payment from Worldpay Ltd - subscription",settled
+4d824613-bd87-4ad3-b2b3-13de81522589,TXN-001234,2023-12-25T15:00:00,16265.32,USD,PayPal Holdings,refund,"Payment from PayPal Holdings - refund",settled
+32c39d25-3cb5-4376-95f4-1153163721ce,TXN-001235,2023-12-29T02:00:00,26491.81,USD,Checkout.com,ecommerce,"Payment from Checkout.com - ecommerce",settled
+e3d5858e-f912-44bf-ba98-d0499eeec105,TXN-001236,2023-12-28T14:00:00,47956.78,EUR,Braintree,invoice,"Payment from Braintree - invoice",pending
+c618c9cc-73d8-440f-a8eb-518d460de9a0,TXN-001237,2024-01-02T08:00:00,27526.94,GBP,PayPal Holdings,invoice,"Payment from PayPal Holdings - invoice",settled
+efa2a68e-22e8-4008-85c1-5825d3c2df04,TXN-001238,2023-12-20T02:00:00,33003.17,EUR,Klarna AB,refund,"Payment from Klarna AB - refund",pending
+fcd27b24-b303-4401-95d7-6823593c26c4,TXN-001239,2024-01-13T08:00:00,19273.34,EUR,Mollie BV,marketplace,"Payment from Mollie BV - marketplace",settled
+3a5a8ac6-58cc-43f1-bd9e-8d777ccd573f,TXN-001240,2023-12-21T06:00:00,41364.52,GBP,Mollie BV,invoice,"Payment from Mollie BV - invoice",settled
+8f0afb84-b748-4fc2-b717-a285fb0d5be1,TXN-001241,2024-01-15T05:00:00,42203.06,GBP,Revolut Business,invoice,"Payment from Revolut Business - invoice",settled
+e5baebc1-23ac-478c-8228-45e9e18e51ec,TXN-001242,2023-12-19T12:00:00,4387.85,GBP,PayPal Holdings,refund,"Payment from PayPal Holdings - refund",settled
+7ff4b870-a9b8-40dd-8c10-9b8491263d28,TXN-001243,2023-12-24T06:00:00,4686.88,USD,Braintree,refund,"Payment from Braintree - refund",settled
+ad93c55c-8962-4583-a5de-5078fcb6f349,TXN-001244,2023-12-27T07:00:00,33256.56,GBP,Revolut Business,subscription,"Payment from Revolut Business - subscription",settled
+ef35fd3c-d202-47af-bd5a-5e631d0b0fd9,TXN-001245,2024-01-12T09:00:00,8827.33,GBP,Mollie BV,ecommerce,"Payment from Mollie BV - ecommerce",settled
+5aaac869-f03b-4f5c-8e35-aa04848f3a40,TXN-001246,2023-12-18T13:00:00,16056.55,USD,Revolut Business,transfer,"Payment from Revolut Business - transfer",settled
+ab7932a2-fb7d-4e67-9071-6df93833894d,TXN-001247,2023-12-26T05:00:00,25298.13,EUR,Klarna AB,transfer,"Payment from Klarna AB - transfer",settled
+618f485e-4a3a-4dde-af4b-0b616a020864,TXN-001248,2023-12-29T00:00:00,25569.14,GBP,PayPal Holdings,marketplace,"Payment from PayPal Holdings - marketplace",settled
+fa777a27-1106-4b4e-befd-e73e17e62442,TXN-001249,2024-01-09T05:00:00,33561.53,USD,Klarna AB,ecommerce,"Payment from Klarna AB - ecommerce",settled
+1279d0d8-d135-449a-8c72-4fa0042cac02,TXN-001250,2023-12-19T12:00:00,22306.11,GBP,Wise Payments,transfer,"Payment from Wise Payments - transfer",settled
+c3d16fc2-6bc3-4682-8573-7ac4c8c696a9,TXN-001251,2023-12-19T09:00:00,14160.4,USD,Adyen NV,marketplace,"Payment from Adyen NV - marketplace",settled
+b29a07a6-9c5a-4dfc-974b-8b426842c502,TXN-001252,2023-12-20T12:00:00,13157.46,EUR,Stripe Inc,subscription,"Payment from Stripe Inc - subscription",settled
+fc39dfe1-9e77-44ac-a4c1-d10264d340a3,TXN-001253,2023-12-29T18:00:00,16545.82,GBP,Braintree,marketplace,"Payment from Braintree - marketplace",settled
+a1050caa-0fa2-4526-b4f7-9a0adba19774,TXN-001254,2024-01-09T00:00:00,21108.87,EUR,Adyen NV,marketplace,"Payment from Adyen NV - marketplace",settled
+5913a33b-f7fa-476a-a5af-24f2b38baadf,TXN-001255,2024-01-06T16:00:00,13704.45,EUR,PayPal Holdings,ecommerce,"Payment from PayPal Holdings - ecommerce",settled
+643328e3-9561-4497-b025-eed7e99b4e4b,TXN-001256,2024-01-13T07:00:00,34606.59,GBP,Stripe Inc,ecommerce,"Payment from Stripe Inc - ecommerce",settled
+2e358031-0c88-461b-a75a-0cd7e92b8400,TXN-001257,2023-12-20T05:00:00,7640.66,USD,Klarna AB,transfer,"Payment from Klarna AB - transfer",settled
+d8c48f4e-504c-4967-b1c0-a9abfa764b60,TXN-001258,2024-01-09T15:00:00,3071.61,GBP,Checkout.com,subscription,"Payment from Checkout.com - subscription",settled
+885cd745-028f-41cc-a031-5b17ee3e02d6,TXN-001259,2024-01-14T02:00:00,26358.87,USD,PayPal Holdings,marketplace,"Payment from PayPal Holdings - marketplace",settled
+9e4634a9-9a92-4ef1-9c8e-240c38e47721,TXN-001260,2024-01-11T10:00:00,174.02,EUR,Revolut Business,transfer,"Payment from Revolut Business - transfer",settled
+4b5daa70-3d5a-4334-831f-29a983e5a50b,TXN-001261,2023-12-25T12:00:00,29991.66,EUR,Klarna AB,marketplace,"Payment from Klarna AB - marketplace",settled
+4ad2e948-a440-4699-862e-b0019ee66991,TXN-001262,2024-01-05T01:00:00,29812.72,EUR,PayPal Holdings,refund,"Payment from PayPal Holdings - refund",pending
+d2c6ee77-0e65-417e-a067-95120be9ec0f,TXN-001263,2024-01-14T08:00:00,19849.75,EUR,Mollie BV,refund,"Payment from Mollie BV - refund",pending
+5b1b8ba7-c400-4763-8d80-bd9c58e70bdb,TXN-001264,2023-12-22T20:00:00,37292.76,USD,Stripe Inc,invoice,"Payment from Stripe Inc - invoice",settled
+6cf872f1-8803-4f93-ae88-a4ff60937b9a,TXN-001265,2023-12-20T12:00:00,48197.23,EUR,TransferWise,ecommerce,"Payment from TransferWise - ecommerce",settled
+664e0cb3-b0cc-40e8-8de2-993eb9657111,TXN-001266,2024-01-06T19:00:00,42046.02,GBP,TransferWise,invoice,"Payment from TransferWise - invoice",settled
+1d4017ab-0f32-427c-9452-eb8e84d4ec8e,TXN-001267,2023-12-25T21:00:00,47570.11,USD,Braintree,transfer,"Payment from Braintree - transfer",settled
+f2451f64-9c65-4184-9e8d-21ba3790db00,TXN-001268,2023-12-22T16:00:00,12255.38,GBP,Square Payments,ecommerce,"Payment from Square Payments - ecommerce",settled
+bce0ae7b-45ee-4f25-b2a8-c534dc255782,TXN-001269,2024-01-08T01:00:00,33745.7,USD,Stripe Inc,subscription,"Payment from Stripe Inc - subscription",settled
+efcba954-5801-4fb5-953c-14450a739251,TXN-001270,2024-01-06T19:00:00,15639.47,USD,Revolut Business,subscription,"Payment from Revolut Business - subscription",settled
+25e60c5d-75d9-4483-b2c4-85e1af1ae633,TXN-001271,2023-12-30T17:00:00,8727.58,GBP,Braintree,ecommerce,"Payment from Braintree - ecommerce",settled
+e00acf0b-3910-40fd-b698-cef5ad7b110e,TXN-001272,2023-12-19T07:00:00,19981.03,EUR,Braintree,marketplace,"Payment from Braintree - marketplace",settled
+d4cef400-f278-4a8d-8428-5608ac926b52,TXN-001273,2023-12-22T16:00:00,28063.94,GBP,Adyen NV,transfer,"Payment from Adyen NV - transfer",settled
+b0e920ee-bb00-49df-8f8f-a15a31f05a03,TXN-001274,2023-12-22T22:00:00,27243.22,USD,Revolut Business,invoice,"Payment from Revolut Business - invoice",settled
+1ec2f18a-5673-49cc-934d-423d254bff99,TXN-001275,2024-01-16T00:00:00,33907.06,EUR,Worldpay Ltd,marketplace,"Payment from Worldpay Ltd - marketplace",settled
+8891b7e4-e602-469e-a8a9-9818db3a0f25,TXN-001276,2024-01-02T18:00:00,45471.08,EUR,Klarna AB,invoice,"Payment from Klarna AB - invoice",settled
+301930a3-37a6-4e03-aa5f-a6fc4cdbe6e0,TXN-001277,2024-01-09T18:00:00,28665.51,GBP,TransferWise,transfer,"Payment from TransferWise - transfer",settled
+b0b7ca27-5c30-43a2-a5a4-017139dc8196,TXN-001278,2023-12-27T12:00:00,3377.01,EUR,TransferWise,transfer,"Payment from TransferWise - transfer",settled
+67779b72-2b96-4970-b0e4-e9dd7f2574e0,TXN-001279,2023-12-19T08:00:00,37375.89,GBP,Klarna AB,subscription,"Payment from Klarna AB - subscription",settled
+17d01474-aec4-43a2-9d3f-59deacdc15d8,TXN-001280,2024-01-10T21:00:00,31575.98,USD,Stripe Inc,subscription,"Payment from Stripe Inc - subscription",settled
+1024b80f-410a-456a-a5fc-d605b3e81a78,TXN-001281,2023-12-22T16:00:00,7143.9,USD,Checkout.com,ecommerce,"Payment from Checkout.com - ecommerce",settled
+a2ab2a0c-9ddb-4bd0-ac83-f54e4775d9dc,TXN-001282,2024-01-01T08:00:00,16178.1,GBP,Braintree,invoice,"Payment from Braintree - invoice",settled
+9e8bde22-bbb9-41f3-82d7-80478f86482f,TXN-001283,2023-12-17T05:00:00,35597.21,EUR,PayPal Holdings,transfer,"Payment from PayPal Holdings - transfer",pending
+06e0b1d5-82d7-4349-9ab8-29fa267d4c93,TXN-001284,2023-12-29T07:00:00,18832.95,GBP,Square Payments,subscription,"Payment from Square Payments - subscription",settled
+7ab140d1-f7d3-4b1f-a216-016af75ecc35,TXN-001285,2024-01-10T05:00:00,16954.25,GBP,PayPal Holdings,transfer,"Payment from PayPal Holdings - transfer",settled
+ba735ada-4a50-4d26-a9dd-34ad935e9717,TXN-001286,2024-01-15T20:00:00,16724.44,GBP,Adyen NV,marketplace,"Payment from Adyen NV - marketplace",settled
+f2d852e0-8a65-45ab-a84a-682800e9a6fb,TXN-001287,2024-01-09T01:00:00,9411.37,EUR,Braintree,invoice,"Payment from Braintree - invoice",settled
+e7898b4e-c9ae-412c-97ed-5ee75bd1a22b,TXN-001288,2023-12-21T21:00:00,42888.98,EUR,Adyen NV,transfer,"Payment from Adyen NV - transfer",settled
+81ef43fa-a707-4b2e-88af-9597060e369b,TXN-001289,2024-01-07T19:00:00,14010.3,USD,Klarna AB,transfer,"Payment from Klarna AB - transfer",settled
+92efc6c9-6e26-4c12-ae0c-5ef4f9a40830,TXN-001290,2024-01-08T22:00:00,14291.55,EUR,Checkout.com,refund,"Payment from Checkout.com - refund",settled
+c0f52096-1607-4aee-967c-0d285345430f,TXN-001291,2024-01-05T01:00:00,42959.52,EUR,Square Payments,refund,"Payment from Square Payments - refund",settled
+9fcb5151-a2be-4fcb-94d8-ec97708a6262,TXN-001292,2024-01-04T15:00:00,47587.97,USD,Mollie BV,marketplace,"Payment from Mollie BV - marketplace",settled
+b184d701-d05c-4fec-b369-62ea936f9a59,TXN-001293,2024-01-02T12:00:00,30670.63,EUR,Mollie BV,transfer,"Payment from Mollie BV - transfer",settled
+7a92c065-7637-4159-b53f-305f4afd3f2f,TXN-001294,2023-12-20T10:00:00,21349.48,USD,Klarna AB,subscription,"Payment from Klarna AB - subscription",settled
+6d0b79bb-cfd3-4e31-9fb3-2e9058f8857f,TXN-001295,2023-12-23T03:00:00,27993.2,EUR,Mollie BV,invoice,"Payment from Mollie BV - invoice",settled
+e54027e8-a0d4-4cc3-ac11-72f128368ffa,TXN-001296,2024-01-08T10:00:00,17712.28,GBP,Braintree,refund,"Payment from Braintree - refund",settled
+9941be90-9f49-42ae-8f9f-481640f04a33,TXN-001297,2024-01-08T12:00:00,6288.22,USD,Worldpay Ltd,invoice,"Payment from Worldpay Ltd - invoice",settled
+14b0f2b2-2ff5-486d-bd29-edf38d049557,TXN-001298,2023-12-25T15:00:00,15451.69,USD,Square Payments,refund,"Payment from Square Payments - refund",settled
+dcdb31ca-4cec-4d05-b77a-6d1e88e0d1d5,TXN-001299,2023-12-24T10:00:00,10238.7,EUR,Checkout.com,subscription,"Payment from Checkout.com - subscription",settled
+c4281e77-df02-4ae1-a098-217dd09ffeb3,TXN-001300,2024-01-02T05:00:00,20569.08,GBP,Mollie BV,transfer,"Payment from Mollie BV - transfer",settled
+c85cbddf-c116-4056-99d5-13ed617389b4,TXN-001301,2023-12-18T11:00:00,10264.96,EUR,Square Payments,ecommerce,"Payment from Square Payments - ecommerce",settled
+aecc4aa0-dff7-4222-a08f-a85d5c20d62e,TXN-001302,2024-01-02T19:00:00,29818.39,EUR,Revolut Business,ecommerce,"Payment from Revolut Business - ecommerce",pending
+a4dd1df1-ba99-4390-ab17-b67170c88767,TXN-001303,2023-12-25T09:00:00,8078.88,GBP,Stripe Inc,subscription,"Payment from Stripe Inc - subscription",settled
+31fab20f-2315-4600-9c71-edf1a81622d2,TXN-001304,2023-12-28T14:00:00,5865.35,EUR,Braintree,transfer,"Payment from Braintree - transfer",settled
+d864ddd4-f780-48fb-bf2a-6212ccddd222,TXN-001305,2023-12-17T19:00:00,24264.92,USD,Adyen NV,ecommerce,"Payment from Adyen NV - ecommerce",settled
+c0f3d850-ca51-4f97-b459-ccb6234fca9f,TXN-001306,2024-01-08T06:00:00,33514.12,EUR,Stripe Inc,ecommerce,"Payment from Stripe Inc - ecommerce",settled
+b3f56ddc-1f20-44c9-b917-c0b0c893f626,TXN-001307,2023-12-18T12:00:00,49357.59,GBP,Adyen NV,ecommerce,"Payment from Adyen NV - ecommerce",settled
+cc9faaf9-5f33-43e5-93bf-cc7a0a00fc28,TXN-001308,2023-12-28T19:00:00,35296.55,EUR,Checkout.com,ecommerce,"Payment from Checkout.com - ecommerce",settled
+42d684b9-e206-49c8-95ef-a91d35e19717,TXN-001309,2024-01-11T17:00:00,37092.03,USD,Braintree,ecommerce,"Payment from Braintree - ecommerce",settled
+f882262e-f05d-4457-9e5b-7db795368d43,TXN-001310,2023-12-26T12:00:00,7349.99,EUR,Mollie BV,ecommerce,"Payment from Mollie BV - ecommerce",settled
+4ffc52f7-3ffc-4674-9c69-8674dc825e33,TXN-001311,2023-12-18T18:00:00,27131.61,GBP,Wise Payments,transfer,"Payment from Wise Payments - transfer",settled
+41a7d201-6b2c-4349-bd04-c64672c291c9,TXN-001312,2023-12-28T01:00:00,34569.08,USD,Worldpay Ltd,marketplace,"Payment from Worldpay Ltd - marketplace",settled
+1f9d359b-035d-48ea-9c6f-84b2741857cf,TXN-001313,2023-12-25T07:00:00,28034.13,GBP,Revolut Business,refund,"Payment from Revolut Business - refund",pending
+e1174d64-ce94-4fbe-8ad6-444b7e8b9828,TXN-001314,2023-12-24T01:00:00,45409.71,USD,Worldpay Ltd,marketplace,"Payment from Worldpay Ltd - marketplace",settled
+e8a2d219-8af0-40c9-b341-3bc9db3154af,TXN-001315,2024-01-09T00:00:00,45541.35,GBP,TransferWise,marketplace,"Payment from TransferWise - marketplace",settled
+1bd2a96c-0342-476f-9d05-f7f7f0dad781,TXN-001316,2024-01-07T13:00:00,4124.17,EUR,Checkout.com,marketplace,"Payment from Checkout.com - marketplace",settled
+1f0c2e48-73d2-4d61-af8c-197ba5e3996f,TXN-001317,2024-01-01T12:00:00,2956.18,EUR,Wise Payments,invoice,"Payment from Wise Payments - invoice",settled
+6f7ead2d-a7ce-4832-b9ce-a9e434026dcc,TXN-001318,2024-01-05T16:00:00,17751.75,USD,Braintree,refund,"Payment from Braintree - refund",settled
+9023eb0f-ea7c-4b1a-83cd-2d4d954e292d,TXN-001319,2023-12-17T10:00:00,37039.35,USD,Square Payments,subscription,"Payment from Square Payments - subscription",settled
+76e6966d-a236-405d-acb4-2ac40ea9fe6e,TXN-001320,2023-12-20T04:00:00,46753.42,GBP,PayPal Holdings,transfer,"Payment from PayPal Holdings - transfer",settled
+aa0e284b-af7a-4cce-b742-0bb6f26c471a,TXN-001321,2024-01-02T09:00:00,21679.13,EUR,Braintree,marketplace,"Payment from Braintree - marketplace",settled
+53a1c745-ddb5-4654-952e-d581a626e042,TXN-001322,2024-01-15T17:00:00,33289.1,EUR,Adyen NV,ecommerce,"Payment from Adyen NV - ecommerce",settled
+60ce0a0a-4413-48fd-a41f-cc4c34e486f3,TXN-001323,2023-12-26T14:00:00,41823.53,EUR,Stripe Inc,refund,"Payment from Stripe Inc - refund",settled
+56bcb0dc-0e60-40ce-bd0a-364d0de2bcc8,TXN-001324,2023-12-17T08:00:00,9867.82,USD,Square Payments,ecommerce,"Payment from Square Payments - ecommerce",settled
+b72e7cba-d1f6-4893-ba33-2f9043f4dba6,TXN-001325,2023-12-30T12:00:00,17607.35,GBP,Wise Payments,ecommerce,"Payment from Wise Payments - ecommerce",settled
+475e9959-9ce2-4878-bc2d-84b1a8af69e6,TXN-001326,2024-01-12T21:00:00,333.23,USD,Stripe Inc,subscription,"Payment from Stripe Inc - subscription",settled
+97ccaec3-e34e-4c74-bd7c-b1edeed35937,TXN-001327,2024-01-14T05:00:00,16647.21,GBP,Wise Payments,subscription,"Payment from Wise Payments - subscription",settled
+511d618f-63af-47f8-bbf5-4fbff54f3ace,TXN-001328,2023-12-24T23:00:00,21566.01,USD,Klarna AB,ecommerce,"Payment from Klarna AB - ecommerce",settled
+255cb7f0-011a-47ac-97df-41fe161434f4,TXN-001329,2023-12-20T15:00:00,19278.09,GBP,Wise Payments,transfer,"Payment from Wise Payments - transfer",settled
+810bafc9-c202-4817-b651-e9404ab3fd71,TXN-001330,2024-01-07T11:00:00,6454.68,EUR,Revolut Business,marketplace,"Payment from Revolut Business - marketplace",settled
+2e6b04a0-4662-4373-9537-decfd5f7fd3f,TXN-001331,2023-12-18T14:00:00,43637.79,GBP,Klarna AB,refund,"Payment from Klarna AB - refund",pending
+db3ab2b0-950f-4688-ac50-891526ea4bc9,TXN-001332,2023-12-17T18:00:00,38208.94,USD,Klarna AB,ecommerce,"Payment from Klarna AB - ecommerce",settled
+3c4f078d-9090-4892-8b6b-134be137a283,TXN-001333,2023-12-30T23:00:00,44445.62,EUR,Braintree,marketplace,"Payment from Braintree - marketplace",settled
+cd45086e-4ffc-4c7e-b9c7-f362fa21f1ec,TXN-001334,2023-12-31T10:00:00,48432.39,GBP,Mollie BV,ecommerce,"Payment from Mollie BV - ecommerce",settled
+edd9d202-34f6-4542-a481-838e54092c1c,TXN-001335,2024-01-11T05:00:00,8910.09,EUR,Wise Payments,transfer,"Payment from Wise Payments - transfer",settled
+00dc7577-21a3-4d1d-9511-88071cb4a6b5,TXN-001336,2024-01-06T11:00:00,34603.75,EUR,Mollie BV,refund,"Payment from Mollie BV - refund",settled
+620ce315-76c6-44a4-937b-09e12dc33a81,TXN-001337,2024-01-05T23:00:00,33119.63,EUR,Braintree,ecommerce,"Payment from Braintree - ecommerce",settled
+6b9f6443-5395-4d78-bc1a-94877d7d7ed5,TXN-001338,2023-12-25T10:00:00,14999.16,EUR,PayPal Holdings,invoice,"Payment from PayPal Holdings - invoice",settled
+f80cb6b5-57f4-4533-980c-ed494f27e737,TXN-001339,2023-12-28T05:00:00,27452.13,GBP,Revolut Business,invoice,"Payment from Revolut Business - invoice",pending
+7a7f32e5-a25b-49d2-83cd-7716e6b75e81,TXN-001340,2024-01-12T13:00:00,31163.09,USD,Mollie BV,invoice,"Payment from Mollie BV - invoice",pending
+800959dd-7989-4181-be0b-b7934da4cd77,TXN-001341,2023-12-18T16:00:00,3273.06,EUR,Mollie BV,refund,"Payment from Mollie BV - refund",settled
+9d3faa2e-c86f-4bca-81e4-37655d31c685,TXN-001342,2024-01-07T11:00:00,4241.95,EUR,Stripe Inc,ecommerce,"Payment from Stripe Inc - ecommerce",settled
+e49f4997-9796-48ff-9000-f2dd52c9d9e8,TXN-001343,2023-12-26T08:00:00,12458.21,EUR,Mollie BV,refund,"Payment from Mollie BV - refund",settled
+3b3faed2-fd30-406e-8f67-0620f63259e2,TXN-001344,2024-01-15T15:00:00,41385.64,USD,Worldpay Ltd,ecommerce,"Payment from Worldpay Ltd - ecommerce",settled
+5254a830-2b47-48cb-aa97-efa5ea331861,TXN-001345,2024-01-14T08:00:00,20179.21,GBP,Worldpay Ltd,subscription,"Payment from Worldpay Ltd - subscription",settled
+04777d5e-7db4-4d2b-bbdf-08cd024406c0,TXN-001346,2024-01-14T04:00:00,5894.04,USD,Worldpay Ltd,refund,"Payment from Worldpay Ltd - refund",settled
+3efe84d9-671f-4d33-ada7-b5be830218fe,TXN-001347,2024-01-05T08:00:00,23638.2,EUR,Stripe Inc,subscription,"Payment from Stripe Inc - subscription",settled
+d84ede56-c927-4fec-bb59-d1b79e7f1b73,TXN-001348,2023-12-17T09:00:00,36430.66,GBP,TransferWise,marketplace,"Payment from TransferWise - marketplace",pending
+2bbde694-88d7-4c4f-9e8f-2ce193a0aff9,TXN-001349,2023-12-28T13:00:00,9086.43,USD,TransferWise,refund,"Payment from TransferWise - refund",settled
+a9bd75c9-07ef-4104-bc63-c2bba75ae81b,TXN-001350,2024-01-04T09:00:00,13130.55,EUR,Square Payments,marketplace,"Payment from Square Payments - marketplace",settled
+460f9f84-6ddd-46be-b7b4-273913b2e24e,TXN-001351,2023-12-19T09:00:00,5868.86,USD,Klarna AB,subscription,"Payment from Klarna AB - subscription",settled
+2cf7b675-8992-4b35-9827-4914aca112d5,TXN-001352,2024-01-13T03:00:00,39233.52,GBP,Klarna AB,refund,"Payment from Klarna AB - refund",settled
+3a59b0e2-aec9-402b-87bb-8f4db2674429,TXN-001353,2024-01-15T02:00:00,41796.05,USD,PayPal Holdings,transfer,"Payment from PayPal Holdings - transfer",settled
+b7f2b509-5fe7-4d42-8c02-514eb1c2090f,TXN-001354,2023-12-25T14:00:00,1554.56,USD,Stripe Inc,refund,"Payment from Stripe Inc - refund",pending
+94feac88-0b82-47ee-b5cb-ee1da60488b6,TXN-001355,2024-01-15T12:00:00,23910.98,EUR,Revolut Business,refund,"Payment from Revolut Business - refund",pending
+af52be0f-18eb-4c10-bdf7-4e15b8f0f984,TXN-001356,2024-01-12T08:00:00,35716.02,USD,Stripe Inc,marketplace,"Payment from Stripe Inc - marketplace",settled
+6d777b24-3ad6-4222-a6fc-620a7e57e54a,TXN-001357,2023-12-30T11:00:00,26610.38,GBP,TransferWise,invoice,"Payment from TransferWise - invoice",settled
+c1a6e9f5-6b2d-4153-8c0f-39e5af66afc2,TXN-001358,2023-12-23T05:00:00,4689.08,EUR,Mollie BV,subscription,"Payment from Mollie BV - subscription",settled
+7f15b57b-3252-447d-9929-29f949e5ea6a,TXN-001359,2024-01-11T18:00:00,3098.21,EUR,Square Payments,marketplace,"Payment from Square Payments - marketplace",settled
+a976090b-f821-43ce-9fbd-09cdba675251,TXN-001360,2023-12-24T06:00:00,6082.74,GBP,Checkout.com,refund,"Payment from Checkout.com - refund",settled
+0f0360a5-2308-4e02-a21c-4af7a0c592fd,TXN-001361,2024-01-03T11:00:00,10289.33,USD,Square Payments,ecommerce,"Payment from Square Payments - ecommerce",settled
+dc8526e4-e386-4c53-8b96-a65709d098eb,TXN-001362,2023-12-24T06:00:00,27747.77,GBP,Klarna AB,transfer,"Payment from Klarna AB - transfer",settled
+29c14349-fd5d-44e9-8d21-a0cee9947689,TXN-001363,2023-12-17T10:00:00,4305.42,GBP,Square Payments,refund,"Payment from Square Payments - refund",settled
+2cc9a9b9-8fff-49be-9d0b-5e4edb35545e,TXN-001364,2023-12-22T04:00:00,36178.04,USD,Stripe Inc,subscription,"Payment from Stripe Inc - subscription",settled
+726f827c-6715-4eec-9981-0021c3144127,TXN-001365,2023-12-18T19:00:00,8017.54,GBP,Braintree,transfer,"Payment from Braintree - transfer",pending
+343db7f3-46cf-4666-8582-63ff5d1bdcb7,TXN-001366,2024-01-03T10:00:00,24331.73,USD,Checkout.com,refund,"Payment from Checkout.com - refund",settled
+988af9da-7672-4732-8baf-85143bcaa7b8,TXN-001367,2024-01-11T06:00:00,29725.83,EUR,Wise Payments,subscription,"Payment from Wise Payments - subscription",settled
+7d6861bd-a3f3-4ada-8142-cc5effa24f95,TXN-001368,2023-12-22T03:00:00,47524.3,EUR,Square Payments,invoice,"Payment from Square Payments - invoice",pending
+be28c129-5fe7-4ff7-b26e-79737616415f,TXN-001369,2024-01-04T03:00:00,27959.33,USD,Worldpay Ltd,transfer,"Payment from Worldpay Ltd - transfer",settled
+7b4c7c6a-afe0-43cf-8f39-439f19476c63,TXN-001370,2023-12-30T14:00:00,18209.89,GBP,Klarna AB,refund,"Payment from Klarna AB - refund",settled
+9aff8368-b9fc-4fa3-92fd-e8861531e939,TXN-001371,2023-12-21T08:00:00,29046.07,USD,Revolut Business,ecommerce,"Payment from Revolut Business - ecommerce",pending
+730cc405-b9e2-4dc5-8641-2926b2ce070e,TXN-001372,2024-01-11T04:00:00,14456.21,EUR,PayPal Holdings,ecommerce,"Payment from PayPal Holdings - ecommerce",settled
+35fd957d-d239-453b-977a-8050a5cbe4bd,TXN-001373,2023-12-25T06:00:00,29665.52,USD,Square Payments,marketplace,"Payment from Square Payments - marketplace",settled
+96d4f1e7-6671-4c9a-a518-b96e1bc69067,TXN-001374,2024-01-01T11:00:00,7710.14,GBP,Klarna AB,ecommerce,"Payment from Klarna AB - ecommerce",settled
+dad08002-6deb-42b3-974e-672dd70c5fa1,TXN-001375,2023-12-31T07:00:00,33650.32,USD,TransferWise,refund,"Payment from TransferWise - refund",settled
+7a4cd484-0c46-4558-94aa-660b86917d0e,TXN-001376,2023-12-18T14:00:00,13231.26,GBP,Klarna AB,refund,"Payment from Klarna AB - refund",settled
+5b85f374-3c09-43e2-90f5-33d58f0455db,TXN-001377,2023-12-23T13:00:00,15200.83,EUR,Checkout.com,marketplace,"Payment from Checkout.com - marketplace",settled
+f71ba401-3152-4b4c-845e-8be87b7025d7,TXN-001378,2024-01-15T23:00:00,21135.69,GBP,Worldpay Ltd,marketplace,"Payment from Worldpay Ltd - marketplace",settled
+4e648180-5bb3-4f40-a055-5bd9b33b80c0,TXN-001379,2024-01-08T21:00:00,16299.76,USD,Braintree,invoice,"Payment from Braintree - invoice",settled
+10bb0e3e-46ec-418d-a076-1094c3afd92c,TXN-001380,2024-01-06T00:00:00,25522.88,GBP,Worldpay Ltd,refund,"Payment from Worldpay Ltd - refund",settled
+5b52dc7a-fb29-4e9d-8c8d-1df84676fda9,TXN-001381,2024-01-08T14:00:00,16158.92,GBP,Stripe Inc,refund,"Payment from Stripe Inc - refund",settled
+532ceef3-da86-463e-8b29-ec068391060a,TXN-001382,2024-01-05T06:00:00,687.12,EUR,Revolut Business,ecommerce,"Payment from Revolut Business - ecommerce",settled
+59271d59-e173-4bd0-888f-63ae28ab8990,TXN-001383,2023-12-21T11:00:00,31235.6,GBP,Revolut Business,marketplace,"Payment from Revolut Business - marketplace",settled
+47315035-b57e-48de-8994-282306c2ab52,TXN-001384,2023-12-26T13:00:00,10513.82,USD,PayPal Holdings,transfer,"Payment from PayPal Holdings - transfer",settled
+87859177-4bbf-4a06-98eb-07745f346d2d,TXN-001385,2023-12-28T08:00:00,23973.33,USD,Mollie BV,transfer,"Payment from Mollie BV - transfer",settled
+ab18ab6d-7d6d-4082-bd36-c15987f529d2,TXN-001386,2023-12-31T15:00:00,42573.77,GBP,Stripe Inc,invoice,"Payment from Stripe Inc - invoice",settled
+d9a992e7-c949-4358-8fb8-4a27d89e7b62,TXN-001387,2024-01-09T08:00:00,24756.23,USD,Braintree,refund,"Payment from Braintree - refund",settled
+2ed70dbf-7f2d-4c20-8222-65eee98a09c7,TXN-001388,2023-12-24T13:00:00,33058.46,EUR,Adyen NV,subscription,"Payment from Adyen NV - subscription",settled
+3456f4a1-ad2b-43a3-a94b-f41dfee6adc7,TXN-001389,2024-01-07T01:00:00,38533.47,USD,Wise Payments,refund,"Payment from Wise Payments - refund",settled
+bd9cffa4-a9a3-48f6-a31c-decd5842bfbb,TXN-001390,2023-12-19T03:00:00,21391.63,USD,Square Payments,transfer,"Payment from Square Payments - transfer",settled
+85a9300d-5f8e-47bf-97a6-4d9ee6850ef6,TXN-001391,2024-01-05T00:00:00,18344.8,GBP,Square Payments,transfer,"Payment from Square Payments - transfer",settled
+de7bc0fe-25a1-40ed-94c6-6d4eaad4253c,TXN-001392,2023-12-23T15:00:00,42042.48,GBP,Adyen NV,ecommerce,"Payment from Adyen NV - ecommerce",settled
+0766a450-712b-42a7-9a42-4cbb5d0ce7c6,TXN-001393,2024-01-09T00:00:00,47992.39,EUR,Stripe Inc,ecommerce,"Payment from Stripe Inc - ecommerce",settled
+a908d052-9626-45ef-bb8c-a75c06f31d65,TXN-001394,2023-12-18T10:00:00,31188.93,EUR,Checkout.com,marketplace,"Payment from Checkout.com - marketplace",settled
+fcd1b763-fc4e-47a1-a01d-fce9649872d8,TXN-001395,2023-12-23T10:00:00,12386.42,USD,Worldpay Ltd,subscription,"Payment from Worldpay Ltd - subscription",settled
+2dacc2af-395a-4316-be48-deb09e9f90b1,TXN-001396,2024-01-06T13:00:00,3367.46,GBP,Adyen NV,transfer,"Payment from Adyen NV - transfer",settled
+910e8a35-8328-4a05-8f26-6f9242e4e329,TXN-001397,2023-12-18T10:00:00,13138.12,EUR,TransferWise,ecommerce,"Payment from TransferWise - ecommerce",settled
+7a8e3c66-bd80-4f49-899a-8445ae15859e,TXN-001398,2023-12-20T00:00:00,37850.15,GBP,Wise Payments,refund,"Payment from Wise Payments - refund",settled
+c8893e2d-e5ca-4945-a7a0-e123e217c477,TXN-001399,2023-12-25T11:00:00,45306.55,EUR,PayPal Holdings,invoice,"Payment from PayPal Holdings - invoice",settled
+9ecc3479-4bfd-4eb5-9cb9-a6b4b4cf0068,TXN-001400,2024-01-02T18:00:00,801.95,USD,Stripe Inc,ecommerce,"Payment from Stripe Inc - ecommerce",settled
+8655a226-4c13-445e-acc0-a07ad5679135,TXN-001401,2023-12-24T05:00:00,42368.49,EUR,Adyen NV,subscription,"Payment from Adyen NV - subscription",settled
+88ce749f-cf62-4de4-b7a5-fc8f303b4f17,TXN-001402,2023-12-22T21:00:00,21038.53,GBP,Klarna AB,invoice,"Payment from Klarna AB - invoice",settled
+0e883eb2-e8c4-4e11-90a4-5565967a5caa,TXN-001403,2024-01-10T14:00:00,27685.99,USD,Mollie BV,refund,"Payment from Mollie BV - refund",settled
+3122d79e-c7fc-4d2e-8bb6-679755adecf7,TXN-001404,2024-01-08T15:00:00,48000.83,GBP,Adyen NV,ecommerce,"Payment from Adyen NV - ecommerce",settled
+d1393d89-0cc8-415f-b858-1448cc1cfa8c,TXN-001405,2024-01-03T08:00:00,28288.23,USD,Worldpay Ltd,marketplace,"Payment from Worldpay Ltd - marketplace",pending
+3c3877bf-7818-4949-abef-9a3883c0eca6,TXN-001406,2023-12-19T07:00:00,43585.43,USD,Checkout.com,transfer,"Payment from Checkout.com - transfer",settled
+255b967d-3c30-45a5-8616-a5872acacf22,TXN-001407,2023-12-26T13:00:00,23223.03,USD,Checkout.com,refund,"Payment from Checkout.com - refund",settled
+b1c96c9d-84d6-4404-bfc5-d9c8040f6641,TXN-001408,2023-12-17T21:00:00,33324.22,USD,Stripe Inc,refund,"Payment from Stripe Inc - refund",settled
+67db4e08-dcec-4ed1-bbc6-8c630c9c0f54,TXN-001409,2024-01-10T10:00:00,11600.72,USD,Klarna AB,invoice,"Payment from Klarna AB - invoice",settled
+423dd80b-d889-4fa3-8f19-c2b7a0602bab,TXN-001410,2023-12-17T17:00:00,13767.25,USD,Mollie BV,invoice,"Payment from Mollie BV - invoice",settled
+f5970b3a-ef6e-4542-a8da-e1cac5c0bc75,TXN-001411,2023-12-17T07:00:00,41162.59,EUR,Wise Payments,subscription,"Payment from Wise Payments - subscription",settled
+943bace9-2295-4a18-a2f2-d323f360ce5d,TXN-001412,2024-01-14T01:00:00,5016.42,USD,Worldpay Ltd,invoice,"Payment from Worldpay Ltd - invoice",settled
+ccec7ab8-1c3c-4d7b-92ea-24b4c812c653,TXN-001413,2023-12-22T23:00:00,2896.74,EUR,TransferWise,invoice,"Payment from TransferWise - invoice",settled
+b784e429-2993-4b0c-8160-848f835179e7,TXN-001414,2024-01-14T07:00:00,10943.8,EUR,PayPal Holdings,invoice,"Payment from PayPal Holdings - invoice",settled
+2832b4f3-f533-4195-8157-411f06e843b4,TXN-001415,2023-12-25T12:00:00,4266.55,USD,Klarna AB,invoice,"Payment from Klarna AB - invoice",settled
+98809f21-7cf8-4456-9792-b79a25c97453,TXN-001416,2023-12-23T06:00:00,25511.68,USD,Revolut Business,ecommerce,"Payment from Revolut Business - ecommerce",settled
+668ab994-55c7-4080-b2d9-4c3496ca96f3,TXN-001417,2024-01-10T20:00:00,37409.55,EUR,Adyen NV,subscription,"Payment from Adyen NV - subscription",settled
+6e71015e-53bc-4967-93a5-49fe71c4249a,TXN-001418,2024-01-15T01:00:00,21417.82,EUR,Wise Payments,subscription,"Payment from Wise Payments - subscription",settled
+e7693317-fc9f-4297-a774-b5b40b6047b6,TXN-001419,2024-01-02T10:00:00,45877.38,EUR,Klarna AB,ecommerce,"Payment from Klarna AB - ecommerce",settled
+99e4167c-314b-45bd-82e2-b22f9a9ace4d,TXN-001420,2024-01-04T05:00:00,24095.22,EUR,Adyen NV,marketplace,"Payment from Adyen NV - marketplace",settled
+dc315208-c461-43f7-b488-e4b21950c89d,TXN-001421,2023-12-28T17:00:00,19321.32,USD,Square Payments,marketplace,"Payment from Square Payments - marketplace",settled
+4447a348-72f8-4f44-8475-96e7f35cbd18,TXN-001422,2024-01-15T10:00:00,38588.89,USD,Klarna AB,marketplace,"Payment from Klarna AB - marketplace",pending
+01bbe74f-0c95-4107-b0e3-6ecee3713c75,TXN-001423,2023-12-31T21:00:00,7385.49,GBP,Klarna AB,transfer,"Payment from Klarna AB - transfer",settled
+8a40226f-e639-4f42-86db-b0df0f2ff7ec,TXN-001424,2024-01-02T07:00:00,29308.15,EUR,Revolut Business,subscription,"Payment from Revolut Business - subscription",settled
+588863e6-7fa6-4834-8382-8a99a8bfcee9,TXN-001425,2024-01-02T22:00:00,2093.72,EUR,Adyen NV,refund,"Payment from Adyen NV - refund",settled
+062405cc-263e-40f7-acd2-c97c65dd41bf,TXN-001426,2023-12-24T11:00:00,41008.84,USD,Checkout.com,refund,"Payment from Checkout.com - refund",settled
+e7bf44ce-fa1a-4234-a4bb-144dcb4a56b0,TXN-001427,2024-01-07T01:00:00,7022.11,USD,Checkout.com,invoice,"Payment from Checkout.com - invoice",settled
+e678f36d-eb45-4522-9b4a-fc5b5b27423b,TXN-001428,2024-01-10T08:00:00,13184.31,USD,Revolut Business,transfer,"Payment from Revolut Business - transfer",settled
+dd3017f6-85c0-44fd-a18f-057e536f1dec,TXN-001429,2023-12-19T16:00:00,5510.74,EUR,Square Payments,transfer,"Payment from Square Payments - transfer",settled
+e661d273-d075-4de6-8e33-2d113347c214,TXN-001430,2024-01-04T20:00:00,35671.31,USD,Braintree,subscription,"Payment from Braintree - subscription",settled
+d5603fe6-e26c-43c5-8aa0-4c745a49dbde,TXN-001431,2023-12-29T21:00:00,1787.74,EUR,Checkout.com,refund,"Payment from Checkout.com - refund",settled
+87b71368-6c44-4b0d-9086-7a17696288e0,TXN-001432,2023-12-19T21:00:00,1416.42,EUR,Mollie BV,ecommerce,"Payment from Mollie BV - ecommerce",settled
+3860833d-ba78-4d0d-92f5-d95939bf4ed2,TXN-001433,2023-12-29T12:00:00,42760.89,EUR,TransferWise,ecommerce,"Payment from TransferWise - ecommerce",settled
+21c11011-49b7-4f3f-ad46-31b9b1241e73,TXN-001434,2024-01-10T15:00:00,7028.95,USD,Braintree,invoice,"Payment from Braintree - invoice",settled
+6a141b44-c152-4256-a625-72f24d7abb29,TXN-001435,2023-12-28T00:00:00,44612.72,EUR,Revolut Business,refund,"Payment from Revolut Business - refund",settled
+c460deff-6215-46c6-be77-5e55269efa8d,TXN-001436,2024-01-11T04:00:00,35980.51,EUR,PayPal Holdings,transfer,"Payment from PayPal Holdings - transfer",settled
+01817bdf-9bc2-42e3-a646-c89ed63292a7,TXN-001437,2023-12-31T16:00:00,40541.57,GBP,Checkout.com,ecommerce,"Payment from Checkout.com - ecommerce",pending
+e35dc479-0ae8-4073-bbd2-ba002bea825a,TXN-001438,2024-01-13T17:00:00,48378.67,USD,Stripe Inc,invoice,"Payment from Stripe Inc - invoice",settled
+ec9e75b4-47d0-4889-8a51-578a7e60a3c8,TXN-001439,2024-01-15T02:00:00,31150.42,GBP,Stripe Inc,invoice,"Payment from Stripe Inc - invoice",pending
+64732347-2f3d-4f06-a85c-a0bbf2bebb07,TXN-001440,2024-01-14T00:00:00,45515.51,GBP,Checkout.com,ecommerce,"Payment from Checkout.com - ecommerce",settled
+e6767950-45af-43b1-aa78-9e096d2c5dbd,TXN-001441,2023-12-27T09:00:00,12486.2,USD,Stripe Inc,refund,"Payment from Stripe Inc - refund",settled
+dc7d52ad-8e7a-480a-9fcb-edf0d7a9781b,TXN-001442,2023-12-25T03:00:00,23168.37,GBP,Worldpay Ltd,ecommerce,"Payment from Worldpay Ltd - ecommerce",settled
+a097162b-45a6-43f6-b768-b4a19d9d9b92,TXN-001443,2023-12-19T22:00:00,16227.99,EUR,Adyen NV,transfer,"Payment from Adyen NV - transfer",settled
+1e5d00b3-b963-49fa-b935-3e9a32c5c93c,TXN-001444,2024-01-10T07:00:00,17584.59,EUR,Revolut Business,invoice,"Payment from Revolut Business - invoice",settled
+a1ba36aa-f3eb-41ee-ad9e-f4bbfc81580e,TXN-001445,2023-12-27T06:00:00,2713.31,EUR,Wise Payments,marketplace,"Payment from Wise Payments - marketplace",settled
+9124446e-ae45-4dcf-b28e-4a3f126cd80d,TXN-001446,2023-12-30T15:00:00,33165.77,USD,Worldpay Ltd,invoice,"Payment from Worldpay Ltd - invoice",settled
+4f75d0f8-8246-4b5f-be33-a0afc68679ad,TXN-001447,2023-12-30T17:00:00,40488.76,USD,Braintree,transfer,"Payment from Braintree - transfer",settled
+d8bc42eb-e528-4afd-96e1-c635715d29f0,TXN-001448,2023-12-21T08:00:00,30571.09,EUR,Stripe Inc,ecommerce,"Payment from Stripe Inc - ecommerce",settled
+49044fe8-f6c9-420a-97c6-e5dfbb52f76b,TXN-001449,2024-01-07T22:00:00,44647.83,EUR,Klarna AB,ecommerce,"Payment from Klarna AB - ecommerce",settled
+8bbafb3d-9111-4372-9ea2-58bc563b86f8,TXN-001450,2024-01-03T01:00:00,48707.26,EUR,Wise Payments,refund,"Payment from Wise Payments - refund",settled
+d073cfe3-9218-40e3-bedc-6c4756e374dd,TXN-001451,2023-12-28T16:00:00,32221.6,USD,Square Payments,transfer,"Payment from Square Payments - transfer",settled
+7f725603-b281-4b98-9ff5-5a55d5a9d9a9,TXN-001452,2023-12-20T08:00:00,18674.55,GBP,Square Payments,transfer,"Payment from Square Payments - transfer",settled
+1a1afffb-e3b8-43c2-89b4-a06ebe55caeb,TXN-001453,2023-12-19T16:00:00,20289.15,GBP,Square Payments,subscription,"Payment from Square Payments - subscription",settled
+c099bae6-2307-44f3-9319-f1695a5a3c07,TXN-001454,2024-01-05T03:00:00,16492.51,EUR,Mollie BV,subscription,"Payment from Mollie BV - subscription",settled
+85eab10e-b21d-4163-8050-cb23414a33ea,TXN-001455,2024-01-01T13:00:00,20420.42,EUR,Mollie BV,refund,"Payment from Mollie BV - refund",settled
+c719cdbf-60fa-4ed1-ad16-8f93f736d7cb,TXN-001456,2024-01-07T19:00:00,13701.45,USD,Stripe Inc,ecommerce,"Payment from Stripe Inc - ecommerce",settled
+5b7373ef-c0f7-456c-994e-ef3a6e3b4c9d,TXN-001457,2023-12-27T12:00:00,26751.8,USD,Klarna AB,invoice,"Payment from Klarna AB - invoice",settled
+68a65b8e-b99a-4f1e-b26b-997b9fc48fc4,TXN-001458,2024-01-08T13:00:00,13843.6,USD,PayPal Holdings,marketplace,"Payment from PayPal Holdings - marketplace",settled
+699799d4-1c2c-4d07-a7c3-3dd58b51a4af,TXN-001459,2024-01-10T16:00:00,38981.54,EUR,Revolut Business,transfer,"Payment from Revolut Business - transfer",settled
+1c98528a-5902-4977-b5d7-638cb3b346d3,TXN-001460,2024-01-05T22:00:00,21034.64,USD,Square Payments,subscription,"Payment from Square Payments - subscription",settled
+eb4b9ff0-fcbd-4ce3-ae62-5969e82bd73b,TXN-001461,2024-01-14T11:00:00,49131.71,GBP,Braintree,subscription,"Payment from Braintree - subscription",settled
+4aa006de-6514-4ed5-988a-998c7392c037,TXN-001462,2024-01-03T00:00:00,18983.03,EUR,Worldpay Ltd,refund,"Payment from Worldpay Ltd - refund",settled
+87ec6385-364b-4f7e-88bd-906c9a3d21a0,TXN-001463,2024-01-12T13:00:00,21997.52,GBP,Square Payments,ecommerce,"Payment from Square Payments - ecommerce",settled
+c227f0a9-055b-42e8-9b69-4cf51b75676a,TXN-001464,2023-12-23T17:00:00,37294.08,EUR,Wise Payments,marketplace,"Payment from Wise Payments - marketplace",settled
+e29b5714-0476-4f0f-ad34-d1fba2712624,TXN-001465,2023-12-24T18:00:00,10262.33,USD,Adyen NV,subscription,"Payment from Adyen NV - subscription",settled
+bc3ee9d9-e21f-47f4-8655-9a81ff367878,TXN-001466,2023-12-25T06:00:00,22085.03,GBP,TransferWise,invoice,"Payment from TransferWise - invoice",settled
+74cf22eb-fbe9-4175-86ad-684cf95ff46b,TXN-001467,2024-01-14T19:00:00,26041.18,GBP,Adyen NV,marketplace,"Payment from Adyen NV - marketplace",settled
+fd6f940a-2c54-4a1a-81cf-4792608f42c5,TXN-001468,2024-01-12T04:00:00,15188.48,GBP,PayPal Holdings,ecommerce,"Payment from PayPal Holdings - ecommerce",pending
+f0c01199-5493-4633-973c-6d201ea42f8a,TXN-001469,2023-12-18T00:00:00,44217.4,EUR,Mollie BV,refund,"Payment from Mollie BV - refund",settled
+5a14938c-47ca-4f42-a5b7-ff02c2e7a148,TXN-001470,2024-01-11T12:00:00,18494.58,USD,PayPal Holdings,refund,"Payment from PayPal Holdings - refund",settled
+43ea8747-1259-4b10-ac11-e2bb5e21f03a,TXN-001471,2024-01-04T19:00:00,18413.1,GBP,Square Payments,invoice,"Payment from Square Payments - invoice",settled
+5096d1a2-7e62-4d67-a6ce-5ce8a978520b,TXN-001472,2023-12-28T14:00:00,36433.72,GBP,Worldpay Ltd,marketplace,"Payment from Worldpay Ltd - marketplace",settled
+38fc321f-93b9-497e-b5b1-b9fcd52c62ad,TXN-001473,2024-01-15T22:00:00,27216.94,EUR,Checkout.com,subscription,"Payment from Checkout.com - subscription",settled
+6dc96b47-91f7-42ee-90d9-5068630a8bc0,TXN-001474,2023-12-21T18:00:00,30746.73,USD,Revolut Business,refund,"Payment from Revolut Business - refund",settled
+504cd45e-e9bb-4fbc-8617-d7247a104806,TXN-001475,2023-12-30T17:00:00,36514.61,USD,Wise Payments,invoice,"Payment from Wise Payments - invoice",settled
+6cd22bdd-06f1-4a84-bd67-d8f6ccc729c6,TXN-001476,2024-01-10T12:00:00,16780.49,USD,Checkout.com,transfer,"Payment from Checkout.com - transfer",settled
+c99f8491-4d4b-4df9-89aa-22b7e0483847,TXN-001477,2023-12-26T00:00:00,26291.19,EUR,Revolut Business,invoice,"Payment from Revolut Business - invoice",settled
+2f74d1a4-a04d-4e73-ae07-49d29f3a382c,TXN-001478,2024-01-10T20:00:00,38944.66,EUR,Checkout.com,transfer,"Payment from Checkout.com - transfer",settled
+f68eebef-7ce1-49eb-a17e-ae23d228f2ac,TXN-001479,2023-12-24T05:00:00,48369.84,GBP,Klarna AB,ecommerce,"Payment from Klarna AB - ecommerce",settled
+4289f0a8-e109-46fd-9324-23e256b95206,TXN-001480,2024-01-10T21:00:00,12869.39,EUR,Square Payments,marketplace,"Payment from Square Payments - marketplace",settled
+1a7356f1-83ef-499a-a485-58ec7a411bd2,TXN-001481,2024-01-03T01:00:00,31323.12,USD,Adyen NV,ecommerce,"Payment from Adyen NV - ecommerce",settled
+557b9571-cb02-4d99-bbdf-bd47fa6a0640,TXN-001482,2023-12-22T02:00:00,2833.75,GBP,Checkout.com,marketplace,"Payment from Checkout.com - marketplace",settled
+f083cc3f-08a5-4a69-9b33-1900926321fd,TXN-001483,2023-12-18T02:00:00,10844.37,USD,Square Payments,invoice,"Payment from Square Payments - invoice",pending
+139c57fc-6b21-4ee4-8673-f9fcf3246426,TXN-001484,2024-01-12T15:00:00,3607.32,EUR,PayPal Holdings,marketplace,"Payment from PayPal Holdings - marketplace",settled
+17d351c6-cf97-4a29-ad97-bfe5aeb69ea6,TXN-001485,2024-01-13T14:00:00,10569.75,USD,Adyen NV,transfer,"Payment from Adyen NV - transfer",settled
+eeda94b0-cae4-4d8e-a3bb-ace7b08b5922,TXN-001486,2023-12-17T17:00:00,14755.41,GBP,Stripe Inc,marketplace,"Payment from Stripe Inc - marketplace",settled
+e31fbab1-1534-4c82-9629-ae72907bc31b,TXN-001487,2024-01-08T21:00:00,10072.71,EUR,Square Payments,marketplace,"Payment from Square Payments - marketplace",settled
+d392aab9-c354-4d85-a709-c0f359bb457c,TXN-001488,2023-12-17T11:00:00,8709.98,USD,Mollie BV,refund,"Payment from Mollie BV - refund",settled
+a284066a-ffd7-43f3-9967-af2c91931127,TXN-001489,2023-12-30T02:00:00,9159.6,EUR,PayPal Holdings,refund,"Payment from PayPal Holdings - refund",settled
+28c2a87a-1e93-4bf2-9cb5-798096ef09f2,TXN-001490,2024-01-06T16:00:00,35984.27,EUR,Braintree,refund,"Payment from Braintree - refund",settled
+4f316e19-54fc-4b40-aa3f-6c98db119644,TXN-001491,2024-01-01T10:00:00,47552.34,GBP,Wise Payments,refund,"Payment from Wise Payments - refund",settled
+8f7ed3b9-ee1d-4757-9a09-0e2e3cfe843c,TXN-001492,2023-12-18T22:00:00,12107.5,GBP,Adyen NV,transfer,"Payment from Adyen NV - transfer",pending
+01220f8b-7cbf-4b23-853c-d5535c7a081a,TXN-001493,2024-01-06T13:00:00,48022.22,USD,PayPal Holdings,refund,"Payment from PayPal Holdings - refund",pending
+993da219-0d46-44cc-9a18-d60b75834418,TXN-001494,2024-01-15T09:00:00,46104.39,USD,Checkout.com,ecommerce,"Payment from Checkout.com - ecommerce",settled
+41a4d922-ca34-4b0a-ae2c-177c697d08df,TXN-001495,2024-01-08T12:00:00,4311.47,USD,Revolut Business,transfer,"Payment from Revolut Business - transfer",settled
+c907a476-20ac-4982-896b-4850ca633bad,TXN-001496,2024-01-09T01:00:00,46757.37,EUR,Worldpay Ltd,transfer,"Payment from Worldpay Ltd - transfer",settled
+33814d1d-1121-42c4-987c-1b76f29592ab,TXN-001497,2024-01-06T01:00:00,41519.55,USD,Wise Payments,invoice,"Payment from Wise Payments - invoice",settled
+128cc235-01e4-4b79-80f6-b345ee3451df,TXN-001498,2023-12-29T02:00:00,7924.09,GBP,Revolut Business,marketplace,"Payment from Revolut Business - marketplace",settled
+e0183e43-a56c-4c27-8385-8468bf84adeb,TXN-001499,2024-01-14T13:00:00,23487.44,USD,Braintree,refund,"Payment from Braintree - refund",settled
+fdd327c1-c480-4424-b996-31bbf6de5d02,TXN-009000,2024-01-10T14:00:00,3023.3,USD,PayPal Holdings,ecommerce,"Payment from PayPal Holdings - ecommerce",settled
+8a964661-3d54-4a9e-9933-f14e6494b1be,TXN-009001,2024-01-09T16:00:00,282.55,USD,TransferWise,ecommerce,"Payment from TransferWise - ecommerce",settled
+64c8a70c-868d-4e93-a06c-c66a0cc17223,TXN-009002,2024-01-14T09:00:00,879.82,USD,TransferWise,ecommerce,"Payment from TransferWise - ecommerce",settled
+c0acdd09-88e1-47a1-8a66-cb7199539428,TXN-009003,2024-01-10T13:00:00,3174.89,USD,Braintree,ecommerce,"Payment from Braintree - ecommerce",settled
+10cce126-d3a8-4948-810f-70acb65d16e6,TXN-009004,2024-01-06T11:00:00,4466.64,USD,Mollie BV,ecommerce,"Payment from Mollie BV - ecommerce",settled
+662d2c27-269b-4bee-80fb-8e30421b6cb1,TXN-009005,2024-01-15T10:00:00,408.75,USD,Checkout.com,ecommerce,"Payment from Checkout.com - ecommerce",settled
+fd2aab97-27f3-4729-bd78-62589d0d4bab,TXN-009006,2024-01-08T13:00:00,2848.35,USD,TransferWise,ecommerce,"Payment from TransferWise - ecommerce",settled
+69fec718-c430-4e27-92bc-fd6ebb7586e1,TXN-009007,2024-01-02T10:00:00,4388.54,USD,Revolut Business,ecommerce,"Payment from Revolut Business - ecommerce",settled
+3c2f9623-d31d-4fa6-8f54-c8ba832c5db0,TXN-009008,2024-01-14T15:00:00,4195.68,USD,Stripe Inc,ecommerce,"Payment from Stripe Inc - ecommerce",settled
+ce5a30ae-fdd6-4a03-82a3-6e7451d045fc,TXN-009009,2024-01-12T11:00:00,4260.29,USD,Klarna AB,ecommerce,"Payment from Klarna AB - ecommerce",settled
+31956f58-5281-4fbc-9492-1f5566f92b0f,TXN-009010,2024-01-10T19:00:00,1068.94,USD,Mollie BV,ecommerce,"Payment from Mollie BV - ecommerce",settled
+d545a951-8704-4f48-a3e0-94f265f2715f,TXN-009011,2024-01-03T10:00:00,3176.38,USD,Worldpay Ltd,ecommerce,"Payment from Worldpay Ltd - ecommerce",settled
+bd297840-50f8-4309-a0e0-d616fbf5260d,TXN-009012,2024-01-10T14:00:00,4950.08,USD,Checkout.com,ecommerce,"Payment from Checkout.com - ecommerce",settled
+8f525f54-367f-4915-9462-c4d22afe3f50,TXN-009013,2024-01-15T01:00:00,3614.08,USD,Worldpay Ltd,ecommerce,"Payment from Worldpay Ltd - ecommerce",settled
+ff9a3edf-6d57-4ce7-9e87-38860024313f,TXN-009014,2024-01-14T17:00:00,1163.28,USD,Wise Payments,ecommerce,"Payment from Wise Payments - ecommerce",settled
+34ca7390-5227-4f98-892d-ac8d30ed3a7c,TXN-009015,2024-01-05T15:00:00,3162.65,USD,Worldpay Ltd,ecommerce,"Payment from Worldpay Ltd - ecommerce",settled
+d84c53d9-e234-4e97-bc77-ef711f7bcc20,TXN-009016,2024-01-12T22:00:00,134.1,USD,Checkout.com,ecommerce,"Payment from Checkout.com - ecommerce",settled
+83876d7b-f3eb-41d9-a749-413c796cf17c,TXN-009017,2024-01-06T20:00:00,2468.06,USD,PayPal Holdings,ecommerce,"Payment from PayPal Holdings - ecommerce",settled
+bffac404-6d6d-444f-8649-f2c86578f49f,TXN-009018,2024-01-14T01:00:00,2883.28,USD,Stripe Inc,ecommerce,"Payment from Stripe Inc - ecommerce",settled
+bb27c87c-d279-450b-a143-26caf0570c61,TXN-009019,2024-01-15T09:00:00,273.65,USD,Wise Payments,ecommerce,"Payment from Wise Payments - ecommerce",settled
+b85da472-0c35-4f17-a1c6-537f55e19d82,TXN-009020,2024-01-10T17:00:00,1898.49,USD,Worldpay Ltd,ecommerce,"Payment from Worldpay Ltd - ecommerce",settled
+e119d0a2-48b6-48ec-b72c-bb3eb8c137fa,TXN-009021,2024-01-10T12:00:00,967.26,USD,Worldpay Ltd,ecommerce,"Payment from Worldpay Ltd - ecommerce",settled
+87e170f8-a320-42e7-a8a7-58dfe9e173a8,TXN-009022,2024-01-13T14:00:00,1032.85,USD,Mollie BV,ecommerce,"Payment from Mollie BV - ecommerce",settled
+245b87c6-4dae-45ed-b06d-2794e4d68251,TXN-009023,2024-01-08T23:00:00,1855.52,USD,PayPal Holdings,ecommerce,"Payment from PayPal Holdings - ecommerce",settled
+43b445fa-5c59-4140-9c06-7ad17833e222,TXN-009024,2024-01-14T23:00:00,4371.44,USD,Stripe Inc,ecommerce,"Payment from Stripe Inc - ecommerce",settled
+8aa1bb38-5450-4fd3-9e82-ed48b009ca66,TXN-009025,2024-01-08T07:00:00,3126.78,USD,Braintree,ecommerce,"Payment from Braintree - ecommerce",settled
+1eee6004-280e-48d1-97c3-c8f9a4edc0e8,TXN-009026,2024-01-13T02:00:00,3454.27,USD,Square Payments,ecommerce,"Payment from Square Payments - ecommerce",settled
+35e18fef-67af-4371-875d-1e97a34f501e,TXN-009027,2024-01-05T20:00:00,2507.8,USD,Braintree,ecommerce,"Payment from Braintree - ecommerce",settled
+3a3adc56-d216-445d-bf0c-6714c3928040,TXN-009028,2024-01-09T15:00:00,4988.31,USD,Square Payments,ecommerce,"Payment from Square Payments - ecommerce",settled
+d17c2571-19fb-4296-8df7-2edd34c677f4,TXN-009029,2024-01-11T02:00:00,1832.16,USD,Checkout.com,ecommerce,"Payment from Checkout.com - ecommerce",settled

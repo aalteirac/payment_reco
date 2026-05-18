@@ -1,0 +1,4070 @@
+[
+  {
+    "id": "a9ffaf2a-b40f-4952-87e9-1af1d62087fd",
+    "bankTransactionRef": "TXN-001000",
+    "paymentRef": "PAY-002000",
+    "amount": 17471.7,
+    "currency": "USD",
+    "settledAt": "2024-01-02T19:24:42",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "3569c187-a1bb-4192-b080-a4e1995524f4",
+    "bankTransactionRef": "TXN-001001",
+    "paymentRef": "PAY-002001",
+    "amount": 1117.7,
+    "currency": "USD",
+    "settledAt": "2024-01-05T01:56:21",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "9d762be9-aaa6-4617-9abe-20a381112cb6",
+    "bankTransactionRef": "TXN-001002",
+    "paymentRef": "PAY-002002",
+    "amount": 31322.23,
+    "currency": "USD",
+    "settledAt": "2024-01-15T13:37:31",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "2343b4f0-b3ad-40c3-b168-66b49555c4e3",
+    "bankTransactionRef": "TXN-001003",
+    "paymentRef": "PAY-002003",
+    "amount": 32285.57,
+    "currency": "USD",
+    "settledAt": "2024-01-10T21:42:35",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "b0d068f5-bb88-470e-9b2a-8b44428a7a85",
+    "bankTransactionRef": "TXN-001004",
+    "paymentRef": "PAY-002004",
+    "amount": 48087.37,
+    "currency": "USD",
+    "settledAt": "2023-12-19T02:56:31",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "2f58fda5-485f-479a-aa94-e6f74f565e5d",
+    "bankTransactionRef": "TXN-001005",
+    "paymentRef": "PAY-002005",
+    "amount": 4264.73,
+    "currency": "GBP",
+    "settledAt": "2024-01-10T23:48:43",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "05e274e3-e8f9-4595-8e38-2f7b8a2b15af",
+    "bankTransactionRef": "TXN-001006",
+    "paymentRef": "PAY-002006",
+    "amount": 26611.37,
+    "currency": "EUR",
+    "settledAt": "2024-01-14T17:08:40",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "4ea36fac-dc50-48fa-839d-97df785c0c89",
+    "bankTransactionRef": "TXN-001007",
+    "paymentRef": "PAY-002007",
+    "amount": 18174.57,
+    "currency": "GBP",
+    "settledAt": "2023-12-27T01:45:01",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "6e1a9486-07ca-4204-9345-40d026d4ec3c",
+    "bankTransactionRef": "TXN-001008",
+    "paymentRef": "PAY-002008",
+    "amount": 28359.06,
+    "currency": "EUR",
+    "settledAt": "2023-12-30T16:01:16",
+    "merchant": "Worldpay Ltd"
+  },
+  {
+    "id": "fac30409-1534-44a3-919a-9a2b414fbccb",
+    "bankTransactionRef": "TXN-001010",
+    "paymentRef": "PAY-002010",
+    "amount": 39749.88,
+    "currency": "USD",
+    "settledAt": "2023-12-24T19:45:29",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "19c193ad-f605-4189-9b93-3f48ffbd93d8",
+    "bankTransactionRef": "TXN-001011",
+    "paymentRef": "PAY-002011",
+    "amount": 45555.56,
+    "currency": "GBP",
+    "settledAt": "2023-12-30T18:38:25",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "38dc4573-8b11-49ff-9b9b-0128313ff7af",
+    "bankTransactionRef": "TXN-001012",
+    "paymentRef": "PAY-002012",
+    "amount": 8769.46,
+    "currency": "USD",
+    "settledAt": "2023-12-25T03:55:31",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "20bf8972-5361-44e2-b112-c4bcb735384a",
+    "bankTransactionRef": "TXN-001013",
+    "paymentRef": "PAY-002013",
+    "amount": 6322.87,
+    "currency": "USD",
+    "settledAt": "2024-01-04T03:37:49",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "7920fa1e-67ff-42b4-997f-7ae6c0abe628",
+    "bankTransactionRef": "TXN-001014",
+    "paymentRef": "PAY-002014",
+    "amount": 10768.66,
+    "currency": "EUR",
+    "settledAt": "2024-01-13T20:46:54",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "8e9ef5bf-2c53-4039-a5a2-671fa6008446",
+    "bankTransactionRef": "TXN-001015",
+    "paymentRef": "PAY-002015",
+    "amount": 44176.71,
+    "currency": "EUR",
+    "settledAt": "2023-12-22T01:40:19",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "2bdbff2c-2ed3-42b5-80e9-0ca95da5f653",
+    "bankTransactionRef": "TXN-001017",
+    "paymentRef": "PAY-002017",
+    "amount": 20385.01,
+    "currency": "EUR",
+    "settledAt": "2023-12-23T22:39:25",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "926a2150-91ae-4f41-bff8-85f5d8f3af5e",
+    "bankTransactionRef": "TXN-001018",
+    "paymentRef": "PAY-002018",
+    "amount": 39441.28,
+    "currency": "EUR",
+    "settledAt": "2024-01-14T02:56:19",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "247dd538-7821-4809-af16-75574fa78ec2",
+    "bankTransactionRef": "TXN-001019",
+    "paymentRef": "PAY-002019",
+    "amount": 45374.87,
+    "currency": "USD",
+    "settledAt": "2023-12-21T06:34:47",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "14144a01-3ad1-418d-8aa0-e7e9d01dc2de",
+    "bankTransactionRef": "TXN-001020",
+    "paymentRef": "PAY-002020",
+    "amount": 26680.86,
+    "currency": "USD",
+    "settledAt": "2024-01-09T02:55:15",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "87612ba7-fffe-4941-acd3-18c73e7ed4c7",
+    "bankTransactionRef": "TXN-001021",
+    "paymentRef": "PAY-002021",
+    "amount": 9094.39,
+    "currency": "EUR",
+    "settledAt": "2024-01-10T14:11:04",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "f3aa9b16-509b-4b09-9720-bf3853f1385c",
+    "bankTransactionRef": "TXN-001022",
+    "paymentRef": "PAY-002022",
+    "amount": 38072.55,
+    "currency": "USD",
+    "settledAt": "2023-12-18T17:33:59",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "b12c7ca2-f2b9-4aaa-a8db-7b6eb9f5a9fc",
+    "bankTransactionRef": "TXN-001023",
+    "paymentRef": "PAY-002023",
+    "amount": 22588.91,
+    "currency": "EUR",
+    "settledAt": "2024-01-16T21:17:51",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "8c32dc92-766c-44cb-856d-e179246952aa",
+    "bankTransactionRef": "TXN-001024",
+    "paymentRef": "PAY-002024",
+    "amount": 16805.31,
+    "currency": "EUR",
+    "settledAt": "2023-12-21T02:59:49",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "fc5043cc-6c46-4eb2-ac25-41063c2d3422",
+    "bankTransactionRef": "TXN-001025",
+    "paymentRef": "PAY-002025",
+    "amount": 12871.42,
+    "currency": "EUR",
+    "settledAt": "2023-12-20T03:43:47",
+    "merchant": "Worldpay Ltd"
+  },
+  {
+    "id": "c705ffe7-534a-4b58-943c-42d218a02aa4",
+    "bankTransactionRef": "TXN-001026",
+    "paymentRef": "PAY-002026",
+    "amount": 4423.75,
+    "currency": "EUR",
+    "settledAt": "2023-12-20T02:17:07",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "92fe24e7-8e08-4a4f-b6c6-101bc004a5a3",
+    "bankTransactionRef": "TXN-001027",
+    "paymentRef": "PAY-002027",
+    "amount": 884.89,
+    "currency": "EUR",
+    "settledAt": "2024-01-03T04:49:03",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "c49f6147-bfde-4e48-b194-6a2146160540",
+    "bankTransactionRef": "TXN-001028",
+    "paymentRef": "PAY-002028",
+    "amount": 48801.17,
+    "currency": "USD",
+    "settledAt": "2024-01-10T04:39:46",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "0e95212c-0925-4de5-828c-e474eecf7ddd",
+    "bankTransactionRef": "TXN-001029",
+    "paymentRef": "PAY-002029",
+    "amount": 27936.67,
+    "currency": "USD",
+    "settledAt": "2024-01-17T09:59:27",
+    "merchant": "TransferWise"
+  },
+  {
+    "id": "c5837e1a-d891-4d38-8c29-40cc969ba6c3",
+    "bankTransactionRef": "TXN-001030",
+    "paymentRef": "PAY-002030",
+    "amount": 47664.26,
+    "currency": "USD",
+    "settledAt": "2024-01-05T21:14:46",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "3df1b84a-5fae-43e4-a622-43af6191d73a",
+    "bankTransactionRef": "TXN-001031",
+    "paymentRef": "PAY-002031",
+    "amount": 46139.63,
+    "currency": "USD",
+    "settledAt": "2023-12-29T12:36:12",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "f821f6df-ee76-441d-b0cd-8589d0b40796",
+    "bankTransactionRef": "TXN-001032",
+    "paymentRef": "PAY-002032",
+    "amount": 15927.03,
+    "currency": "GBP",
+    "settledAt": "2023-12-28T02:26:26",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "23bfbd3a-d961-40cb-be29-9b1ca4d41c3d",
+    "bankTransactionRef": "TXN-001033",
+    "paymentRef": "PAY-002033",
+    "amount": 36442.9,
+    "currency": "GBP",
+    "settledAt": "2024-01-05T09:08:52",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "b720f805-0d5a-409e-9a0e-0489f07b77a1",
+    "bankTransactionRef": "TXN-001034",
+    "paymentRef": "PAY-002034",
+    "amount": 18311.24,
+    "currency": "EUR",
+    "settledAt": "2024-01-03T06:46:48",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "c7518dcf-2596-43ac-b864-09be8abbaac3",
+    "bankTransactionRef": "TXN-001035",
+    "paymentRef": "PAY-002035",
+    "amount": 14680.58,
+    "currency": "USD",
+    "settledAt": "2023-12-27T02:13:07",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "de9e94ab-94a7-4f6c-a74f-d63aae69cc08",
+    "bankTransactionRef": "TXN-001036",
+    "paymentRef": "PAY-002036",
+    "amount": 39894.84,
+    "currency": "USD",
+    "settledAt": "2023-12-25T04:40:38",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "a6fe4658-7331-40ad-9378-1f91b72fcc63",
+    "bankTransactionRef": "TXN-001037",
+    "paymentRef": "PAY-002037",
+    "amount": 36793.68,
+    "currency": "EUR",
+    "settledAt": "2023-12-24T19:55:29",
+    "merchant": "Wise Payments"
+  },
+  {
+    "id": "56e0b56c-3489-4660-8f12-0573d625ebb2",
+    "bankTransactionRef": "TXN-001038",
+    "paymentRef": "PAY-002038",
+    "amount": 17745.92,
+    "currency": "USD",
+    "settledAt": "2023-12-27T19:52:44",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "4a52d8fb-78a1-47f8-aeb3-8401ba7a8093",
+    "bankTransactionRef": "TXN-001039",
+    "paymentRef": "PAY-002039",
+    "amount": 7136.69,
+    "currency": "GBP",
+    "settledAt": "2023-12-28T10:37:19",
+    "merchant": "Wise Payments"
+  },
+  {
+    "id": "a8bb68c1-cb29-468e-b89e-f28375fc96ef",
+    "bankTransactionRef": "TXN-001040",
+    "paymentRef": "PAY-002040",
+    "amount": 14146.62,
+    "currency": "EUR",
+    "settledAt": "2024-01-11T01:33:38",
+    "merchant": "Wise Payments"
+  },
+  {
+    "id": "692dfe3e-cff5-4fcd-b25c-675447f92010",
+    "bankTransactionRef": "TXN-001042",
+    "paymentRef": "PAY-002042",
+    "amount": 42060.08,
+    "currency": "GBP",
+    "settledAt": "2023-12-20T05:10:43",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "ceeb1a0f-13ac-4171-99d6-ae7366762902",
+    "bankTransactionRef": "TXN-001043",
+    "paymentRef": "PAY-002043",
+    "amount": 32639.58,
+    "currency": "EUR",
+    "settledAt": "2023-12-22T19:18:25",
+    "merchant": "Worldpay Ltd"
+  },
+  {
+    "id": "3a68662b-e0ea-416d-8e54-5ba4b3113e96",
+    "bankTransactionRef": "TXN-001044",
+    "paymentRef": "PAY-002044",
+    "amount": 20767.25,
+    "currency": "GBP",
+    "settledAt": "2024-01-13T16:40:45",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "bf125112-eb5b-48f8-8888-b0c7a7868785",
+    "bankTransactionRef": "TXN-001045",
+    "paymentRef": "PAY-002045",
+    "amount": 40381.69,
+    "currency": "USD",
+    "settledAt": "2024-01-04T00:45:37",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "5e820f4b-6764-4233-bf4e-c4697d981d7f",
+    "bankTransactionRef": "TXN-001046",
+    "paymentRef": "PAY-002046",
+    "amount": 26159.4,
+    "currency": "GBP",
+    "settledAt": "2024-01-12T03:31:05",
+    "merchant": "TransferWise"
+  },
+  {
+    "id": "d4d36e34-7f5b-48ec-ab17-85d70b073451",
+    "bankTransactionRef": "TXN-001047",
+    "paymentRef": "PAY-002047",
+    "amount": 38707.14,
+    "currency": "USD",
+    "settledAt": "2024-01-04T05:33:35",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "96be1a0b-bdaa-4224-9dc1-5e72e5268002",
+    "bankTransactionRef": "TXN-001048",
+    "paymentRef": "PAY-002048",
+    "amount": 32495.96,
+    "currency": "GBP",
+    "settledAt": "2024-01-07T14:27:47",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "8f6c4beb-2203-46fd-aeb1-f1ccf16a99d7",
+    "bankTransactionRef": "TXN-001049",
+    "paymentRef": "PAY-002049",
+    "amount": 22745.95,
+    "currency": "GBP",
+    "settledAt": "2024-01-16T00:49:05",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "d3bad6a8-a22e-4ac5-8dd0-a0270dee7269",
+    "bankTransactionRef": "TXN-001050",
+    "paymentRef": "PAY-002050",
+    "amount": 16432.15,
+    "currency": "GBP",
+    "settledAt": "2023-12-21T14:19:09",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "90bf0fcf-60f6-4508-99e2-9af4272b37b9",
+    "bankTransactionRef": "TXN-001051",
+    "paymentRef": "PAY-002051",
+    "amount": 36703.46,
+    "currency": "EUR",
+    "settledAt": "2024-01-05T09:41:48",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "67ca27ec-dfad-4867-8538-01e7db85dc84",
+    "bankTransactionRef": "TXN-001052",
+    "paymentRef": "PAY-002052",
+    "amount": 20771.88,
+    "currency": "EUR",
+    "settledAt": "2023-12-27T05:51:35",
+    "merchant": "Wise Payments"
+  },
+  {
+    "id": "a02146e7-f377-43b4-bc78-14a8987b759d",
+    "bankTransactionRef": "TXN-001054",
+    "paymentRef": "PAY-002054",
+    "amount": 47180.02,
+    "currency": "EUR",
+    "settledAt": "2023-12-19T23:39:19",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "9b2f1c1a-b20b-495d-847e-9eef4e1d9cbc",
+    "bankTransactionRef": "TXN-001055",
+    "paymentRef": "PAY-002055",
+    "amount": 40339.99,
+    "currency": "GBP",
+    "settledAt": "2023-12-27T20:20:40",
+    "merchant": "Worldpay Ltd"
+  },
+  {
+    "id": "9391fd1b-30bd-4879-a52a-847a75a03082",
+    "bankTransactionRef": "TXN-001056",
+    "paymentRef": "PAY-002056",
+    "amount": 28526.02,
+    "currency": "USD",
+    "settledAt": "2024-01-09T07:12:48",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "0e100639-84ff-456f-b8be-704569ba5783",
+    "bankTransactionRef": "TXN-001057",
+    "paymentRef": "PAY-002057",
+    "amount": 10409.94,
+    "currency": "GBP",
+    "settledAt": "2024-01-16T20:23:59",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "d282f4b3-00ab-449f-9325-86dbff346c0f",
+    "bankTransactionRef": "TXN-001058",
+    "paymentRef": "PAY-002058",
+    "amount": 10967.59,
+    "currency": "USD",
+    "settledAt": "2024-01-07T18:06:44",
+    "merchant": "TransferWise"
+  },
+  {
+    "id": "9271eb01-3f3f-41c6-aadb-a9fd6f28bb2a",
+    "bankTransactionRef": "TXN-001059",
+    "paymentRef": "PAY-002059",
+    "amount": 21917.43,
+    "currency": "EUR",
+    "settledAt": "2023-12-28T05:02:04",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "992f279c-f9d4-403e-9ea3-c1b7242836d6",
+    "bankTransactionRef": "TXN-001060",
+    "paymentRef": "PAY-002060",
+    "amount": 5562.29,
+    "currency": "GBP",
+    "settledAt": "2023-12-27T04:11:53",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "dd03d5e8-67db-4bea-ae69-431ee7457763",
+    "bankTransactionRef": "TXN-001061",
+    "paymentRef": "PAY-002061",
+    "amount": 18751.74,
+    "currency": "USD",
+    "settledAt": "2024-01-18T02:26:31",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "d7847975-358f-4377-9684-7703ab64f4d2",
+    "bankTransactionRef": "TXN-001062",
+    "paymentRef": "PAY-002062",
+    "amount": 47074.31,
+    "currency": "GBP",
+    "settledAt": "2024-01-06T19:38:50",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "4ca6731a-0462-4d69-bd9c-747790e6ad52",
+    "bankTransactionRef": "TXN-001063",
+    "paymentRef": "PAY-002063",
+    "amount": 16222.89,
+    "currency": "EUR",
+    "settledAt": "2024-01-16T10:05:38",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "55d16f16-2759-48af-bfc2-76a39ca9c421",
+    "bankTransactionRef": "TXN-001064",
+    "paymentRef": "PAY-002064",
+    "amount": 26535.93,
+    "currency": "GBP",
+    "settledAt": "2024-01-13T16:42:20",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "d2566b4f-fda1-4286-a22a-775b4900ea5f",
+    "bankTransactionRef": "TXN-001066",
+    "paymentRef": "PAY-002066",
+    "amount": 33297.8,
+    "currency": "GBP",
+    "settledAt": "2023-12-28T06:26:28",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "5db4c601-bb5a-424d-a095-ee9078e4f930",
+    "bankTransactionRef": "TXN-001067",
+    "paymentRef": "PAY-002067",
+    "amount": 48135.94,
+    "currency": "EUR",
+    "settledAt": "2024-01-07T17:54:39",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "692ec513-5a8c-47a4-b970-0d88dcc76306",
+    "bankTransactionRef": "TXN-001068",
+    "paymentRef": "PAY-002068",
+    "amount": 6003.25,
+    "currency": "USD",
+    "settledAt": "2023-12-25T05:03:05",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "570baa15-9410-479f-8626-ba5bc74ab4b7",
+    "bankTransactionRef": "TXN-001069",
+    "paymentRef": "PAY-002069",
+    "amount": 1424.96,
+    "currency": "GBP",
+    "settledAt": "2024-01-07T18:36:13",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "e4d8861d-6d48-4795-9ca3-a4c5ede42b39",
+    "bankTransactionRef": "TXN-001070",
+    "paymentRef": "PAY-002070",
+    "amount": 49567.93,
+    "currency": "EUR",
+    "settledAt": "2023-12-24T15:29:48",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "18211bc1-9421-425f-8768-0cb34f397144",
+    "bankTransactionRef": "TXN-001071",
+    "paymentRef": "PAY-002071",
+    "amount": 9592.63,
+    "currency": "GBP",
+    "settledAt": "2023-12-22T18:19:48",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "c3437890-125f-48c3-ab51-d5db2f717464",
+    "bankTransactionRef": "TXN-001072",
+    "paymentRef": "PAY-002072",
+    "amount": 43670.76,
+    "currency": "GBP",
+    "settledAt": "2023-12-31T12:47:27",
+    "merchant": "Worldpay Ltd"
+  },
+  {
+    "id": "668d3775-4770-4995-998b-81d47b068164",
+    "bankTransactionRef": "TXN-001073",
+    "paymentRef": "PAY-002073",
+    "amount": 36322.32,
+    "currency": "EUR",
+    "settledAt": "2023-12-30T23:07:48",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "075b6059-c8ac-4be2-aac4-550e2450bc7c",
+    "bankTransactionRef": "TXN-001074",
+    "paymentRef": "PAY-002074",
+    "amount": 39634.25,
+    "currency": "EUR",
+    "settledAt": "2023-12-26T09:26:27",
+    "merchant": "Wise Payments"
+  },
+  {
+    "id": "b44d3e22-89a3-440b-ad53-2ba9125a9d30",
+    "bankTransactionRef": "TXN-001075",
+    "paymentRef": "PAY-002075",
+    "amount": 5137.16,
+    "currency": "USD",
+    "settledAt": "2024-01-08T10:18:50",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "38a27449-3266-46aa-ad5d-f11a12a764a3",
+    "bankTransactionRef": "TXN-001076",
+    "paymentRef": "PAY-002076",
+    "amount": 45482.28,
+    "currency": "GBP",
+    "settledAt": "2023-12-24T21:25:59",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "e23fbe0a-3091-4b6d-ba02-962c5f8afb7f",
+    "bankTransactionRef": "TXN-001077",
+    "paymentRef": "PAY-002077",
+    "amount": 16519.95,
+    "currency": "EUR",
+    "settledAt": "2024-01-14T18:50:11",
+    "merchant": "TransferWise"
+  },
+  {
+    "id": "4d3f6c38-c268-4e02-b663-434b811d4d95",
+    "bankTransactionRef": "TXN-001078",
+    "paymentRef": "PAY-002078",
+    "amount": 42157.21,
+    "currency": "USD",
+    "settledAt": "2023-12-20T07:11:48",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "313f8345-e698-47ca-8c11-6f48079c055f",
+    "bankTransactionRef": "TXN-001079",
+    "paymentRef": "PAY-002079",
+    "amount": 35671.21,
+    "currency": "EUR",
+    "settledAt": "2024-01-05T10:50:02",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "d12e7545-81aa-4d42-ace9-166af597b679",
+    "bankTransactionRef": "TXN-001081",
+    "paymentRef": "PAY-002081",
+    "amount": 3314.86,
+    "currency": "USD",
+    "settledAt": "2023-12-29T11:21:50",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "1d5c3209-5f84-4b2a-8732-8d7d88ec9788",
+    "bankTransactionRef": "TXN-001083",
+    "paymentRef": "PAY-002083",
+    "amount": 27798.79,
+    "currency": "USD",
+    "settledAt": "2024-01-04T16:12:31",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "df1ed58e-6146-479a-ac62-a040d8943c57",
+    "bankTransactionRef": "TXN-001084",
+    "paymentRef": "PAY-002084",
+    "amount": 7798.85,
+    "currency": "EUR",
+    "settledAt": "2024-01-04T13:40:47",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "00777bbb-01dc-494a-bb9a-4c438787b540",
+    "bankTransactionRef": "TXN-001085",
+    "paymentRef": "PAY-002085",
+    "amount": 26992.31,
+    "currency": "EUR",
+    "settledAt": "2023-12-25T19:31:46",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "e14c95d1-3b44-4f4e-98f7-8ff8a6167318",
+    "bankTransactionRef": "TXN-001086",
+    "paymentRef": "PAY-002086",
+    "amount": 39821.61,
+    "currency": "EUR",
+    "settledAt": "2023-12-21T12:05:47",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "462b5068-e630-46c2-be10-cda80f381408",
+    "bankTransactionRef": "TXN-001087",
+    "paymentRef": "PAY-002087",
+    "amount": 27781.73,
+    "currency": "USD",
+    "settledAt": "2024-01-12T04:20:18",
+    "merchant": "TransferWise"
+  },
+  {
+    "id": "250b3f01-0cdd-4658-9769-5e1bcf30e3f8",
+    "bankTransactionRef": "TXN-001088",
+    "paymentRef": "PAY-002088",
+    "amount": 45718.84,
+    "currency": "USD",
+    "settledAt": "2024-01-14T08:09:49",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "66228212-4fa8-45af-9be6-6f2d2500ae2d",
+    "bankTransactionRef": "TXN-001091",
+    "paymentRef": "PAY-002091",
+    "amount": 9911.57,
+    "currency": "GBP",
+    "settledAt": "2024-01-03T21:15:06",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "779b99f1-863e-4725-9148-c7decaa5f1e2",
+    "bankTransactionRef": "TXN-001092",
+    "paymentRef": "PAY-002092",
+    "amount": 37331.32,
+    "currency": "GBP",
+    "settledAt": "2024-01-11T14:55:09",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "ab035b03-e3b1-412f-801b-9cfe4493941c",
+    "bankTransactionRef": "TXN-001093",
+    "paymentRef": "PAY-002093",
+    "amount": 13178.78,
+    "currency": "EUR",
+    "settledAt": "2024-01-07T05:27:08",
+    "merchant": "Worldpay Ltd"
+  },
+  {
+    "id": "b6ecdb4b-e0c2-45c9-938d-4143466762e7",
+    "bankTransactionRef": "TXN-001094",
+    "paymentRef": "PAY-002094",
+    "amount": 28073.11,
+    "currency": "EUR",
+    "settledAt": "2024-01-09T00:22:10",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "1d787c2d-df59-43ae-b3e1-37d7f608bea0",
+    "bankTransactionRef": "TXN-001095",
+    "paymentRef": "PAY-002095",
+    "amount": 28075.64,
+    "currency": "GBP",
+    "settledAt": "2024-01-08T03:12:45",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "28ebb02c-a1a8-42bd-af02-9ae8e668e52a",
+    "bankTransactionRef": "TXN-001096",
+    "paymentRef": "PAY-002096",
+    "amount": 42749.5,
+    "currency": "EUR",
+    "settledAt": "2024-01-12T05:42:12",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "69acb3bb-430e-40ab-abf5-0b6747943f57",
+    "bankTransactionRef": "TXN-001097",
+    "paymentRef": "PAY-002097",
+    "amount": 12088.9,
+    "currency": "USD",
+    "settledAt": "2024-01-07T10:10:02",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "0366f0f5-89ae-4368-a744-944446177a83",
+    "bankTransactionRef": "TXN-001098",
+    "paymentRef": "PAY-002098",
+    "amount": 41204.95,
+    "currency": "GBP",
+    "settledAt": "2024-01-05T06:31:54",
+    "merchant": "Wise Payments"
+  },
+  {
+    "id": "22b67ce1-b9cc-48ae-9d48-7c7be95377cd",
+    "bankTransactionRef": "TXN-001099",
+    "paymentRef": "PAY-002099",
+    "amount": 42548.18,
+    "currency": "EUR",
+    "settledAt": "2023-12-20T03:54:25",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "a9ee2b4d-d065-495b-a0c2-03f175205734",
+    "bankTransactionRef": "TXN-001100",
+    "paymentRef": "PAY-002100",
+    "amount": 16012.77,
+    "currency": "EUR",
+    "settledAt": "2024-01-06T15:55:15",
+    "merchant": "TransferWise"
+  },
+  {
+    "id": "a4fcec8e-290b-481b-a709-925e830e09e3",
+    "bankTransactionRef": "TXN-001101",
+    "paymentRef": "PAY-002101",
+    "amount": 465.9,
+    "currency": "EUR",
+    "settledAt": "2024-01-06T02:59:25",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "7231b4d3-b043-4e75-8770-c706ff03304a",
+    "bankTransactionRef": "TXN-001102",
+    "paymentRef": "PAY-002102",
+    "amount": 25420.62,
+    "currency": "GBP",
+    "settledAt": "2023-12-30T14:33:36",
+    "merchant": "Worldpay Ltd"
+  },
+  {
+    "id": "4bec28f2-50f2-4ccd-b378-c58d68620dcf",
+    "bankTransactionRef": "TXN-001103",
+    "paymentRef": "PAY-002103",
+    "amount": 47034.19,
+    "currency": "GBP",
+    "settledAt": "2023-12-28T21:50:35",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "03dcb054-f5c5-49b6-b75e-f1cf78346dcc",
+    "bankTransactionRef": "TXN-001104",
+    "paymentRef": "PAY-002104",
+    "amount": 16756.05,
+    "currency": "GBP",
+    "settledAt": "2024-01-15T03:40:54",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "48a7d5bc-e91b-411f-976f-28da01e75781",
+    "bankTransactionRef": "TXN-001105",
+    "paymentRef": "PAY-002105",
+    "amount": 6793.98,
+    "currency": "USD",
+    "settledAt": "2024-01-06T18:02:11",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "12dac845-10a5-4f3f-ad97-62bb899b5215",
+    "bankTransactionRef": "TXN-001106",
+    "paymentRef": "PAY-002106",
+    "amount": 37022.61,
+    "currency": "USD",
+    "settledAt": "2023-12-29T12:08:47",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "db9f9b52-bf50-44e6-bbaf-ad75803a0921",
+    "bankTransactionRef": "TXN-001107",
+    "paymentRef": "PAY-002107",
+    "amount": 48328.56,
+    "currency": "USD",
+    "settledAt": "2023-12-22T17:10:15",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "9aa2900f-7c3c-4eeb-af57-6566a19b65ef",
+    "bankTransactionRef": "TXN-001108",
+    "paymentRef": "PAY-002108",
+    "amount": 47931.69,
+    "currency": "GBP",
+    "settledAt": "2023-12-25T00:03:57",
+    "merchant": "TransferWise"
+  },
+  {
+    "id": "72038a9a-6cb4-41e6-9aa0-377e18c2fd42",
+    "bankTransactionRef": "TXN-001109",
+    "paymentRef": "PAY-002109",
+    "amount": 47753.23,
+    "currency": "USD",
+    "settledAt": "2024-01-14T05:39:21",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "3a0ff5b9-64a2-41dc-b93b-f83067f65f9a",
+    "bankTransactionRef": "TXN-001110",
+    "paymentRef": "PAY-002110",
+    "amount": 36223.48,
+    "currency": "USD",
+    "settledAt": "2024-01-14T18:16:53",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "8c773fed-e6b1-4bd9-b1f0-d0015fb58f6c",
+    "bankTransactionRef": "TXN-001111",
+    "paymentRef": "PAY-002111",
+    "amount": 23827.13,
+    "currency": "EUR",
+    "settledAt": "2024-01-07T20:19:35",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "40fe4760-7f1e-4d30-904d-3ae0c131e7a4",
+    "bankTransactionRef": "TXN-001112",
+    "paymentRef": "PAY-002112",
+    "amount": 9498.63,
+    "currency": "USD",
+    "settledAt": "2023-12-26T08:34:47",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "31f65e5c-d20b-4ec9-b97e-ae780a8c6fa9",
+    "bankTransactionRef": "TXN-001113",
+    "paymentRef": "PAY-002113",
+    "amount": 42730.69,
+    "currency": "EUR",
+    "settledAt": "2024-01-15T15:49:14",
+    "merchant": "Wise Payments"
+  },
+  {
+    "id": "e7e80654-273c-4113-9d99-177a147ff8f1",
+    "bankTransactionRef": "TXN-001114",
+    "paymentRef": "PAY-002114",
+    "amount": 11153.38,
+    "currency": "GBP",
+    "settledAt": "2024-01-07T01:38:47",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "cede72a1-e9bf-42e8-93a6-0697d4b65b72",
+    "bankTransactionRef": "TXN-001115",
+    "paymentRef": "PAY-002115",
+    "amount": 16731.56,
+    "currency": "EUR",
+    "settledAt": "2024-01-04T08:11:25",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "2ad17f3b-bc24-4123-a60b-bc6e907836a5",
+    "bankTransactionRef": "TXN-001116",
+    "paymentRef": "PAY-002116",
+    "amount": 41950.1,
+    "currency": "EUR",
+    "settledAt": "2024-01-16T07:35:15",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "1f66e47a-d085-4b26-8e2f-72af7fc98b06",
+    "bankTransactionRef": "TXN-001117",
+    "paymentRef": "PAY-002117",
+    "amount": 16525.24,
+    "currency": "EUR",
+    "settledAt": "2024-01-04T05:49:05",
+    "merchant": "TransferWise"
+  },
+  {
+    "id": "ff5d996e-e8db-414e-b362-30093432fdc7",
+    "bankTransactionRef": "TXN-001118",
+    "paymentRef": "PAY-002118",
+    "amount": 41985.04,
+    "currency": "EUR",
+    "settledAt": "2024-01-11T03:51:18",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "408ac628-b112-4d10-99e6-d0737340ad4c",
+    "bankTransactionRef": "TXN-001119",
+    "paymentRef": "PAY-002119",
+    "amount": 31092.17,
+    "currency": "EUR",
+    "settledAt": "2023-12-21T05:47:15",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "3eb41b1e-92fe-4bb8-bcf1-eea8af48d14a",
+    "bankTransactionRef": "TXN-001120",
+    "paymentRef": "PAY-002120",
+    "amount": 16062.43,
+    "currency": "USD",
+    "settledAt": "2023-12-19T13:33:15",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "855bc78e-080f-439b-803a-9fb979e82f0e",
+    "bankTransactionRef": "TXN-001121",
+    "paymentRef": "PAY-002121",
+    "amount": 30575.9,
+    "currency": "GBP",
+    "settledAt": "2024-01-02T21:10:48",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "1db7ed6d-dac3-4181-8cfe-db1885828323",
+    "bankTransactionRef": "TXN-001122",
+    "paymentRef": "PAY-002122",
+    "amount": 8262.37,
+    "currency": "USD",
+    "settledAt": "2024-01-13T21:53:29",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "e5e50c4c-858d-4cc5-99c6-2d84b08211fe",
+    "bankTransactionRef": "TXN-001123",
+    "paymentRef": "PAY-002123",
+    "amount": 17995.06,
+    "currency": "GBP",
+    "settledAt": "2024-01-17T04:37:33",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "90f7a346-91ea-4ce8-ac99-346e043acb02",
+    "bankTransactionRef": "TXN-001124",
+    "paymentRef": "PAY-002124",
+    "amount": 13360.62,
+    "currency": "EUR",
+    "settledAt": "2023-12-30T15:58:37",
+    "merchant": "Wise Payments"
+  },
+  {
+    "id": "8e6ab912-65db-40d3-bea3-47c700eedb7b",
+    "bankTransactionRef": "TXN-001125",
+    "paymentRef": "PAY-002125",
+    "amount": 8829.14,
+    "currency": "USD",
+    "settledAt": "2024-01-11T19:47:39",
+    "merchant": "TransferWise"
+  },
+  {
+    "id": "455deff3-16e4-4ce1-a1db-a81dcecae244",
+    "bankTransactionRef": "TXN-001127",
+    "paymentRef": "PAY-002127",
+    "amount": 24881.27,
+    "currency": "USD",
+    "settledAt": "2024-01-01T18:26:37",
+    "merchant": "Worldpay Ltd"
+  },
+  {
+    "id": "028195a5-7547-4b49-a29b-8fa84228ecb7",
+    "bankTransactionRef": "TXN-001130",
+    "paymentRef": "PAY-002130",
+    "amount": 48891.27,
+    "currency": "EUR",
+    "settledAt": "2024-01-04T00:13:45",
+    "merchant": "TransferWise"
+  },
+  {
+    "id": "e7f81442-6a2c-4725-97fc-da6ed14e48fc",
+    "bankTransactionRef": "TXN-001131",
+    "paymentRef": "PAY-002131",
+    "amount": 20319.8,
+    "currency": "USD",
+    "settledAt": "2024-01-11T04:08:41",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "921b77b9-5400-4c65-941f-cefa0fca2d0c",
+    "bankTransactionRef": "TXN-001132",
+    "paymentRef": "PAY-002132",
+    "amount": 37992.51,
+    "currency": "USD",
+    "settledAt": "2023-12-24T07:35:51",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "fc7b0d68-12b1-436c-9c00-66487a00c4d6",
+    "bankTransactionRef": "TXN-001133",
+    "paymentRef": "PAY-002133",
+    "amount": 6452.79,
+    "currency": "USD",
+    "settledAt": "2023-12-23T20:16:06",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "4222f313-53ea-4571-b6c8-ed09afbc84ee",
+    "bankTransactionRef": "TXN-001134",
+    "paymentRef": "PAY-002134",
+    "amount": 9226.66,
+    "currency": "USD",
+    "settledAt": "2024-01-04T03:38:59",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "eb7020e2-d318-4b4b-ad53-de719b958718",
+    "bankTransactionRef": "TXN-001135",
+    "paymentRef": "PAY-002135",
+    "amount": 11243.1,
+    "currency": "EUR",
+    "settledAt": "2023-12-26T01:54:20",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "cab41848-c8ab-4c9b-825c-ef8cc42c8d7a",
+    "bankTransactionRef": "TXN-001136",
+    "paymentRef": "PAY-002136",
+    "amount": 45865.53,
+    "currency": "EUR",
+    "settledAt": "2024-01-11T13:50:18",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "2d295f82-50c0-46dc-ae09-f1bf7c704064",
+    "bankTransactionRef": "TXN-001137",
+    "paymentRef": "PAY-002137",
+    "amount": 37470.49,
+    "currency": "GBP",
+    "settledAt": "2023-12-28T23:04:33",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "3e48fdac-620c-402f-b2d0-69804e5547e2",
+    "bankTransactionRef": "TXN-001138",
+    "paymentRef": "PAY-002138",
+    "amount": 38405.81,
+    "currency": "USD",
+    "settledAt": "2024-01-04T03:46:52",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "c2f96b95-7fcc-4f11-b06f-ce36f3c670fd",
+    "bankTransactionRef": "TXN-001139",
+    "paymentRef": "PAY-002139",
+    "amount": 13147.78,
+    "currency": "GBP",
+    "settledAt": "2024-01-05T22:36:47",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "77f7adcd-a767-46c3-bb67-2393e69f7c3d",
+    "bankTransactionRef": "TXN-001140",
+    "paymentRef": "PAY-002140",
+    "amount": 19240.72,
+    "currency": "GBP",
+    "settledAt": "2024-01-16T12:46:42",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "e69a6a56-7809-4e02-a0bf-e3c263cd1fcf",
+    "bankTransactionRef": "TXN-001141",
+    "paymentRef": "PAY-002141",
+    "amount": 31669.75,
+    "currency": "EUR",
+    "settledAt": "2023-12-30T13:50:37",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "d9db2f28-243e-4009-bf62-5ce34ef21f38",
+    "bankTransactionRef": "TXN-001143",
+    "paymentRef": "PAY-002143",
+    "amount": 17938.04,
+    "currency": "USD",
+    "settledAt": "2024-01-13T02:22:34",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "b33c8d42-4c63-43ac-890d-1b22a26a5a73",
+    "bankTransactionRef": "TXN-001144",
+    "paymentRef": "PAY-002144",
+    "amount": 6691.37,
+    "currency": "USD",
+    "settledAt": "2024-01-09T01:19:55",
+    "merchant": "TransferWise"
+  },
+  {
+    "id": "482ef589-9d4d-4625-8f84-90232ed6f78e",
+    "bankTransactionRef": "TXN-001145",
+    "paymentRef": "PAY-002145",
+    "amount": 24056.23,
+    "currency": "USD",
+    "settledAt": "2023-12-20T22:42:23",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "37aa8139-a5ce-4c64-9fd6-4f586fcbfcb3",
+    "bankTransactionRef": "TXN-001146",
+    "paymentRef": "PAY-002146",
+    "amount": 36514.01,
+    "currency": "USD",
+    "settledAt": "2024-01-09T11:43:07",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "e52e7383-1d25-4ad6-9ecd-dba40a50961e",
+    "bankTransactionRef": "TXN-001147",
+    "paymentRef": "PAY-002147",
+    "amount": 1001.72,
+    "currency": "USD",
+    "settledAt": "2023-12-21T11:15:49",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "495c9f2e-dbc8-4808-8bf2-9c9da538663d",
+    "bankTransactionRef": "TXN-001149",
+    "paymentRef": "PAY-002149",
+    "amount": 1559.88,
+    "currency": "EUR",
+    "settledAt": "2023-12-28T13:49:24",
+    "merchant": "Wise Payments"
+  },
+  {
+    "id": "ba5e2bc4-d0dd-48e7-bb88-376491dadd09",
+    "bankTransactionRef": "TXN-001150",
+    "paymentRef": "PAY-002150",
+    "amount": 40789.81,
+    "currency": "EUR",
+    "settledAt": "2023-12-27T21:07:04",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "2d2aa9e9-9b2f-4b39-a3a6-ce1af13a1885",
+    "bankTransactionRef": "TXN-001151",
+    "paymentRef": "PAY-002151",
+    "amount": 3391.01,
+    "currency": "USD",
+    "settledAt": "2023-12-25T23:00:15",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "09af6c75-c277-410e-88aa-c75d71440323",
+    "bankTransactionRef": "TXN-001152",
+    "paymentRef": "PAY-002152",
+    "amount": 7502.73,
+    "currency": "EUR",
+    "settledAt": "2024-01-17T01:32:23",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "21f7ad3f-a7bb-48a8-9130-e1f18fa590f5",
+    "bankTransactionRef": "TXN-001153",
+    "paymentRef": "PAY-002153",
+    "amount": 34815.51,
+    "currency": "USD",
+    "settledAt": "2024-01-07T20:07:56",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "1ce6de1c-1c71-4530-b27e-68e6966d3d67",
+    "bankTransactionRef": "TXN-001154",
+    "paymentRef": "PAY-002154",
+    "amount": 12555.48,
+    "currency": "GBP",
+    "settledAt": "2024-01-08T00:34:32",
+    "merchant": "TransferWise"
+  },
+  {
+    "id": "f5a4c620-7e71-494b-9b91-b98810f91459",
+    "bankTransactionRef": "TXN-001155",
+    "paymentRef": "PAY-002155",
+    "amount": 8470.41,
+    "currency": "USD",
+    "settledAt": "2024-01-11T07:06:12",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "2bd9cb6e-ed9b-4cce-aaf6-996cd9c66875",
+    "bankTransactionRef": "TXN-001156",
+    "paymentRef": "PAY-002156",
+    "amount": 17643,
+    "currency": "EUR",
+    "settledAt": "2024-01-01T00:49:56",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "de00ee33-adc0-46d2-b836-9ad36b2cb4ec",
+    "bankTransactionRef": "TXN-001157",
+    "paymentRef": "PAY-002157",
+    "amount": 30650.2,
+    "currency": "USD",
+    "settledAt": "2023-12-20T20:03:28",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "5df14722-940a-4a5e-a900-095cc4004d50",
+    "bankTransactionRef": "TXN-001158",
+    "paymentRef": "PAY-002158",
+    "amount": 35024.18,
+    "currency": "EUR",
+    "settledAt": "2024-01-10T13:28:00",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "a8bbfd50-a10d-4fe9-a1b2-5997e570b3c7",
+    "bankTransactionRef": "TXN-001159",
+    "paymentRef": "PAY-002159",
+    "amount": 37012.93,
+    "currency": "USD",
+    "settledAt": "2023-12-20T21:28:16",
+    "merchant": "Wise Payments"
+  },
+  {
+    "id": "49185195-36d1-4f9d-8fab-b20a1bdf6d46",
+    "bankTransactionRef": "TXN-001160",
+    "paymentRef": "PAY-002160",
+    "amount": 33786.79,
+    "currency": "GBP",
+    "settledAt": "2024-01-08T14:58:42",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "482764ea-cbb8-453c-a149-43e08be691e9",
+    "bankTransactionRef": "TXN-001161",
+    "paymentRef": "PAY-002161",
+    "amount": 10304.48,
+    "currency": "USD",
+    "settledAt": "2024-01-18T10:27:27",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "cc2574e1-9dba-45f3-87e7-5194654aabe4",
+    "bankTransactionRef": "TXN-001162",
+    "paymentRef": "PAY-002162",
+    "amount": 12616.5,
+    "currency": "USD",
+    "settledAt": "2023-12-19T23:38:48",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "4a67e1bd-730a-4885-9e6f-7150fe337f1c",
+    "bankTransactionRef": "TXN-001163",
+    "paymentRef": "PAY-002163",
+    "amount": 49747.42,
+    "currency": "GBP",
+    "settledAt": "2024-01-02T05:36:57",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "0ce3aa40-b211-45b1-9438-322831d502fc",
+    "bankTransactionRef": "TXN-001164",
+    "paymentRef": "PAY-002164",
+    "amount": 16416.12,
+    "currency": "GBP",
+    "settledAt": "2024-01-07T21:16:40",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "d1ce1af3-e111-4cc9-8fa4-007dad2e8a1e",
+    "bankTransactionRef": "TXN-001165",
+    "paymentRef": "PAY-002165",
+    "amount": 28687.94,
+    "currency": "USD",
+    "settledAt": "2024-01-02T10:04:24",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "c867d48d-8732-4b24-8396-804b4c272427",
+    "bankTransactionRef": "TXN-001166",
+    "paymentRef": "PAY-002166",
+    "amount": 85.32,
+    "currency": "GBP",
+    "settledAt": "2024-01-04T00:47:29",
+    "merchant": "Worldpay Ltd"
+  },
+  {
+    "id": "84b1af09-7b64-4b6b-bbf7-75c95d1bea24",
+    "bankTransactionRef": "TXN-001168",
+    "paymentRef": "PAY-002168",
+    "amount": 18005.13,
+    "currency": "USD",
+    "settledAt": "2024-01-04T18:32:09",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "912c9270-7cec-41f7-8b29-5d174613b6f7",
+    "bankTransactionRef": "TXN-001169",
+    "paymentRef": "PAY-002169",
+    "amount": 26791.94,
+    "currency": "USD",
+    "settledAt": "2024-01-10T00:29:25",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "fcb4c28a-2345-41a2-bc16-213eac1bda6a",
+    "bankTransactionRef": "TXN-001170",
+    "paymentRef": "PAY-002170",
+    "amount": 29883.23,
+    "currency": "EUR",
+    "settledAt": "2024-01-10T11:40:39",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "c8ef6f59-fd17-4580-ae89-1c7c1500f2f1",
+    "bankTransactionRef": "TXN-001171",
+    "paymentRef": "PAY-002171",
+    "amount": 12624.52,
+    "currency": "GBP",
+    "settledAt": "2023-12-23T21:08:46",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "fea02195-dfa3-4c32-a447-6a3aa028c337",
+    "bankTransactionRef": "TXN-001172",
+    "paymentRef": "PAY-002172",
+    "amount": 24003.23,
+    "currency": "GBP",
+    "settledAt": "2023-12-23T01:15:56",
+    "merchant": "Worldpay Ltd"
+  },
+  {
+    "id": "34d7ea06-57cd-4092-9113-840cd1487b9f",
+    "bankTransactionRef": "TXN-001173",
+    "paymentRef": "PAY-002173",
+    "amount": 6096.84,
+    "currency": "EUR",
+    "settledAt": "2024-01-01T19:56:16",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "1dead431-1c73-4966-be3d-cda427bff730",
+    "bankTransactionRef": "TXN-001174",
+    "paymentRef": "PAY-002174",
+    "amount": 9473.29,
+    "currency": "EUR",
+    "settledAt": "2024-01-14T05:34:01",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "894ef2df-c317-4bcc-befc-2f21d00e7149",
+    "bankTransactionRef": "TXN-001175",
+    "paymentRef": "PAY-002175",
+    "amount": 36933.97,
+    "currency": "GBP",
+    "settledAt": "2024-01-12T22:43:54",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "1f37cfde-3661-4395-9aa4-1ccdda9c6253",
+    "bankTransactionRef": "TXN-001176",
+    "paymentRef": "PAY-002176",
+    "amount": 15433.25,
+    "currency": "EUR",
+    "settledAt": "2023-12-28T16:25:13",
+    "merchant": "TransferWise"
+  },
+  {
+    "id": "a6604b14-3e36-4eb5-84dc-67901c29a1c9",
+    "bankTransactionRef": "TXN-001177",
+    "paymentRef": "PAY-002177",
+    "amount": 38630.83,
+    "currency": "USD",
+    "settledAt": "2024-01-01T14:12:51",
+    "merchant": "Worldpay Ltd"
+  },
+  {
+    "id": "3e3505dc-76c8-4ad2-a688-3329a11d34ac",
+    "bankTransactionRef": "TXN-001178",
+    "paymentRef": "PAY-002178",
+    "amount": 28843.46,
+    "currency": "USD",
+    "settledAt": "2024-01-03T21:01:24",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "10421956-a9df-4c04-bbef-3f12683b55d6",
+    "bankTransactionRef": "TXN-001179",
+    "paymentRef": "PAY-002179",
+    "amount": 8825.39,
+    "currency": "EUR",
+    "settledAt": "2023-12-26T12:03:28",
+    "merchant": "Wise Payments"
+  },
+  {
+    "id": "c3f53237-3831-4679-a4fc-046bb6651031",
+    "bankTransactionRef": "TXN-001180",
+    "paymentRef": "PAY-002180",
+    "amount": 17016.47,
+    "currency": "GBP",
+    "settledAt": "2024-01-05T08:37:57",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "97b5ec2f-b034-4219-a073-0ceee1bed467",
+    "bankTransactionRef": "TXN-001181",
+    "paymentRef": "PAY-002181",
+    "amount": 11673.91,
+    "currency": "GBP",
+    "settledAt": "2023-12-28T00:19:06",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "c06b47bb-3352-4c3b-9c51-6ebbc95951c6",
+    "bankTransactionRef": "TXN-001182",
+    "paymentRef": "PAY-002182",
+    "amount": 46306.67,
+    "currency": "USD",
+    "settledAt": "2024-01-15T10:41:31",
+    "merchant": "Wise Payments"
+  },
+  {
+    "id": "42927fe2-ea20-42ee-bd9a-3e16fc81dbdc",
+    "bankTransactionRef": "TXN-001183",
+    "paymentRef": "PAY-002183",
+    "amount": 40053.07,
+    "currency": "GBP",
+    "settledAt": "2024-01-06T02:50:28",
+    "merchant": "TransferWise"
+  },
+  {
+    "id": "15546738-5aad-489d-86a1-4ce21157cddc",
+    "bankTransactionRef": "TXN-001184",
+    "paymentRef": "PAY-002184",
+    "amount": 36037.42,
+    "currency": "GBP",
+    "settledAt": "2023-12-27T10:37:33",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "213214ba-f91f-4d88-ad53-a472f1e468ce",
+    "bankTransactionRef": "TXN-001185",
+    "paymentRef": "PAY-002185",
+    "amount": 35216.95,
+    "currency": "GBP",
+    "settledAt": "2024-01-14T18:26:11",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "b87a3e11-776e-429d-b5f1-789677d8e7e1",
+    "bankTransactionRef": "TXN-001186",
+    "paymentRef": "PAY-002186",
+    "amount": 29422.59,
+    "currency": "EUR",
+    "settledAt": "2023-12-23T10:21:51",
+    "merchant": "Worldpay Ltd"
+  },
+  {
+    "id": "b551700c-2ef6-4f65-b382-ce171fd5a880",
+    "bankTransactionRef": "TXN-001187",
+    "paymentRef": "PAY-002187",
+    "amount": 11192.95,
+    "currency": "GBP",
+    "settledAt": "2024-01-04T12:16:43",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "3377bb89-60ca-4469-9780-fc2fc6ced71d",
+    "bankTransactionRef": "TXN-001188",
+    "paymentRef": "PAY-002188",
+    "amount": 33918.19,
+    "currency": "USD",
+    "settledAt": "2024-01-06T06:47:21",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "cf076fe7-bf17-46e0-b162-54c31039c8ec",
+    "bankTransactionRef": "TXN-001189",
+    "paymentRef": "PAY-002189",
+    "amount": 32019.57,
+    "currency": "USD",
+    "settledAt": "2023-12-31T22:47:16",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "c7fe0307-1405-46ca-a121-f824cc340a43",
+    "bankTransactionRef": "TXN-001191",
+    "paymentRef": "PAY-002191",
+    "amount": 9994.37,
+    "currency": "EUR",
+    "settledAt": "2024-01-14T06:35:26",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "74c38a11-e2c4-4583-90d9-18efef82d28c",
+    "bankTransactionRef": "TXN-001192",
+    "paymentRef": "PAY-002192",
+    "amount": 35954.99,
+    "currency": "EUR",
+    "settledAt": "2024-01-01T02:22:30",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "c3264f8d-ff14-4801-87d2-e7cc785b9e69",
+    "bankTransactionRef": "TXN-001193",
+    "paymentRef": "PAY-002193",
+    "amount": 34506.53,
+    "currency": "USD",
+    "settledAt": "2024-01-11T21:27:31",
+    "merchant": "TransferWise"
+  },
+  {
+    "id": "2c25ffdb-cfdc-41b1-a323-b311c434551f",
+    "bankTransactionRef": "TXN-001195",
+    "paymentRef": "PAY-002195",
+    "amount": 8508.08,
+    "currency": "EUR",
+    "settledAt": "2024-01-09T06:02:16",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "c04eb9fc-eaea-4c59-95b3-5597b2b24727",
+    "bankTransactionRef": "TXN-001196",
+    "paymentRef": "PAY-002196",
+    "amount": 8789.53,
+    "currency": "EUR",
+    "settledAt": "2024-01-06T12:02:19",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "7b9140d1-f3b5-46fe-8ebc-d3d6673b2441",
+    "bankTransactionRef": "TXN-001197",
+    "paymentRef": "PAY-002197",
+    "amount": 15762.88,
+    "currency": "GBP",
+    "settledAt": "2024-01-07T04:34:29",
+    "merchant": "TransferWise"
+  },
+  {
+    "id": "d2030be1-353e-4da6-9425-c7acca4c2dd9",
+    "bankTransactionRef": "TXN-001198",
+    "paymentRef": "PAY-002198",
+    "amount": 39524.36,
+    "currency": "EUR",
+    "settledAt": "2023-12-26T19:00:29",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "f1959d53-53be-4804-86d8-b5d13c6c2874",
+    "bankTransactionRef": "TXN-001199",
+    "paymentRef": "PAY-002199",
+    "amount": 25955.07,
+    "currency": "USD",
+    "settledAt": "2023-12-24T17:51:52",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "fe569499-a02d-480e-9241-660ac38b7e9f",
+    "bankTransactionRef": "TXN-001201",
+    "paymentRef": "PAY-002201",
+    "amount": 37253.21,
+    "currency": "GBP",
+    "settledAt": "2024-01-08T11:28:33",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "1d09e1f0-dfdd-479f-9501-7020a9c5cf9e",
+    "bankTransactionRef": "TXN-001203",
+    "paymentRef": "PAY-002203",
+    "amount": 17187.77,
+    "currency": "EUR",
+    "settledAt": "2024-01-14T02:44:43",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "b020ca19-fd84-4a41-ac9b-49cfadabd32c",
+    "bankTransactionRef": "TXN-001204",
+    "paymentRef": "PAY-002204",
+    "amount": 47764.25,
+    "currency": "GBP",
+    "settledAt": "2024-01-09T04:07:14",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "c86de993-6f36-433e-ad99-089d175ae201",
+    "bankTransactionRef": "TXN-001206",
+    "paymentRef": "PAY-002206",
+    "amount": 1679.29,
+    "currency": "GBP",
+    "settledAt": "2024-01-02T10:13:12",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "e0c76ee0-7594-4a80-867d-94531b6294f2",
+    "bankTransactionRef": "TXN-001207",
+    "paymentRef": "PAY-002207",
+    "amount": 35386.07,
+    "currency": "USD",
+    "settledAt": "2024-01-14T22:19:03",
+    "merchant": "Wise Payments"
+  },
+  {
+    "id": "363a21dd-facb-4c75-8a2a-dd1d34112314",
+    "bankTransactionRef": "TXN-001210",
+    "paymentRef": "PAY-002210",
+    "amount": 40913.92,
+    "currency": "GBP",
+    "settledAt": "2023-12-21T13:47:47",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "2aea7dba-7f88-442d-8f80-2e30e06f9630",
+    "bankTransactionRef": "TXN-001211",
+    "paymentRef": "PAY-002211",
+    "amount": 3550.66,
+    "currency": "GBP",
+    "settledAt": "2024-01-16T12:43:35",
+    "merchant": "Worldpay Ltd"
+  },
+  {
+    "id": "b426dbe7-2bf2-47de-a574-e1c84b3fb7f3",
+    "bankTransactionRef": "TXN-001212",
+    "paymentRef": "PAY-002212",
+    "amount": 34811.73,
+    "currency": "GBP",
+    "settledAt": "2023-12-19T19:34:29",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "ba65003e-536f-4dca-91ac-658cdc3ac863",
+    "bankTransactionRef": "TXN-001213",
+    "paymentRef": "PAY-002213",
+    "amount": 14449,
+    "currency": "EUR",
+    "settledAt": "2024-01-10T19:57:40",
+    "merchant": "TransferWise"
+  },
+  {
+    "id": "48a8fd10-17f1-498c-9f48-b35fccacc9b4",
+    "bankTransactionRef": "TXN-001214",
+    "paymentRef": "PAY-002214",
+    "amount": 925.03,
+    "currency": "EUR",
+    "settledAt": "2024-01-07T09:15:38",
+    "merchant": "Wise Payments"
+  },
+  {
+    "id": "520446cc-42d0-4a5c-82c4-204a455e88ba",
+    "bankTransactionRef": "TXN-001215",
+    "paymentRef": "PAY-002215",
+    "amount": 39221.43,
+    "currency": "USD",
+    "settledAt": "2024-01-04T14:58:08",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "05a3e1fc-7bb9-45ae-83f8-dba546abdbe2",
+    "bankTransactionRef": "TXN-001216",
+    "paymentRef": "PAY-002216",
+    "amount": 4498.41,
+    "currency": "EUR",
+    "settledAt": "2024-01-04T07:41:53",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "255b8c16-6a0c-4acd-98f3-3e9c7de164e1",
+    "bankTransactionRef": "TXN-001217",
+    "paymentRef": "PAY-002217",
+    "amount": 11466.73,
+    "currency": "USD",
+    "settledAt": "2023-12-19T12:30:31",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "e68b1fbb-b72c-4bbc-8af3-0448fa98f872",
+    "bankTransactionRef": "TXN-001218",
+    "paymentRef": "PAY-002218",
+    "amount": 49543.31,
+    "currency": "GBP",
+    "settledAt": "2024-01-05T01:13:34",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "99250ad5-f55e-4363-8483-6a465e477bb4",
+    "bankTransactionRef": "TXN-001219",
+    "paymentRef": "PAY-002219",
+    "amount": 496.9,
+    "currency": "EUR",
+    "settledAt": "2024-01-09T11:54:36",
+    "merchant": "Wise Payments"
+  },
+  {
+    "id": "bcff117a-6694-4b13-8b7b-44cb178e7bd1",
+    "bankTransactionRef": "TXN-001220",
+    "paymentRef": "PAY-002220",
+    "amount": 36790.71,
+    "currency": "GBP",
+    "settledAt": "2024-01-17T02:35:49",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "bc71e068-8371-4a9e-9a80-4258ec1cfba9",
+    "bankTransactionRef": "TXN-001221",
+    "paymentRef": "PAY-002221",
+    "amount": 12036.88,
+    "currency": "EUR",
+    "settledAt": "2023-12-28T23:10:19",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "0a3ede59-f01a-40c8-830b-abf85509d39d",
+    "bankTransactionRef": "TXN-001222",
+    "paymentRef": "PAY-002222",
+    "amount": 4834.45,
+    "currency": "EUR",
+    "settledAt": "2023-12-27T09:45:18",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "4bb34ad0-ccd3-4203-9791-202092a3db75",
+    "bankTransactionRef": "TXN-001225",
+    "paymentRef": "PAY-002225",
+    "amount": 17385.88,
+    "currency": "GBP",
+    "settledAt": "2024-01-03T13:50:09",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "cf110f27-998f-4626-aa9a-f63c4e8c2e73",
+    "bankTransactionRef": "TXN-001226",
+    "paymentRef": "PAY-002226",
+    "amount": 34758.94,
+    "currency": "EUR",
+    "settledAt": "2023-12-20T19:39:32",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "729c9596-01ab-4143-9235-170aa1a156ae",
+    "bankTransactionRef": "TXN-001227",
+    "paymentRef": "PAY-002227",
+    "amount": 24181.11,
+    "currency": "GBP",
+    "settledAt": "2023-12-25T17:31:00",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "2fd918b1-edca-49cd-8318-5a04da3c92fc",
+    "bankTransactionRef": "TXN-001228",
+    "paymentRef": "PAY-002228",
+    "amount": 26234.61,
+    "currency": "USD",
+    "settledAt": "2023-12-26T21:21:15",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "40d93ec1-ac53-471c-ac2a-c1c5a0734df0",
+    "bankTransactionRef": "TXN-001229",
+    "paymentRef": "PAY-002229",
+    "amount": 34170.33,
+    "currency": "GBP",
+    "settledAt": "2024-01-16T01:02:00",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "efcf8d1c-174c-4c69-a0cf-7fe8ff2cee14",
+    "bankTransactionRef": "TXN-001230",
+    "paymentRef": "PAY-002230",
+    "amount": 13992.05,
+    "currency": "EUR",
+    "settledAt": "2023-12-19T16:43:06",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "687cde9d-e8d6-4908-95b6-8451a2161a99",
+    "bankTransactionRef": "TXN-001231",
+    "paymentRef": "PAY-002231",
+    "amount": 12094.6,
+    "currency": "EUR",
+    "settledAt": "2024-01-05T02:31:43",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "fab5832e-d77b-4bc1-8bfc-ede51e2debad",
+    "bankTransactionRef": "TXN-001232",
+    "paymentRef": "PAY-002232",
+    "amount": 49814.3,
+    "currency": "GBP",
+    "settledAt": "2023-12-22T05:03:24",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "6b414028-9663-4495-acbc-201b194889c3",
+    "bankTransactionRef": "TXN-001233",
+    "paymentRef": "PAY-002233",
+    "amount": 12445.66,
+    "currency": "GBP",
+    "settledAt": "2024-01-12T15:08:15",
+    "merchant": "Worldpay Ltd"
+  },
+  {
+    "id": "ca24d081-85bd-447e-be2c-828819f66636",
+    "bankTransactionRef": "TXN-001234",
+    "paymentRef": "PAY-002234",
+    "amount": 16265.32,
+    "currency": "USD",
+    "settledAt": "2023-12-26T21:43:01",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "3510ef3b-22c3-4f2a-b195-e01f64b6125f",
+    "bankTransactionRef": "TXN-001235",
+    "paymentRef": "PAY-002235",
+    "amount": 26491.81,
+    "currency": "USD",
+    "settledAt": "2023-12-30T06:23:14",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "02689ae8-beac-4112-ad1c-36ec10dc00c7",
+    "bankTransactionRef": "TXN-001237",
+    "paymentRef": "PAY-002237",
+    "amount": 27526.94,
+    "currency": "GBP",
+    "settledAt": "2024-01-04T00:22:27",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "2141b553-2a4c-4662-88c4-62557d8ef778",
+    "bankTransactionRef": "TXN-001239",
+    "paymentRef": "PAY-002239",
+    "amount": 19273.34,
+    "currency": "EUR",
+    "settledAt": "2024-01-15T07:32:54",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "60c7d779-152f-4103-934c-349d971325e3",
+    "bankTransactionRef": "TXN-001240",
+    "paymentRef": "PAY-002240",
+    "amount": 41364.52,
+    "currency": "GBP",
+    "settledAt": "2023-12-24T03:35:20",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "8c5ab689-7e71-4a21-a3bf-3f75c6849e4c",
+    "bankTransactionRef": "TXN-001241",
+    "paymentRef": "PAY-002241",
+    "amount": 42203.06,
+    "currency": "GBP",
+    "settledAt": "2024-01-16T15:57:36",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "1171cbfa-d3ac-450b-bcf1-f3db46d7315c",
+    "bankTransactionRef": "TXN-001242",
+    "paymentRef": "PAY-002242",
+    "amount": 4387.85,
+    "currency": "GBP",
+    "settledAt": "2023-12-21T05:47:09",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "4167954b-3727-4a65-ae4d-3433e4f138ec",
+    "bankTransactionRef": "TXN-001243",
+    "paymentRef": "PAY-002243",
+    "amount": 4686.88,
+    "currency": "USD",
+    "settledAt": "2023-12-25T13:09:17",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "19623d40-9438-4928-b723-b0641be330a0",
+    "bankTransactionRef": "TXN-001244",
+    "paymentRef": "PAY-002244",
+    "amount": 33256.56,
+    "currency": "GBP",
+    "settledAt": "2023-12-29T05:08:57",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "97124e18-13f5-4412-a258-038b33540d40",
+    "bankTransactionRef": "TXN-001245",
+    "paymentRef": "PAY-002245",
+    "amount": 8827.33,
+    "currency": "GBP",
+    "settledAt": "2024-01-14T11:12:30",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "62ff3f53-9bb1-4c51-8fd3-e336655c5df1",
+    "bankTransactionRef": "TXN-001246",
+    "paymentRef": "PAY-002246",
+    "amount": 16056.55,
+    "currency": "USD",
+    "settledAt": "2023-12-20T15:16:32",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "9f9eb5b3-4cff-4808-b630-3e8a6dcbed04",
+    "bankTransactionRef": "TXN-001247",
+    "paymentRef": "PAY-002247",
+    "amount": 25298.13,
+    "currency": "EUR",
+    "settledAt": "2023-12-27T07:13:25",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "c2097c7a-8141-480f-9412-ff02d2b2181f",
+    "bankTransactionRef": "TXN-001248",
+    "paymentRef": "PAY-002248",
+    "amount": 25569.14,
+    "currency": "GBP",
+    "settledAt": "2023-12-31T16:06:54",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "caba2769-6970-4fb8-b14a-aa5145ddc0cd",
+    "bankTransactionRef": "TXN-001249",
+    "paymentRef": "PAY-002249",
+    "amount": 33561.53,
+    "currency": "USD",
+    "settledAt": "2024-01-10T17:06:46",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "a2f4485b-45f5-4b12-8644-63d6b48a7169",
+    "bankTransactionRef": "TXN-001250",
+    "paymentRef": "PAY-002250",
+    "amount": 22306.11,
+    "currency": "GBP",
+    "settledAt": "2023-12-20T18:11:54",
+    "merchant": "Wise Payments"
+  },
+  {
+    "id": "1694f755-9567-4622-ae34-2040efc7f5f3",
+    "bankTransactionRef": "TXN-001251",
+    "paymentRef": "PAY-002251",
+    "amount": 14160.4,
+    "currency": "USD",
+    "settledAt": "2023-12-20T16:29:01",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "e99490e4-9930-45f3-beef-e5a19ae7fc77",
+    "bankTransactionRef": "TXN-001252",
+    "paymentRef": "PAY-002252",
+    "amount": 13157.46,
+    "currency": "EUR",
+    "settledAt": "2023-12-21T22:26:01",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "3f5cb885-c001-45ca-a8b7-a4cff137a933",
+    "bankTransactionRef": "TXN-001253",
+    "paymentRef": "PAY-002253",
+    "amount": 16545.82,
+    "currency": "GBP",
+    "settledAt": "2023-12-31T21:07:04",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "4cd61c3c-3e4c-400a-ad34-b984c39c333e",
+    "bankTransactionRef": "TXN-001254",
+    "paymentRef": "PAY-002254",
+    "amount": 21108.87,
+    "currency": "EUR",
+    "settledAt": "2024-01-10T15:09:15",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "2346c963-da14-49a3-ab46-8375c680c501",
+    "bankTransactionRef": "TXN-001255",
+    "paymentRef": "PAY-002255",
+    "amount": 13704.45,
+    "currency": "EUR",
+    "settledAt": "2024-01-07T16:47:26",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "0d7115ad-7530-4c71-80dc-9d594a38e961",
+    "bankTransactionRef": "TXN-001256",
+    "paymentRef": "PAY-002256",
+    "amount": 34606.59,
+    "currency": "GBP",
+    "settledAt": "2024-01-14T07:40:58",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "60d04a55-29cc-4cd5-9a25-6d7e782632e6",
+    "bankTransactionRef": "TXN-001257",
+    "paymentRef": "PAY-002257",
+    "amount": 7640.66,
+    "currency": "USD",
+    "settledAt": "2023-12-22T22:25:44",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "8e809f14-a1b6-43b6-87d8-d029d8b894e2",
+    "bankTransactionRef": "TXN-001258",
+    "paymentRef": "PAY-002258",
+    "amount": 3071.61,
+    "currency": "GBP",
+    "settledAt": "2024-01-11T23:30:27",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "95b81694-bb98-41e3-8265-8986c71e97ae",
+    "bankTransactionRef": "TXN-001259",
+    "paymentRef": "PAY-002259",
+    "amount": 26358.87,
+    "currency": "USD",
+    "settledAt": "2024-01-16T09:09:57",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "f4184a93-53f3-446d-aced-a65432c9dd19",
+    "bankTransactionRef": "TXN-001260",
+    "paymentRef": "PAY-002260",
+    "amount": 174.02,
+    "currency": "EUR",
+    "settledAt": "2024-01-13T00:01:42",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "3a731111-44c1-4592-a0fb-1a9bbf577dc9",
+    "bankTransactionRef": "TXN-001261",
+    "paymentRef": "PAY-002261",
+    "amount": 29991.66,
+    "currency": "EUR",
+    "settledAt": "2023-12-27T01:53:44",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "de2f32a4-ab2b-4a1c-a31c-3b87b3621ebb",
+    "bankTransactionRef": "TXN-001264",
+    "paymentRef": "PAY-002264",
+    "amount": 37292.76,
+    "currency": "USD",
+    "settledAt": "2023-12-23T21:01:51",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "8186c79f-ef5a-4b09-80b0-594a88b1b9ca",
+    "bankTransactionRef": "TXN-001265",
+    "paymentRef": "PAY-002265",
+    "amount": 48197.23,
+    "currency": "EUR",
+    "settledAt": "2023-12-22T14:13:14",
+    "merchant": "TransferWise"
+  },
+  {
+    "id": "bbe22b91-5e15-4961-9759-ff9a23a621ad",
+    "bankTransactionRef": "TXN-001266",
+    "paymentRef": "PAY-002266",
+    "amount": 42046.02,
+    "currency": "GBP",
+    "settledAt": "2024-01-08T03:41:07",
+    "merchant": "TransferWise"
+  },
+  {
+    "id": "fe6d776a-c2c9-44d3-b728-a1af7df2c766",
+    "bankTransactionRef": "TXN-001267",
+    "paymentRef": "PAY-002267",
+    "amount": 47570.11,
+    "currency": "USD",
+    "settledAt": "2023-12-27T03:49:39",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "ffedc624-8d9f-4a39-8dc7-ac1b6540dbbd",
+    "bankTransactionRef": "TXN-001268",
+    "paymentRef": "PAY-002268",
+    "amount": 12255.38,
+    "currency": "GBP",
+    "settledAt": "2023-12-24T00:56:37",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "1699ef25-9967-4595-9a4c-e7639a303038",
+    "bankTransactionRef": "TXN-001269",
+    "paymentRef": "PAY-002269",
+    "amount": 33745.7,
+    "currency": "USD",
+    "settledAt": "2024-01-10T23:16:50",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "c49b955c-e659-4016-946c-ad414c4f9eed",
+    "bankTransactionRef": "TXN-001270",
+    "paymentRef": "PAY-002270",
+    "amount": 15639.47,
+    "currency": "USD",
+    "settledAt": "2024-01-08T18:17:02",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "33851562-8c08-4d02-a817-b445891cefaa",
+    "bankTransactionRef": "TXN-001271",
+    "paymentRef": "PAY-002271",
+    "amount": 8727.58,
+    "currency": "GBP",
+    "settledAt": "2024-01-01T04:31:54",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "e84418f3-0ba7-4f86-8bdf-df6365128dca",
+    "bankTransactionRef": "TXN-001272",
+    "paymentRef": "PAY-002272",
+    "amount": 19981.03,
+    "currency": "EUR",
+    "settledAt": "2023-12-20T11:03:00",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "8e043f0f-55be-4c8b-acc7-3df097509fc9",
+    "bankTransactionRef": "TXN-001273",
+    "paymentRef": "PAY-002273",
+    "amount": 28063.94,
+    "currency": "GBP",
+    "settledAt": "2023-12-23T18:08:36",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "8f8e2fcd-8422-47b8-91e7-e13997c10540",
+    "bankTransactionRef": "TXN-001274",
+    "paymentRef": "PAY-002274",
+    "amount": 27243.22,
+    "currency": "USD",
+    "settledAt": "2023-12-25T06:08:48",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "6cbf2a87-3e44-4db6-a6e9-9c9292abfe5b",
+    "bankTransactionRef": "TXN-001275",
+    "paymentRef": "PAY-002275",
+    "amount": 33907.06,
+    "currency": "EUR",
+    "settledAt": "2024-01-18T18:59:56",
+    "merchant": "Worldpay Ltd"
+  },
+  {
+    "id": "cece821a-dde4-409e-af56-a99961387d24",
+    "bankTransactionRef": "TXN-001276",
+    "paymentRef": "PAY-002276",
+    "amount": 45471.08,
+    "currency": "EUR",
+    "settledAt": "2024-01-04T13:58:53",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "9bec4b4c-e421-47a9-8534-3ab09171ab9f",
+    "bankTransactionRef": "TXN-001277",
+    "paymentRef": "PAY-002277",
+    "amount": 28665.51,
+    "currency": "GBP",
+    "settledAt": "2024-01-11T15:40:21",
+    "merchant": "TransferWise"
+  },
+  {
+    "id": "855334f0-dac0-4a53-ad4e-b6a59c472a19",
+    "bankTransactionRef": "TXN-001278",
+    "paymentRef": "PAY-002278",
+    "amount": 3377.01,
+    "currency": "EUR",
+    "settledAt": "2023-12-28T22:45:09",
+    "merchant": "TransferWise"
+  },
+  {
+    "id": "7796c738-025d-4b50-b58b-f3f836b8c067",
+    "bankTransactionRef": "TXN-001279",
+    "paymentRef": "PAY-002279",
+    "amount": 37375.89,
+    "currency": "GBP",
+    "settledAt": "2023-12-21T03:12:54",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "67249f32-468e-4e81-82c3-e4a4c7b84c53",
+    "bankTransactionRef": "TXN-001280",
+    "paymentRef": "PAY-002280",
+    "amount": 31575.98,
+    "currency": "USD",
+    "settledAt": "2024-01-13T14:38:35",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "6ad8a498-f47c-4ddb-a0cd-d11392ff9039",
+    "bankTransactionRef": "TXN-001281",
+    "paymentRef": "PAY-002281",
+    "amount": 7143.9,
+    "currency": "USD",
+    "settledAt": "2023-12-25T07:44:51",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "fd2e1ec5-fe3a-46b1-971b-a535d6ade1d5",
+    "bankTransactionRef": "TXN-001282",
+    "paymentRef": "PAY-002282",
+    "amount": 16178.1,
+    "currency": "GBP",
+    "settledAt": "2024-01-04T07:22:21",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "a54bd1f5-4e63-4e89-ac64-2fc1e77fc5db",
+    "bankTransactionRef": "TXN-001284",
+    "paymentRef": "PAY-002284",
+    "amount": 18832.95,
+    "currency": "GBP",
+    "settledAt": "2023-12-31T06:30:30",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "3fbf4cca-2481-4dcc-8672-2397954788a5",
+    "bankTransactionRef": "TXN-001285",
+    "paymentRef": "PAY-002285",
+    "amount": 16954.25,
+    "currency": "GBP",
+    "settledAt": "2024-01-12T06:45:48",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "d51c1456-5ee7-4573-b882-6a83ecd09c0c",
+    "bankTransactionRef": "TXN-001286",
+    "paymentRef": "PAY-002286",
+    "amount": 16724.44,
+    "currency": "GBP",
+    "settledAt": "2024-01-18T11:55:25",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "d9057f71-a8dd-40de-97fb-5f6e801f3b8d",
+    "bankTransactionRef": "TXN-001287",
+    "paymentRef": "PAY-002287",
+    "amount": 9411.37,
+    "currency": "EUR",
+    "settledAt": "2024-01-11T09:34:39",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "41cc47bb-dd60-44f0-9c6d-d73e59c19c9c",
+    "bankTransactionRef": "TXN-001288",
+    "paymentRef": "PAY-002288",
+    "amount": 42888.98,
+    "currency": "EUR",
+    "settledAt": "2023-12-23T17:51:15",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "b83aed09-cc6f-4c37-8831-a00401de4ec2",
+    "bankTransactionRef": "TXN-001289",
+    "paymentRef": "PAY-002289",
+    "amount": 14010.3,
+    "currency": "USD",
+    "settledAt": "2024-01-09T01:46:04",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "0e8d9055-9801-456f-8427-c7dc4f5e7ae8",
+    "bankTransactionRef": "TXN-001290",
+    "paymentRef": "PAY-002290",
+    "amount": 14291.55,
+    "currency": "EUR",
+    "settledAt": "2024-01-11T02:17:04",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "5a813dd5-e90e-4523-8799-4ff6c62fc95e",
+    "bankTransactionRef": "TXN-001291",
+    "paymentRef": "PAY-002291",
+    "amount": 42959.52,
+    "currency": "EUR",
+    "settledAt": "2024-01-07T22:19:50",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "8fc862a9-c357-45dc-b6c0-c14649035532",
+    "bankTransactionRef": "TXN-001292",
+    "paymentRef": "PAY-002292",
+    "amount": 47587.97,
+    "currency": "USD",
+    "settledAt": "2024-01-07T03:31:53",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "7a98e334-8167-46e5-9493-8ce590843f79",
+    "bankTransactionRef": "TXN-001293",
+    "paymentRef": "PAY-002293",
+    "amount": 30670.63,
+    "currency": "EUR",
+    "settledAt": "2024-01-05T01:26:49",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "ae656e8c-e70e-4497-b727-0a1239b2a7e6",
+    "bankTransactionRef": "TXN-001294",
+    "paymentRef": "PAY-002294",
+    "amount": 21349.48,
+    "currency": "USD",
+    "settledAt": "2023-12-21T19:19:52",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "560896ca-fc17-47a5-9d8a-637988b3cc12",
+    "bankTransactionRef": "TXN-001295",
+    "paymentRef": "PAY-002295",
+    "amount": 27993.2,
+    "currency": "EUR",
+    "settledAt": "2023-12-25T10:15:18",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "78ab7ca6-495a-44b0-9e42-788dcd5a6bd8",
+    "bankTransactionRef": "TXN-001296",
+    "paymentRef": "PAY-002296",
+    "amount": 17712.28,
+    "currency": "GBP",
+    "settledAt": "2024-01-10T16:14:56",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "05d50800-7db2-4d83-b7be-4cb927cf6b66",
+    "bankTransactionRef": "TXN-001297",
+    "paymentRef": "PAY-002297",
+    "amount": 6288.22,
+    "currency": "USD",
+    "settledAt": "2024-01-10T11:14:58",
+    "merchant": "Worldpay Ltd"
+  },
+  {
+    "id": "7ccf4f9a-a19c-4cb3-8cb1-e044ccc0c3e3",
+    "bankTransactionRef": "TXN-001298",
+    "paymentRef": "PAY-002298",
+    "amount": 15451.69,
+    "currency": "USD",
+    "settledAt": "2023-12-28T14:54:50",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "63855ce8-d4cb-490b-9a68-a3504b5af444",
+    "bankTransactionRef": "TXN-001299",
+    "paymentRef": "PAY-002299",
+    "amount": 10238.7,
+    "currency": "EUR",
+    "settledAt": "2023-12-26T15:36:39",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "1fb7c8d3-4c2e-4f85-8e94-12c6130081d6",
+    "bankTransactionRef": "TXN-001300",
+    "paymentRef": "PAY-002300",
+    "amount": 20569.08,
+    "currency": "GBP",
+    "settledAt": "2024-01-03T10:23:56",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "0f484560-91a2-4fff-91be-8deaa611da30",
+    "bankTransactionRef": "TXN-001301",
+    "paymentRef": "PAY-002301",
+    "amount": 10264.96,
+    "currency": "EUR",
+    "settledAt": "2023-12-21T08:06:46",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "ea45f996-4714-4253-9076-82747cb79a7f",
+    "bankTransactionRef": "TXN-001303",
+    "paymentRef": "PAY-002303",
+    "amount": 8078.88,
+    "currency": "GBP",
+    "settledAt": "2023-12-26T18:38:31",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "ddfb59c0-00d3-41f6-bcbc-7228dc8f330d",
+    "bankTransactionRef": "TXN-001304",
+    "paymentRef": "PAY-002304",
+    "amount": 5865.35,
+    "currency": "EUR",
+    "settledAt": "2023-12-29T22:23:30",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "3530f142-672b-4987-83d8-ab941b3b0f73",
+    "bankTransactionRef": "TXN-001305",
+    "paymentRef": "PAY-002305",
+    "amount": 24264.92,
+    "currency": "USD",
+    "settledAt": "2023-12-19T20:22:52",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "2a200fd1-740a-44af-93c3-26723e3be274",
+    "bankTransactionRef": "TXN-001306",
+    "paymentRef": "PAY-002306",
+    "amount": 33514.12,
+    "currency": "EUR",
+    "settledAt": "2024-01-11T05:49:54",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "509669f7-cd3a-4b74-aa8c-65feb537fca5",
+    "bankTransactionRef": "TXN-001307",
+    "paymentRef": "PAY-002307",
+    "amount": 49357.59,
+    "currency": "GBP",
+    "settledAt": "2023-12-21T04:33:42",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "38be7add-e854-4d0b-a78c-a6d9c0e65ade",
+    "bankTransactionRef": "TXN-001308",
+    "paymentRef": "PAY-002308",
+    "amount": 35296.55,
+    "currency": "EUR",
+    "settledAt": "2023-12-30T07:02:26",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "b5fbc69a-0769-424b-a31f-c86ea7b642ef",
+    "bankTransactionRef": "TXN-001309",
+    "paymentRef": "PAY-002309",
+    "amount": 37092.03,
+    "currency": "USD",
+    "settledAt": "2024-01-14T10:19:59",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "3697895a-0960-4665-a11f-f36a6bbe6542",
+    "bankTransactionRef": "TXN-001310",
+    "paymentRef": "PAY-002310",
+    "amount": 7349.99,
+    "currency": "EUR",
+    "settledAt": "2023-12-28T06:51:03",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "ffbe0ff5-59ce-455a-a1cc-7ccff681f865",
+    "bankTransactionRef": "TXN-001311",
+    "paymentRef": "PAY-002311",
+    "amount": 27131.61,
+    "currency": "GBP",
+    "settledAt": "2023-12-20T01:09:51",
+    "merchant": "Wise Payments"
+  },
+  {
+    "id": "f9fc1c37-cc54-427c-8876-9b1ac094b5d6",
+    "bankTransactionRef": "TXN-001312",
+    "paymentRef": "PAY-002312",
+    "amount": 34569.08,
+    "currency": "USD",
+    "settledAt": "2023-12-30T10:12:05",
+    "merchant": "Worldpay Ltd"
+  },
+  {
+    "id": "05f58944-7d1d-402e-82ab-6758430184db",
+    "bankTransactionRef": "TXN-001314",
+    "paymentRef": "PAY-002314",
+    "amount": 45409.71,
+    "currency": "USD",
+    "settledAt": "2023-12-27T00:53:32",
+    "merchant": "Worldpay Ltd"
+  },
+  {
+    "id": "025f4565-97c5-4398-8be2-3a9b1d22c8e6",
+    "bankTransactionRef": "TXN-001315",
+    "paymentRef": "PAY-002315",
+    "amount": 45541.35,
+    "currency": "GBP",
+    "settledAt": "2024-01-11T22:04:22",
+    "merchant": "TransferWise"
+  },
+  {
+    "id": "14ebff52-ebf1-49ef-923f-3999ffbea47e",
+    "bankTransactionRef": "TXN-001316",
+    "paymentRef": "PAY-002316",
+    "amount": 4124.17,
+    "currency": "EUR",
+    "settledAt": "2024-01-09T13:19:49",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "69d6de72-cc09-4c3e-907b-f15ef72d0a69",
+    "bankTransactionRef": "TXN-001317",
+    "paymentRef": "PAY-002317",
+    "amount": 2956.18,
+    "currency": "EUR",
+    "settledAt": "2024-01-03T00:52:50",
+    "merchant": "Wise Payments"
+  },
+  {
+    "id": "5b7c5cb6-3967-4b85-97b0-c25ef379913b",
+    "bankTransactionRef": "TXN-001318",
+    "paymentRef": "PAY-002318",
+    "amount": 17751.75,
+    "currency": "USD",
+    "settledAt": "2024-01-08T10:23:38",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "7640321e-9603-4d7f-91a3-f07af5beb20c",
+    "bankTransactionRef": "TXN-001319",
+    "paymentRef": "PAY-002319",
+    "amount": 37039.35,
+    "currency": "USD",
+    "settledAt": "2023-12-19T16:26:56",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "a2d70687-4031-4db5-b22f-f8a9b19d73b6",
+    "bankTransactionRef": "TXN-001320",
+    "paymentRef": "PAY-002320",
+    "amount": 46753.42,
+    "currency": "GBP",
+    "settledAt": "2023-12-23T02:23:31",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "35f7a51c-334e-4568-907a-207fc8dbfbaa",
+    "bankTransactionRef": "TXN-001321",
+    "paymentRef": "PAY-002321",
+    "amount": 21679.13,
+    "currency": "EUR",
+    "settledAt": "2024-01-05T01:50:15",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "acc38aef-7ae8-4573-9a45-1ee6e2faf7af",
+    "bankTransactionRef": "TXN-001322",
+    "paymentRef": "PAY-002322",
+    "amount": 33289.1,
+    "currency": "EUR",
+    "settledAt": "2024-01-17T07:38:08",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "f19696e8-a2fe-4317-91b5-a4aec24e423e",
+    "bankTransactionRef": "TXN-001323",
+    "paymentRef": "PAY-002323",
+    "amount": 41823.53,
+    "currency": "EUR",
+    "settledAt": "2023-12-27T16:51:10",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "d82ea7ee-2794-4285-bb3c-14d0f6b07917",
+    "bankTransactionRef": "TXN-001324",
+    "paymentRef": "PAY-002324",
+    "amount": 9867.82,
+    "currency": "USD",
+    "settledAt": "2023-12-20T00:23:34",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "60849b90-0df6-4558-97f0-6ba68bedf057",
+    "bankTransactionRef": "TXN-001325",
+    "paymentRef": "PAY-002325",
+    "amount": 17607.35,
+    "currency": "GBP",
+    "settledAt": "2024-01-02T03:04:30",
+    "merchant": "Wise Payments"
+  },
+  {
+    "id": "f3e436af-7f70-4ea0-8645-f0babf9df8c8",
+    "bankTransactionRef": "TXN-001326",
+    "paymentRef": "PAY-002326",
+    "amount": 333.23,
+    "currency": "USD",
+    "settledAt": "2024-01-15T10:42:13",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "83b04a61-aa89-4c90-84ec-bd8c9f867b58",
+    "bankTransactionRef": "TXN-001327",
+    "paymentRef": "PAY-002327",
+    "amount": 16647.21,
+    "currency": "GBP",
+    "settledAt": "2024-01-16T21:24:28",
+    "merchant": "Wise Payments"
+  },
+  {
+    "id": "2ccecacd-4e6f-4503-91b9-32795957e775",
+    "bankTransactionRef": "TXN-001328",
+    "paymentRef": "PAY-002328",
+    "amount": 21566.01,
+    "currency": "USD",
+    "settledAt": "2023-12-26T16:43:11",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "ed2be7a2-892d-47d8-b05d-d05dda8e55df",
+    "bankTransactionRef": "TXN-001329",
+    "paymentRef": "PAY-002329",
+    "amount": 19278.09,
+    "currency": "GBP",
+    "settledAt": "2023-12-23T06:08:01",
+    "merchant": "Wise Payments"
+  },
+  {
+    "id": "a893fb06-30ca-4e30-97e3-99c1252c31c3",
+    "bankTransactionRef": "TXN-001330",
+    "paymentRef": "PAY-002330",
+    "amount": 6454.68,
+    "currency": "EUR",
+    "settledAt": "2024-01-09T20:34:41",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "62b2411c-4fc8-4e39-9e9a-78bed8dd387f",
+    "bankTransactionRef": "TXN-001332",
+    "paymentRef": "PAY-002332",
+    "amount": 38208.94,
+    "currency": "USD",
+    "settledAt": "2023-12-19T18:18:22",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "d7596a39-84c9-4b5b-a5e8-111b829bb662",
+    "bankTransactionRef": "TXN-001333",
+    "paymentRef": "PAY-002333",
+    "amount": 44445.62,
+    "currency": "EUR",
+    "settledAt": "2024-01-01T10:30:28",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "269873d8-f228-478f-ba26-3e9f282a53a5",
+    "bankTransactionRef": "TXN-001334",
+    "paymentRef": "PAY-002334",
+    "amount": 48432.39,
+    "currency": "GBP",
+    "settledAt": "2024-01-02T19:05:16",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "7b17dcbe-e506-435e-9253-5a7a81050acd",
+    "bankTransactionRef": "TXN-001335",
+    "paymentRef": "PAY-002335",
+    "amount": 8910.09,
+    "currency": "EUR",
+    "settledAt": "2024-01-13T03:41:03",
+    "merchant": "Wise Payments"
+  },
+  {
+    "id": "0d5db0c8-f88d-4265-813d-d88fbf790944",
+    "bankTransactionRef": "TXN-001336",
+    "paymentRef": "PAY-002336",
+    "amount": 34603.75,
+    "currency": "EUR",
+    "settledAt": "2024-01-09T05:29:15",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "80d26fa2-9168-4a33-8e53-b28b68eb70b1",
+    "bankTransactionRef": "TXN-001337",
+    "paymentRef": "PAY-002337",
+    "amount": 33119.63,
+    "currency": "EUR",
+    "settledAt": "2024-01-08T20:58:06",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "a88c6ef6-44f7-4848-9cae-a39239ac9d91",
+    "bankTransactionRef": "TXN-001338",
+    "paymentRef": "PAY-002338",
+    "amount": 14999.16,
+    "currency": "EUR",
+    "settledAt": "2023-12-27T14:14:31",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "a91f2206-80e8-49cc-a6fa-f993bf66cd4b",
+    "bankTransactionRef": "TXN-001341",
+    "paymentRef": "PAY-002341",
+    "amount": 3273.06,
+    "currency": "EUR",
+    "settledAt": "2023-12-19T23:50:47",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "6d5468f2-4ab4-4371-bef1-c80a216abbd3",
+    "bankTransactionRef": "TXN-001342",
+    "paymentRef": "PAY-002342",
+    "amount": 4241.95,
+    "currency": "EUR",
+    "settledAt": "2024-01-08T22:09:22",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "ee868bf3-8f86-4af4-bf03-47b66d62c7dd",
+    "bankTransactionRef": "TXN-001343",
+    "paymentRef": "PAY-002343",
+    "amount": 12458.21,
+    "currency": "EUR",
+    "settledAt": "2023-12-29T03:35:18",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "4e72cbba-25bd-4cdf-8ce6-63b68f45d735",
+    "bankTransactionRef": "TXN-001344",
+    "paymentRef": "PAY-002344",
+    "amount": 41385.64,
+    "currency": "USD",
+    "settledAt": "2024-01-17T11:16:55",
+    "merchant": "Worldpay Ltd"
+  },
+  {
+    "id": "17db25ae-9b06-4cc6-98fe-a570640f2886",
+    "bankTransactionRef": "TXN-001345",
+    "paymentRef": "PAY-002345",
+    "amount": 20179.21,
+    "currency": "GBP",
+    "settledAt": "2024-01-16T16:36:45",
+    "merchant": "Worldpay Ltd"
+  },
+  {
+    "id": "19a15044-db68-4167-80db-376375619d4f",
+    "bankTransactionRef": "TXN-001346",
+    "paymentRef": "PAY-002346",
+    "amount": 5894.04,
+    "currency": "USD",
+    "settledAt": "2024-01-16T10:54:40",
+    "merchant": "Worldpay Ltd"
+  },
+  {
+    "id": "348cb1e8-ab5d-4d3c-a20f-4527564b5178",
+    "bankTransactionRef": "TXN-001347",
+    "paymentRef": "PAY-002347",
+    "amount": 23638.2,
+    "currency": "EUR",
+    "settledAt": "2024-01-06T14:02:21",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "966939ae-23e2-42cf-9fc7-e8d0a377f219",
+    "bankTransactionRef": "TXN-001349",
+    "paymentRef": "PAY-002349",
+    "amount": 9086.43,
+    "currency": "USD",
+    "settledAt": "2023-12-30T17:37:38",
+    "merchant": "TransferWise"
+  },
+  {
+    "id": "a2bd1e6d-ea5b-4c96-855a-9a65aef29c97",
+    "bankTransactionRef": "TXN-001350",
+    "paymentRef": "PAY-002350",
+    "amount": 13130.55,
+    "currency": "EUR",
+    "settledAt": "2024-01-05T23:32:12",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "13eb99ef-f81c-4810-bc47-0fb5b43baee1",
+    "bankTransactionRef": "TXN-001351",
+    "paymentRef": "PAY-002351",
+    "amount": 5868.86,
+    "currency": "USD",
+    "settledAt": "2023-12-21T00:27:52",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "da0911f3-6a7a-4e98-bc88-7ca94bd33198",
+    "bankTransactionRef": "TXN-001352",
+    "paymentRef": "PAY-002352",
+    "amount": 39233.52,
+    "currency": "GBP",
+    "settledAt": "2024-01-15T09:30:12",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "8be378a9-e3f8-4f43-963c-31c845a4a403",
+    "bankTransactionRef": "TXN-001353",
+    "paymentRef": "PAY-002353",
+    "amount": 41796.05,
+    "currency": "USD",
+    "settledAt": "2024-01-17T12:33:18",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "cee00319-8184-4ffc-b82d-ea9d6d989152",
+    "bankTransactionRef": "TXN-001356",
+    "paymentRef": "PAY-002356",
+    "amount": 35716.02,
+    "currency": "USD",
+    "settledAt": "2024-01-13T15:51:39",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "17d93a09-c17c-401b-b15b-e032196029db",
+    "bankTransactionRef": "TXN-001357",
+    "paymentRef": "PAY-002357",
+    "amount": 26610.38,
+    "currency": "GBP",
+    "settledAt": "2024-01-01T02:31:30",
+    "merchant": "TransferWise"
+  },
+  {
+    "id": "d073fda9-1968-480f-9f79-426e6433ab2c",
+    "bankTransactionRef": "TXN-001358",
+    "paymentRef": "PAY-002358",
+    "amount": 4689.08,
+    "currency": "EUR",
+    "settledAt": "2023-12-25T09:03:18",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "631fd030-7290-43b9-b364-ec655fa455a4",
+    "bankTransactionRef": "TXN-001359",
+    "paymentRef": "PAY-002359",
+    "amount": 3098.21,
+    "currency": "EUR",
+    "settledAt": "2024-01-14T04:13:45",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "c958117d-1dce-44ae-98c8-c9b55254e132",
+    "bankTransactionRef": "TXN-001360",
+    "paymentRef": "PAY-002360",
+    "amount": 6082.74,
+    "currency": "GBP",
+    "settledAt": "2023-12-25T12:39:56",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "911a7cc4-d34b-4dce-95a1-2026e5be251f",
+    "bankTransactionRef": "TXN-001361",
+    "paymentRef": "PAY-002361",
+    "amount": 10289.33,
+    "currency": "USD",
+    "settledAt": "2024-01-05T14:00:07",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "6fadb04f-11a4-4d4a-8162-24b597de50c0",
+    "bankTransactionRef": "TXN-001362",
+    "paymentRef": "PAY-002362",
+    "amount": 27747.77,
+    "currency": "GBP",
+    "settledAt": "2023-12-26T19:41:20",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "bab2d876-5cab-4b24-b637-4584ff362371",
+    "bankTransactionRef": "TXN-001363",
+    "paymentRef": "PAY-002363",
+    "amount": 4305.42,
+    "currency": "GBP",
+    "settledAt": "2023-12-19T21:58:15",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "95cfeefd-9acd-4cb7-9bf0-9d33a64dda33",
+    "bankTransactionRef": "TXN-001364",
+    "paymentRef": "PAY-002364",
+    "amount": 36178.04,
+    "currency": "USD",
+    "settledAt": "2023-12-24T14:00:16",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "f8f00c59-66f6-4e5f-84d3-c86eaacce9c1",
+    "bankTransactionRef": "TXN-001366",
+    "paymentRef": "PAY-002366",
+    "amount": 24331.73,
+    "currency": "USD",
+    "settledAt": "2024-01-06T09:05:05",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "a2e46b78-d524-4b51-bfa2-3970881bbf00",
+    "bankTransactionRef": "TXN-001367",
+    "paymentRef": "PAY-002367",
+    "amount": 29725.83,
+    "currency": "EUR",
+    "settledAt": "2024-01-12T12:21:37",
+    "merchant": "Wise Payments"
+  },
+  {
+    "id": "c54980c3-1bae-4b6b-9da6-cbde1d54c3a3",
+    "bankTransactionRef": "TXN-001369",
+    "paymentRef": "PAY-002369",
+    "amount": 27959.33,
+    "currency": "USD",
+    "settledAt": "2024-01-06T04:41:34",
+    "merchant": "Worldpay Ltd"
+  },
+  {
+    "id": "a0c12c2a-ce01-4189-907d-5573ec369629",
+    "bankTransactionRef": "TXN-001370",
+    "paymentRef": "PAY-002370",
+    "amount": 18209.89,
+    "currency": "GBP",
+    "settledAt": "2024-01-02T04:53:05",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "e240c066-fdf5-4635-b08f-c2c7e9a0b933",
+    "bankTransactionRef": "TXN-001372",
+    "paymentRef": "PAY-002372",
+    "amount": 14456.21,
+    "currency": "EUR",
+    "settledAt": "2024-01-12T08:44:07",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "d0b054b2-79f9-4fc3-a471-d24c45eb89b7",
+    "bankTransactionRef": "TXN-001373",
+    "paymentRef": "PAY-002373",
+    "amount": 29665.52,
+    "currency": "USD",
+    "settledAt": "2023-12-26T15:05:38",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "4295c96f-c74c-4d79-bfd0-0e9de132df2b",
+    "bankTransactionRef": "TXN-001374",
+    "paymentRef": "PAY-002374",
+    "amount": 7710.14,
+    "currency": "GBP",
+    "settledAt": "2024-01-02T23:20:29",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "fb78ee74-902c-4bde-92de-ca78d4556afc",
+    "bankTransactionRef": "TXN-001375",
+    "paymentRef": "PAY-002375",
+    "amount": 33650.32,
+    "currency": "USD",
+    "settledAt": "2024-01-01T19:18:56",
+    "merchant": "TransferWise"
+  },
+  {
+    "id": "cb6da99c-be10-4d4a-96c1-06bc4a7ba14f",
+    "bankTransactionRef": "TXN-001376",
+    "paymentRef": "PAY-002376",
+    "amount": 13231.26,
+    "currency": "GBP",
+    "settledAt": "2023-12-20T20:20:35",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "e8d90664-8a82-4e30-beb6-1b3171180c77",
+    "bankTransactionRef": "TXN-001377",
+    "paymentRef": "PAY-002377",
+    "amount": 15200.83,
+    "currency": "EUR",
+    "settledAt": "2023-12-26T12:41:17",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "a25c05a5-e104-43ab-bd56-37ee914034b9",
+    "bankTransactionRef": "TXN-001378",
+    "paymentRef": "PAY-002378",
+    "amount": 21135.69,
+    "currency": "GBP",
+    "settledAt": "2024-01-17T15:19:24",
+    "merchant": "Worldpay Ltd"
+  },
+  {
+    "id": "1535eaeb-529c-4f76-9676-175ff2a5e53e",
+    "bankTransactionRef": "TXN-001379",
+    "paymentRef": "PAY-002379",
+    "amount": 16299.76,
+    "currency": "USD",
+    "settledAt": "2024-01-09T21:28:53",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "e0ab238a-8295-4b42-adae-d0440883b122",
+    "bankTransactionRef": "TXN-001380",
+    "paymentRef": "PAY-002380",
+    "amount": 25522.88,
+    "currency": "GBP",
+    "settledAt": "2024-01-07T22:03:11",
+    "merchant": "Worldpay Ltd"
+  },
+  {
+    "id": "1bbc9401-a5ab-49d5-8b07-a55b8f2b2078",
+    "bankTransactionRef": "TXN-001381",
+    "paymentRef": "PAY-002381",
+    "amount": 16158.92,
+    "currency": "GBP",
+    "settledAt": "2024-01-11T13:31:11",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "47a061e0-e749-4396-b0e4-d7a806c78930",
+    "bankTransactionRef": "TXN-001382",
+    "paymentRef": "PAY-002382",
+    "amount": 687.12,
+    "currency": "EUR",
+    "settledAt": "2024-01-07T03:44:16",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "4b1bfde8-dc19-4707-88af-007ebf88afcd",
+    "bankTransactionRef": "TXN-001383",
+    "paymentRef": "PAY-002383",
+    "amount": 31235.6,
+    "currency": "GBP",
+    "settledAt": "2023-12-24T05:32:22",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "c5319472-8990-4af3-8755-a424f9a502e7",
+    "bankTransactionRef": "TXN-001384",
+    "paymentRef": "PAY-002384",
+    "amount": 10513.82,
+    "currency": "USD",
+    "settledAt": "2023-12-28T03:19:50",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "f3615a48-6fcd-46ff-bf60-451e867a1a4c",
+    "bankTransactionRef": "TXN-001385",
+    "paymentRef": "PAY-002385",
+    "amount": 23973.33,
+    "currency": "USD",
+    "settledAt": "2023-12-29T19:59:16",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "30410484-9d30-45d8-87bf-158dfc5e8ca7",
+    "bankTransactionRef": "TXN-001386",
+    "paymentRef": "PAY-002386",
+    "amount": 42573.77,
+    "currency": "GBP",
+    "settledAt": "2024-01-03T08:51:30",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "96223253-8966-4e9f-9429-9685fd073806",
+    "bankTransactionRef": "TXN-001387",
+    "paymentRef": "PAY-002387",
+    "amount": 24756.23,
+    "currency": "USD",
+    "settledAt": "2024-01-10T19:52:41",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "da614694-af8e-4c16-b8eb-c226241c0df9",
+    "bankTransactionRef": "TXN-001388",
+    "paymentRef": "PAY-002388",
+    "amount": 33058.46,
+    "currency": "EUR",
+    "settledAt": "2023-12-27T02:00:30",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "5a5a7862-4fcc-439e-9aaf-ec7c3238a7fa",
+    "bankTransactionRef": "TXN-001389",
+    "paymentRef": "PAY-002389",
+    "amount": 38533.47,
+    "currency": "USD",
+    "settledAt": "2024-01-08T07:04:02",
+    "merchant": "Wise Payments"
+  },
+  {
+    "id": "6505ed9c-45e6-4b6f-944d-ce107400a6b9",
+    "bankTransactionRef": "TXN-001390",
+    "paymentRef": "PAY-002390",
+    "amount": 21391.63,
+    "currency": "USD",
+    "settledAt": "2023-12-20T10:37:29",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "e0d5cefc-bd4e-4514-9013-e5ea7707e7a5",
+    "bankTransactionRef": "TXN-001391",
+    "paymentRef": "PAY-002391",
+    "amount": 18344.8,
+    "currency": "GBP",
+    "settledAt": "2024-01-06T11:11:17",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "bd667fa6-fd47-448e-8e17-779df8c684f3",
+    "bankTransactionRef": "TXN-001392",
+    "paymentRef": "PAY-002392",
+    "amount": 42042.48,
+    "currency": "GBP",
+    "settledAt": "2023-12-24T16:13:01",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "0f75945c-6d4a-41a1-a604-e3b17388036a",
+    "bankTransactionRef": "TXN-001393",
+    "paymentRef": "PAY-002393",
+    "amount": 47992.39,
+    "currency": "EUR",
+    "settledAt": "2024-01-11T05:31:56",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "c2ca5f55-442d-4706-90ea-cc5738a90d56",
+    "bankTransactionRef": "TXN-001394",
+    "paymentRef": "PAY-002394",
+    "amount": 31188.93,
+    "currency": "EUR",
+    "settledAt": "2023-12-19T19:01:43",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "536ffcbb-9c9a-42d0-89ec-cd9e0342a738",
+    "bankTransactionRef": "TXN-001395",
+    "paymentRef": "PAY-002395",
+    "amount": 12386.42,
+    "currency": "USD",
+    "settledAt": "2023-12-24T23:08:35",
+    "merchant": "Worldpay Ltd"
+  },
+  {
+    "id": "9b61f27a-123d-4e91-a7bc-6b798f0ad8d2",
+    "bankTransactionRef": "TXN-001396",
+    "paymentRef": "PAY-002396",
+    "amount": 3367.46,
+    "currency": "GBP",
+    "settledAt": "2024-01-07T15:02:32",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "20d09aeb-e1b8-40e0-b0f4-5c8d2083ce9a",
+    "bankTransactionRef": "TXN-001397",
+    "paymentRef": "PAY-002397",
+    "amount": 13138.12,
+    "currency": "EUR",
+    "settledAt": "2023-12-21T04:38:43",
+    "merchant": "TransferWise"
+  },
+  {
+    "id": "5ab2924d-139d-402f-b469-462bf2a67edf",
+    "bankTransactionRef": "TXN-001398",
+    "paymentRef": "PAY-002398",
+    "amount": 37850.15,
+    "currency": "GBP",
+    "settledAt": "2023-12-22T14:22:09",
+    "merchant": "Wise Payments"
+  },
+  {
+    "id": "c40f05c3-9a88-4096-95a6-c82ff40f31bc",
+    "bankTransactionRef": "TXN-001399",
+    "paymentRef": "PAY-002399",
+    "amount": 45306.55,
+    "currency": "EUR",
+    "settledAt": "2023-12-28T07:11:00",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "ac1f51e5-bcb1-49a4-a04b-195c7d59636b",
+    "bankTransactionRef": "TXN-001400",
+    "paymentRef": "PAY-002400",
+    "amount": 801.95,
+    "currency": "USD",
+    "settledAt": "2024-01-05T15:32:13",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "fcf51780-ba4d-4cd2-b068-07017ae35271",
+    "bankTransactionRef": "TXN-001401",
+    "paymentRef": "PAY-002401",
+    "amount": 42368.49,
+    "currency": "EUR",
+    "settledAt": "2023-12-25T14:40:36",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "7746981f-d455-4594-b0bf-3876687081f7",
+    "bankTransactionRef": "TXN-001402",
+    "paymentRef": "PAY-002402",
+    "amount": 21038.53,
+    "currency": "GBP",
+    "settledAt": "2023-12-24T22:23:35",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "af6c0c47-ea71-4d83-a545-c647c0ae582d",
+    "bankTransactionRef": "TXN-001403",
+    "paymentRef": "PAY-002403",
+    "amount": 27685.99,
+    "currency": "USD",
+    "settledAt": "2024-01-12T00:33:15",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "615d95a1-501e-4b67-8e96-7b2968d9ea1b",
+    "bankTransactionRef": "TXN-001404",
+    "paymentRef": "PAY-002404",
+    "amount": 48000.83,
+    "currency": "GBP",
+    "settledAt": "2024-01-09T16:34:23",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "fe66bea1-7594-418b-a83a-2fa16363ccb4",
+    "bankTransactionRef": "TXN-001406",
+    "paymentRef": "PAY-002406",
+    "amount": 43585.43,
+    "currency": "USD",
+    "settledAt": "2023-12-20T23:33:27",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "c5e15937-79ae-4c44-99b4-22156d269ae2",
+    "bankTransactionRef": "TXN-001407",
+    "paymentRef": "PAY-002407",
+    "amount": 23223.03,
+    "currency": "USD",
+    "settledAt": "2023-12-29T02:52:02",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "41d41e68-3a63-4d75-adc7-977f8e92d0dd",
+    "bankTransactionRef": "TXN-001408",
+    "paymentRef": "PAY-002408",
+    "amount": 33324.22,
+    "currency": "USD",
+    "settledAt": "2023-12-19T18:39:46",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "a6086019-4188-41e4-b075-29b68cd3fe00",
+    "bankTransactionRef": "TXN-001409",
+    "paymentRef": "PAY-002409",
+    "amount": 11600.72,
+    "currency": "USD",
+    "settledAt": "2024-01-13T02:20:40",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "c55a2e6c-216d-4c41-ba27-c4b00f5a2a90",
+    "bankTransactionRef": "TXN-001410",
+    "paymentRef": "PAY-002410",
+    "amount": 13767.25,
+    "currency": "USD",
+    "settledAt": "2023-12-20T07:50:25",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "b85b17a0-3612-46a7-a2e0-c661d005dcc3",
+    "bankTransactionRef": "TXN-001411",
+    "paymentRef": "PAY-002411",
+    "amount": 41162.59,
+    "currency": "EUR",
+    "settledAt": "2023-12-19T18:19:18",
+    "merchant": "Wise Payments"
+  },
+  {
+    "id": "fd7fd20e-0c03-431e-9460-ae75047241a3",
+    "bankTransactionRef": "TXN-001412",
+    "paymentRef": "PAY-002412",
+    "amount": 5016.42,
+    "currency": "USD",
+    "settledAt": "2024-01-16T17:59:06",
+    "merchant": "Worldpay Ltd"
+  },
+  {
+    "id": "1ab1126e-c1b4-404a-b9c7-ba8352867133",
+    "bankTransactionRef": "TXN-001413",
+    "paymentRef": "PAY-002413",
+    "amount": 2896.74,
+    "currency": "EUR",
+    "settledAt": "2023-12-24T19:40:23",
+    "merchant": "TransferWise"
+  },
+  {
+    "id": "f0cc3afe-4c99-4ce3-bd73-4f0b496d582a",
+    "bankTransactionRef": "TXN-001414",
+    "paymentRef": "PAY-002414",
+    "amount": 10943.8,
+    "currency": "EUR",
+    "settledAt": "2024-01-16T08:12:25",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "ff9cde84-2277-4c36-9cf3-0016c8e09889",
+    "bankTransactionRef": "TXN-001415",
+    "paymentRef": "PAY-002415",
+    "amount": 4266.55,
+    "currency": "USD",
+    "settledAt": "2023-12-28T06:55:57",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "691910fb-b964-4fa0-99b7-6f2c436f4ad4",
+    "bankTransactionRef": "TXN-001416",
+    "paymentRef": "PAY-002416",
+    "amount": 25511.68,
+    "currency": "USD",
+    "settledAt": "2023-12-24T21:58:54",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "5ae83497-5ad0-4d75-9638-1aa59ae1ad9c",
+    "bankTransactionRef": "TXN-001417",
+    "paymentRef": "PAY-002417",
+    "amount": 37409.55,
+    "currency": "EUR",
+    "settledAt": "2024-01-12T17:49:11",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "9545197e-c5a3-4f1e-b3c3-3814107c31a0",
+    "bankTransactionRef": "TXN-001418",
+    "paymentRef": "PAY-002418",
+    "amount": 21417.82,
+    "currency": "EUR",
+    "settledAt": "2024-01-17T09:23:02",
+    "merchant": "Wise Payments"
+  },
+  {
+    "id": "7f302864-5a21-4f46-9d5b-e6b2829b5bae",
+    "bankTransactionRef": "TXN-001419",
+    "paymentRef": "PAY-002419",
+    "amount": 45877.38,
+    "currency": "EUR",
+    "settledAt": "2024-01-04T04:05:15",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "f8e074db-7637-4c79-a071-8dabff4a94e2",
+    "bankTransactionRef": "TXN-001420",
+    "paymentRef": "PAY-002420",
+    "amount": 24095.22,
+    "currency": "EUR",
+    "settledAt": "2024-01-06T21:28:59",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "20b1dab1-da68-4a07-afff-c9feed5cfc31",
+    "bankTransactionRef": "TXN-001421",
+    "paymentRef": "PAY-002421",
+    "amount": 19321.32,
+    "currency": "USD",
+    "settledAt": "2023-12-30T00:04:37",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "eae91de3-546f-4ee0-9c22-e8c0d870ba26",
+    "bankTransactionRef": "TXN-001423",
+    "paymentRef": "PAY-002423",
+    "amount": 7385.49,
+    "currency": "GBP",
+    "settledAt": "2024-01-02T11:59:00",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "8f64d409-a671-4870-9f81-c9c6fe269e56",
+    "bankTransactionRef": "TXN-001424",
+    "paymentRef": "PAY-002424",
+    "amount": 29308.15,
+    "currency": "EUR",
+    "settledAt": "2024-01-03T22:18:16",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "9c291418-79b2-459a-a1cb-43ceb5204439",
+    "bankTransactionRef": "TXN-001425",
+    "paymentRef": "PAY-002425",
+    "amount": 2093.72,
+    "currency": "EUR",
+    "settledAt": "2024-01-05T20:58:12",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "475dfa9a-fdaa-4d89-b24a-427737320809",
+    "bankTransactionRef": "TXN-001426",
+    "paymentRef": "PAY-002426",
+    "amount": 41008.84,
+    "currency": "USD",
+    "settledAt": "2023-12-26T02:20:02",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "a16541c8-7e05-4a9d-a862-3070ddb083fe",
+    "bankTransactionRef": "TXN-001427",
+    "paymentRef": "PAY-002427",
+    "amount": 7022.11,
+    "currency": "USD",
+    "settledAt": "2024-01-08T19:14:31",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "3a9ece6e-aac2-4672-b69c-f4a8a6d2d450",
+    "bankTransactionRef": "TXN-001428",
+    "paymentRef": "PAY-002428",
+    "amount": 13184.31,
+    "currency": "USD",
+    "settledAt": "2024-01-11T09:42:47",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "4988554a-6e3b-421f-b368-ac6c9b42a361",
+    "bankTransactionRef": "TXN-001429",
+    "paymentRef": "PAY-002429",
+    "amount": 5510.74,
+    "currency": "EUR",
+    "settledAt": "2023-12-21T00:02:11",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "3b29398c-7f23-49bd-8d6a-b722d34f2a36",
+    "bankTransactionRef": "TXN-001430",
+    "paymentRef": "PAY-002430",
+    "amount": 35671.31,
+    "currency": "USD",
+    "settledAt": "2024-01-07T08:08:26",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "5a5a2339-4509-46ef-9009-601496952ce2",
+    "bankTransactionRef": "TXN-001431",
+    "paymentRef": "PAY-002431",
+    "amount": 1787.74,
+    "currency": "EUR",
+    "settledAt": "2024-01-01T00:38:24",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "60555ad3-60e7-4d7c-9980-3140531d5d12",
+    "bankTransactionRef": "TXN-001432",
+    "paymentRef": "PAY-002432",
+    "amount": 1416.42,
+    "currency": "EUR",
+    "settledAt": "2023-12-20T23:23:05",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "794b5b30-6da4-4808-bfbe-772ebd795f50",
+    "bankTransactionRef": "TXN-001433",
+    "paymentRef": "PAY-002433",
+    "amount": 42760.89,
+    "currency": "EUR",
+    "settledAt": "2024-01-01T05:50:06",
+    "merchant": "TransferWise"
+  },
+  {
+    "id": "f7a6c6d8-69ff-4c0e-a0b9-b9d319176a3e",
+    "bankTransactionRef": "TXN-001434",
+    "paymentRef": "PAY-002434",
+    "amount": 7028.95,
+    "currency": "USD",
+    "settledAt": "2024-01-12T06:45:40",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "6ad6db40-660b-4d66-a582-b50e4a2b6899",
+    "bankTransactionRef": "TXN-001435",
+    "paymentRef": "PAY-002435",
+    "amount": 44612.72,
+    "currency": "EUR",
+    "settledAt": "2023-12-29T15:03:32",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "a6f193e7-d7a7-4d13-a453-b48780e9c481",
+    "bankTransactionRef": "TXN-001436",
+    "paymentRef": "PAY-002436",
+    "amount": 35980.51,
+    "currency": "EUR",
+    "settledAt": "2024-01-13T12:06:37",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "c09be2a0-dc44-4d76-82fd-e851a9ce1b41",
+    "bankTransactionRef": "TXN-001438",
+    "paymentRef": "PAY-002438",
+    "amount": 48378.67,
+    "currency": "USD",
+    "settledAt": "2024-01-15T14:06:12",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "d07074f3-5804-4224-80b9-d8bdfdddba4c",
+    "bankTransactionRef": "TXN-001440",
+    "paymentRef": "PAY-002440",
+    "amount": 45515.51,
+    "currency": "GBP",
+    "settledAt": "2024-01-15T17:17:05",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "9d827242-0984-466f-a398-7ca335714e15",
+    "bankTransactionRef": "TXN-001441",
+    "paymentRef": "PAY-002441",
+    "amount": 12486.2,
+    "currency": "USD",
+    "settledAt": "2023-12-30T05:03:53",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "e8c546b6-c2e0-41f0-a5ab-79a434ed1243",
+    "bankTransactionRef": "TXN-001442",
+    "paymentRef": "PAY-002442",
+    "amount": 23168.37,
+    "currency": "GBP",
+    "settledAt": "2023-12-26T05:50:27",
+    "merchant": "Worldpay Ltd"
+  },
+  {
+    "id": "bdcfecac-5b4b-47dc-8e76-4fa2e0e696e1",
+    "bankTransactionRef": "TXN-001443",
+    "paymentRef": "PAY-002443",
+    "amount": 16227.99,
+    "currency": "EUR",
+    "settledAt": "2023-12-21T02:38:54",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "41951e1b-dcbc-4c6c-8a7c-e33e6ffe97b0",
+    "bankTransactionRef": "TXN-001444",
+    "paymentRef": "PAY-002444",
+    "amount": 17584.59,
+    "currency": "EUR",
+    "settledAt": "2024-01-11T09:44:07",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "a9ba91c0-55ae-426c-b346-bf22c30c94aa",
+    "bankTransactionRef": "TXN-001445",
+    "paymentRef": "PAY-002445",
+    "amount": 2713.31,
+    "currency": "EUR",
+    "settledAt": "2023-12-30T01:51:27",
+    "merchant": "Wise Payments"
+  },
+  {
+    "id": "7c6b22f1-6f58-4ada-bc56-91fb1d623d0f",
+    "bankTransactionRef": "TXN-001446",
+    "paymentRef": "PAY-002446",
+    "amount": 33165.77,
+    "currency": "USD",
+    "settledAt": "2023-12-31T19:29:55",
+    "merchant": "Worldpay Ltd"
+  },
+  {
+    "id": "f6ee7291-2fce-41b4-9c06-e45a602eb805",
+    "bankTransactionRef": "TXN-001447",
+    "paymentRef": "PAY-002447",
+    "amount": 40488.76,
+    "currency": "USD",
+    "settledAt": "2023-12-31T22:19:13",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "db3ffded-6c11-48a7-bd83-33166a4da34a",
+    "bankTransactionRef": "TXN-001448",
+    "paymentRef": "PAY-002448",
+    "amount": 30571.09,
+    "currency": "EUR",
+    "settledAt": "2023-12-22T17:18:18",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "47cd0ac6-ac05-4915-86a5-04516ea89d03",
+    "bankTransactionRef": "TXN-001449",
+    "paymentRef": "PAY-002449",
+    "amount": 44647.83,
+    "currency": "EUR",
+    "settledAt": "2024-01-10T00:19:57",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "125a38ed-68d9-4ee6-a73c-ab398a425164",
+    "bankTransactionRef": "TXN-001450",
+    "paymentRef": "PAY-002450",
+    "amount": 48707.26,
+    "currency": "EUR",
+    "settledAt": "2024-01-04T14:04:02",
+    "merchant": "Wise Payments"
+  },
+  {
+    "id": "4fc08a3c-d3c3-4cad-abbd-935ecba03516",
+    "bankTransactionRef": "TXN-001451",
+    "paymentRef": "PAY-002451",
+    "amount": 32221.6,
+    "currency": "USD",
+    "settledAt": "2023-12-31T09:56:04",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "547a6bd0-fd67-44a9-bebe-566df454217e",
+    "bankTransactionRef": "TXN-001452",
+    "paymentRef": "PAY-002452",
+    "amount": 18674.55,
+    "currency": "GBP",
+    "settledAt": "2023-12-22T08:24:38",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "08e0f933-7413-422c-b609-77690afcd25b",
+    "bankTransactionRef": "TXN-001453",
+    "paymentRef": "PAY-002453",
+    "amount": 20289.15,
+    "currency": "GBP",
+    "settledAt": "2023-12-22T08:37:28",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "580c33ba-9c6d-4153-a534-635019861cd6",
+    "bankTransactionRef": "TXN-001454",
+    "paymentRef": "PAY-002454",
+    "amount": 16492.51,
+    "currency": "EUR",
+    "settledAt": "2024-01-06T17:07:57",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "6d416d0a-fc0e-4ea2-ba78-ae56faa0b0ed",
+    "bankTransactionRef": "TXN-001455",
+    "paymentRef": "PAY-002455",
+    "amount": 20420.42,
+    "currency": "EUR",
+    "settledAt": "2024-01-04T04:49:41",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "7446c7de-aad3-4eff-956b-04ee67c877be",
+    "bankTransactionRef": "TXN-001456",
+    "paymentRef": "PAY-002456",
+    "amount": 13701.45,
+    "currency": "USD",
+    "settledAt": "2024-01-09T12:08:02",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "1fa9afa7-d9e6-4ef6-9a45-581aaebc977c",
+    "bankTransactionRef": "TXN-001457",
+    "paymentRef": "PAY-002457",
+    "amount": 26751.8,
+    "currency": "USD",
+    "settledAt": "2023-12-28T21:22:45",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "8ccd9cd7-72d0-4dd1-aeb8-f04faa1e21f4",
+    "bankTransactionRef": "TXN-001458",
+    "paymentRef": "PAY-002458",
+    "amount": 13843.6,
+    "currency": "USD",
+    "settledAt": "2024-01-11T07:03:06",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "c635c9a9-2922-436d-8674-6ff1941d3fd6",
+    "bankTransactionRef": "TXN-001459",
+    "paymentRef": "PAY-002459",
+    "amount": 38981.54,
+    "currency": "EUR",
+    "settledAt": "2024-01-12T08:00:20",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "aa1163cd-94cb-43b1-b2ec-b0889df25e7d",
+    "bankTransactionRef": "TXN-001460",
+    "paymentRef": "PAY-002460",
+    "amount": 21034.64,
+    "currency": "USD",
+    "settledAt": "2024-01-07T09:24:10",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "a7f4e5fc-8e15-4ac8-b914-ec6048420201",
+    "bankTransactionRef": "TXN-001461",
+    "paymentRef": "PAY-002461",
+    "amount": 49131.71,
+    "currency": "GBP",
+    "settledAt": "2024-01-16T15:26:25",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "00abd13f-0687-41c5-9693-2a5493b3573c",
+    "bankTransactionRef": "TXN-001462",
+    "paymentRef": "PAY-002462",
+    "amount": 18983.03,
+    "currency": "EUR",
+    "settledAt": "2024-01-05T02:13:58",
+    "merchant": "Worldpay Ltd"
+  },
+  {
+    "id": "6c4eec83-4173-46d6-a8fd-abe4ca88fa93",
+    "bankTransactionRef": "TXN-001463",
+    "paymentRef": "PAY-002463",
+    "amount": 21997.52,
+    "currency": "GBP",
+    "settledAt": "2024-01-14T00:40:48",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "ef51c287-131e-4008-b37b-1354ce9669cb",
+    "bankTransactionRef": "TXN-001464",
+    "paymentRef": "PAY-002464",
+    "amount": 37294.08,
+    "currency": "EUR",
+    "settledAt": "2023-12-26T03:16:11",
+    "merchant": "Wise Payments"
+  },
+  {
+    "id": "418835b0-1b99-4103-860c-eb3c3967a11d",
+    "bankTransactionRef": "TXN-001465",
+    "paymentRef": "PAY-002465",
+    "amount": 10262.33,
+    "currency": "USD",
+    "settledAt": "2023-12-26T11:25:54",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "e3dbfce8-cfad-48a9-9e96-0a28504872a3",
+    "bankTransactionRef": "TXN-001466",
+    "paymentRef": "PAY-002466",
+    "amount": 22085.03,
+    "currency": "GBP",
+    "settledAt": "2023-12-27T11:10:01",
+    "merchant": "TransferWise"
+  },
+  {
+    "id": "48b12361-10fe-40e2-830e-20c52794f604",
+    "bankTransactionRef": "TXN-001467",
+    "paymentRef": "PAY-002467",
+    "amount": 26041.18,
+    "currency": "GBP",
+    "settledAt": "2024-01-17T08:53:55",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "d3956728-a8b6-4166-aa65-2db9c741710e",
+    "bankTransactionRef": "TXN-001469",
+    "paymentRef": "PAY-002469",
+    "amount": 44217.4,
+    "currency": "EUR",
+    "settledAt": "2023-12-19T14:00:48",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "f335231c-93a1-49d4-8587-0e8f2344a1d9",
+    "bankTransactionRef": "TXN-001470",
+    "paymentRef": "PAY-002470",
+    "amount": 18494.58,
+    "currency": "USD",
+    "settledAt": "2024-01-13T22:47:01",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "5896a2fe-d70e-45df-b6ec-1f8dfb5a8cdd",
+    "bankTransactionRef": "TXN-001471",
+    "paymentRef": "PAY-002471",
+    "amount": 18413.1,
+    "currency": "GBP",
+    "settledAt": "2024-01-07T09:38:19",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "a15cda92-4c66-4b38-8f70-68767393a384",
+    "bankTransactionRef": "TXN-001472",
+    "paymentRef": "PAY-002472",
+    "amount": 36433.72,
+    "currency": "GBP",
+    "settledAt": "2023-12-30T13:31:50",
+    "merchant": "Worldpay Ltd"
+  },
+  {
+    "id": "f400f56e-92b7-4ee9-b96d-75b48d9bf123",
+    "bankTransactionRef": "TXN-001473",
+    "paymentRef": "PAY-002473",
+    "amount": 27216.94,
+    "currency": "EUR",
+    "settledAt": "2024-01-17T06:55:07",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "baeabadd-36cf-42b2-87e1-185f39fd1b1f",
+    "bankTransactionRef": "TXN-001474",
+    "paymentRef": "PAY-002474",
+    "amount": 30746.73,
+    "currency": "USD",
+    "settledAt": "2023-12-24T13:52:40",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "87e004e1-0d4e-482b-8005-2d97ce5ee10e",
+    "bankTransactionRef": "TXN-001475",
+    "paymentRef": "PAY-002475",
+    "amount": 36514.61,
+    "currency": "USD",
+    "settledAt": "2024-01-01T07:30:10",
+    "merchant": "Wise Payments"
+  },
+  {
+    "id": "1c431007-5d55-4101-b364-5a625ec96d5c",
+    "bankTransactionRef": "TXN-001476",
+    "paymentRef": "PAY-002476",
+    "amount": 16780.49,
+    "currency": "USD",
+    "settledAt": "2024-01-12T00:45:43",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "73c3999c-02f4-43b7-a177-b613a95472ab",
+    "bankTransactionRef": "TXN-001477",
+    "paymentRef": "PAY-002477",
+    "amount": 26291.19,
+    "currency": "EUR",
+    "settledAt": "2023-12-27T14:00:42",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "e6015afc-ae01-48cd-a8d3-82526dbca2c1",
+    "bankTransactionRef": "TXN-001478",
+    "paymentRef": "PAY-002478",
+    "amount": 38944.66,
+    "currency": "EUR",
+    "settledAt": "2024-01-13T19:55:25",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "47a25241-256d-48c6-908f-5f27a1424e87",
+    "bankTransactionRef": "TXN-001479",
+    "paymentRef": "PAY-002479",
+    "amount": 48369.84,
+    "currency": "GBP",
+    "settledAt": "2023-12-27T04:47:11",
+    "merchant": "Klarna AB"
+  },
+  {
+    "id": "fecf8d28-4f89-44ed-b673-248ad64d99a8",
+    "bankTransactionRef": "TXN-001480",
+    "paymentRef": "PAY-002480",
+    "amount": 12869.39,
+    "currency": "EUR",
+    "settledAt": "2024-01-12T21:17:12",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "7923c0e0-f995-49aa-93c5-ec6ffcb81bac",
+    "bankTransactionRef": "TXN-001481",
+    "paymentRef": "PAY-002481",
+    "amount": 31323.12,
+    "currency": "USD",
+    "settledAt": "2024-01-05T10:13:58",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "27a44028-4f39-451b-87c5-23a37e40963c",
+    "bankTransactionRef": "TXN-001482",
+    "paymentRef": "PAY-002482",
+    "amount": 2833.75,
+    "currency": "GBP",
+    "settledAt": "2023-12-24T23:57:51",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "59066e2a-a086-44e9-a18d-b87989ab5abc",
+    "bankTransactionRef": "TXN-001484",
+    "paymentRef": "PAY-002484",
+    "amount": 3607.32,
+    "currency": "EUR",
+    "settledAt": "2024-01-13T18:08:02",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "fa2ddba3-386a-474e-ace2-b18576e3f508",
+    "bankTransactionRef": "TXN-001485",
+    "paymentRef": "PAY-002485",
+    "amount": 10569.75,
+    "currency": "USD",
+    "settledAt": "2024-01-15T16:32:12",
+    "merchant": "Adyen NV"
+  },
+  {
+    "id": "f470f0f6-dbda-4073-96dc-3cd460fb1d51",
+    "bankTransactionRef": "TXN-001486",
+    "paymentRef": "PAY-002486",
+    "amount": 14755.41,
+    "currency": "GBP",
+    "settledAt": "2023-12-20T15:27:26",
+    "merchant": "Stripe Inc"
+  },
+  {
+    "id": "39f88dc2-b010-478d-9d0c-f5d309b5a9c4",
+    "bankTransactionRef": "TXN-001487",
+    "paymentRef": "PAY-002487",
+    "amount": 10072.71,
+    "currency": "EUR",
+    "settledAt": "2024-01-10T19:06:23",
+    "merchant": "Square Payments"
+  },
+  {
+    "id": "7ea0fa48-f75c-489a-87d0-753b197b146e",
+    "bankTransactionRef": "TXN-001488",
+    "paymentRef": "PAY-002488",
+    "amount": 8709.98,
+    "currency": "USD",
+    "settledAt": "2023-12-18T19:30:57",
+    "merchant": "Mollie BV"
+  },
+  {
+    "id": "59b34e75-d11e-4faf-90a3-19a19f5049a5",
+    "bankTransactionRef": "TXN-001489",
+    "paymentRef": "PAY-002489",
+    "amount": 9159.6,
+    "currency": "EUR",
+    "settledAt": "2024-01-01T10:02:40",
+    "merchant": "PayPal Holdings"
+  },
+  {
+    "id": "64b72839-a9fa-46a3-95c8-de09c8fccf3e",
+    "bankTransactionRef": "TXN-001490",
+    "paymentRef": "PAY-002490",
+    "amount": 35984.27,
+    "currency": "EUR",
+    "settledAt": "2024-01-08T03:28:33",
+    "merchant": "Braintree"
+  },
+  {
+    "id": "dec9a0d4-83f9-42a0-94f1-952837182243",
+    "bankTransactionRef": "TXN-001491",
+    "paymentRef": "PAY-002491",
+    "amount": 47552.34,
+    "currency": "GBP",
+    "settledAt": "2024-01-02T11:12:44",
+    "merchant": "Wise Payments"
+  },
+  {
+    "id": "62b76eeb-3347-4e43-b8ff-218dbedb369f",
+    "bankTransactionRef": "TXN-001494",
+    "paymentRef": "PAY-002494",
+    "amount": 46104.39,
+    "currency": "USD",
+    "settledAt": "2024-01-17T02:29:37",
+    "merchant": "Checkout.com"
+  },
+  {
+    "id": "e481da4b-2b22-4d9b-9b2b-140b5b7f79de",
+    "bankTransactionRef": "TXN-001495",
+    "paymentRef": "PAY-002495",
+    "amount": 4311.47,
+    "currency": "USD",
+    "settledAt": "2024-01-09T20:09:11",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "cac287ad-dbb1-499a-abc6-6e6daf1d7733",
+    "bankTransactionRef": "TXN-001496",
+    "paymentRef": "PAY-002496",
+    "amount": 46757.37,
+    "currency": "EUR",
+    "settledAt": "2024-01-10T08:57:15",
+    "merchant": "Worldpay Ltd"
+  },
+  {
+    "id": "07d8dbfd-9dd4-4432-930f-0b8497ecbcea",
+    "bankTransactionRef": "TXN-001497",
+    "paymentRef": "PAY-002497",
+    "amount": 41519.55,
+    "currency": "USD",
+    "settledAt": "2024-01-07T02:40:53",
+    "merchant": "Wise Payments"
+  },
+  {
+    "id": "913afdd7-a575-4f68-b59e-ed30747f6f21",
+    "bankTransactionRef": "TXN-001498",
+    "paymentRef": "PAY-002498",
+    "amount": 7924.09,
+    "currency": "GBP",
+    "settledAt": "2023-12-30T07:58:02",
+    "merchant": "Revolut Business"
+  },
+  {
+    "id": "a33f9efd-aa86-4e9f-9b10-7037d2ae2eaa",
+    "bankTransactionRef": "TXN-001499",
+    "paymentRef": "PAY-002499",
+    "amount": 23487.44,
+    "currency": "USD",
+    "settledAt": "2024-01-17T03:49:58",
+    "merchant": "Braintree"
+  }
+]
