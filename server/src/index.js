@@ -6,6 +6,7 @@ import { createServer } from 'http';
 import transactionRoutes from './routes/transactions.js';
 import reconciliationRoutes from './routes/reconciliation.js';
 import alertRoutes from './routes/alerts.js';
+import injectionRoutes from './routes/injection.js';
 import { errorHandler } from './middleware/errorHandler.js';
 import { subscribe, unsubscribe, checkReconciliationResult } from './services/alertService.js';
 import { runReconciliation, clearSettlementCache } from './services/reconciliation.js';
@@ -20,6 +21,7 @@ app.use(express.json());
 app.use('/api/transactions', transactionRoutes);
 app.use('/api/reconciliation', reconciliationRoutes);
 app.use('/api/alerts', alertRoutes);
+app.use('/api/data', injectionRoutes);
 
 app.get('/api/health', (req, res) => {
   res.json({ status: 'ok', uptime: process.uptime(), timestamp: new Date().toISOString() });

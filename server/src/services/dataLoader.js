@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
-import { parse } from 'papaparse';
+import Papa from 'papaparse';
+const { parse } = Papa;
 import { fileURLToPath } from 'url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
