@@ -30,5 +30,10 @@ export const api = {
     if (severity) params.set('severity', severity);
     return request(`/alerts?${params}`);
   },
-  acknowledgeAlert: (id) => request(`/alerts/${id}/acknowledge`, { method: 'PATCH' })
+  acknowledgeAlert: (id) => request(`/alerts/${id}/acknowledge`, { method: 'PATCH' }),
+  injectConflicts: (count = 20) => request('/data/inject-conflict', {
+    method: 'POST',
+    body: JSON.stringify({ count })
+  }),
+  resetData: () => request('/data/reset', { method: 'POST' })
 };

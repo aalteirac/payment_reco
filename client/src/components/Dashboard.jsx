@@ -8,6 +8,7 @@ import StatusCard from './StatusCard';
 import ReconciliationChart from './ReconciliationChart';
 import TrendChart from './TrendChart';
 import TransactionTable from './TransactionTable';
+import DataControls from './DataControls';
 import { api } from '../services/api';
 
 export default function Dashboard({ wsAlerts }) {
@@ -112,7 +113,14 @@ export default function Dashboard({ wsAlerts }) {
         </Grid>
       </Grid>
 
-      <TransactionTable />
+      <Grid container spacing={3} sx={{ mb: 3 }}>
+        <Grid item xs={12} md={8}>
+          <TransactionTable />
+        </Grid>
+        <Grid item xs={12} md={4}>
+          <DataControls onDataChanged={fetchData} />
+        </Grid>
+      </Grid>
     </Box>
   );
 }
