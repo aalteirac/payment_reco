@@ -9,15 +9,16 @@ async function request(path, options = {}) {
   return res.json();
 }
 
+function buildQS(params) {
+  const clean = Object.fromEntries(
+    Object.entries(params).filter(([, v]) => v !== undefined && v !== null && v !== '')
+  );
+  return new URLSearchParams(clean).toString();
+}
+
 export const api = {
-  getTransactions: (params = {}) => {
-    const qs = new URLSearchParams(params).toString();
-    return request(`/transactions/bank?${qs}`);
-  },
-  getPayments: (params = {}) => {
-    const qs = new URLSearchParams(params).toString();
-    return request(`/transactions/payments?${qs}`);
-  },
+  getTransactions: (params = {}) => request(`/transactions/bank?${buildQS(params)}`),
+  getPayments: (params = {}) => request(`/transactions/payments?${buildQS(params)}`),
   getTransactionStats: () => request('/transactions/stats'),
   runReconciliation: (batchSize = 50) => request('/reconciliation/run', {
     method: 'POST',
@@ -30,10 +31,5 @@ export const api = {
     if (severity) params.set('severity', severity);
     return request(`/alerts?${params}`);
   },
-  acknowledgeAlert: (id) => request(`/alerts/${id}/acknowledge`, { method: 'PATCH' }),
-  injectConflicts: (count = 20) => request('/data/inject-conflict', {
-    method: 'POST',
-    body: JSON.stringify({ count })
-  }),
-  resetData: () => request('/data/reset', { method: 'POST' })
+  acknowledgeAlert: (id) => request(`/alerts/${id}/acknowledge`, { method: 'PATCH' })
 };

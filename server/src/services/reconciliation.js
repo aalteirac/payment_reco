@@ -2,7 +2,10 @@ import { loadBankTransactions, loadPayments } from './dataLoader.js';
 
 const settlementCache = {};
 const reconciliationHistory = [];
+const resolvedDuplicates = new Set();
 let isProcessing = false;
+
+const paymentUsageTracker = {};
 
 async function findMatchingPayment(transaction) {
   const payments = loadPayments();
@@ -17,10 +20,14 @@ async function findMatchingPayment(transaction) {
   if (candidates.length === 0) return null;
 
   if (candidates.length > 1) {
-    await new Promise(resolve => setTimeout(resolve, Math.random() * 100 + 20));
+    await new Promise(resolve => setTimeout(resolve, Math.random() * 150 + 30));
   }
 
-  return candidates[Math.floor(Math.random() * candidates.length)];
+  const selected = candidates[Math.floor(Math.random() * candidates.length)];
+
+  paymentUsageTracker[selected.id] = (paymentUsageTracker[selected.id] || 0) + 1;
+
+  return selected;
 }
 
 async function processTransactionBatch(transactions) {
@@ -76,16 +83,43 @@ export async function runReconciliation(batchSize = 50) {
 
     const matchedPaymentIds = new Set();
     const duplicateMatches = [];
+    const paymentToTransaction = {};
 
     matched.forEach(result => {
       if (result.payment) {
+        if (resolvedDuplicates.has(result.transaction.reference)) return;
+
         if (matchedPaymentIds.has(result.payment.id)) {
           duplicateMatches.push(result);
         } else {
           matchedPaymentIds.add(result.payment.id);
         }
+        if (paymentToTransaction[result.payment.id]) {
+          if (paymentToTransaction[result.payment.id] !== result.transaction.reference) {
+            duplicateMatches.push(result);
+          }
+        } else {
+          paymentToTransaction[result.payment.id] = result.transaction.reference;
+        }
       }
     });
+
+    duplicateMatches.forEach(d => {
+      if (d.transaction?.reference) resolvedDuplicates.add(d.transaction.reference);
+    });
+
+    const overusedPayments = Object.entries(paymentUsageTracker)
+      .filter(([id, count]) => count > 1 && !resolvedDuplicates.has(id));
+    if (overusedPayments.length > 0) {
+      overusedPayments.forEach(([id, count]) => {
+        duplicateMatches.push({
+          payment: { id },
+          status: 'race_conflict',
+          usageCount: count
+        });
+        resolvedDuplicates.add(id);
+      });
+    }
 
     const totalBankAmount = transactions.reduce((sum, t) => sum + (t.amount || 0), 0);
     const matchedAmount = matched.reduce((sum, r) => sum + (r.transaction.amount || 0), 0);
@@ -136,4 +170,5 @@ export function getReconciliationStatus() {
 
 export function clearSettlementCache() {
   Object.keys(settlementCache).forEach(key => delete settlementCache[key]);
+  Object.keys(paymentUsageTracker).forEach(key => delete paymentUsageTracker[key]);
 }

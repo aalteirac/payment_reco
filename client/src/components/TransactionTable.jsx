@@ -16,7 +16,7 @@ import InputAdornment from '@mui/material/InputAdornment';
 import SearchIcon from '@mui/icons-material/Search';
 import { api } from '../services/api';
 
-export default function TransactionTable() {
+export default function TransactionTable({ active = false }) {
   const [transactions, setTransactions] = useState([]);
   const [total, setTotal] = useState(0);
   const [page, setPage] = useState(0);
@@ -38,7 +38,10 @@ export default function TransactionTable() {
       }
     };
     fetchTransactions();
-  }, [page, rowsPerPage, search]);
+    if (!active) return;
+    const interval = setInterval(fetchTransactions, 3000);
+    return () => clearInterval(interval);
+  }, [page, rowsPerPage, search, active]);
 
   const statusColor = (status) => {
     switch (status) {

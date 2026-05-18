@@ -18,6 +18,8 @@ router.get('/bank', (req, res) => {
     );
   }
 
+  filtered = [...filtered].reverse();
+
   const start = (page - 1) * limit;
   const paginated = filtered.slice(start, start + parseInt(limit));
 

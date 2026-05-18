@@ -6,46 +6,46 @@ import { fileURLToPath } from 'url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = path.join(__dirname, '../../data');
+const TTL_MS = 1000;
 
-let bankTransactionsCache = null;
-let paymentsCache = null;
-let settlementsCache = null;
-let lastLoadTime = null;
+const cache = {
+  bank: { data: null, loadedAt: 0 },
+  payments: { data: null, loadedAt: 0 },
+  settlements: { data: null, loadedAt: 0 }
+};
 
-function shouldReload() {
-  if (!lastLoadTime) return true;
-  return (Date.now() - lastLoadTime) > 30000;
+function isFresh(entry) {
+  return entry.data !== null && (Date.now() - entry.loadedAt) < TTL_MS;
 }
 
 export function loadBankTransactions() {
-  if (bankTransactionsCache && !shouldReload()) return bankTransactionsCache;
+  if (isFresh(cache.bank)) return cache.bank.data;
   const csv = fs.readFileSync(path.join(DATA_DIR, 'bank_transactions.csv'), 'utf-8');
   const result = parse(csv, { header: true, dynamicTyping: true });
-  bankTransactionsCache = result.data.filter(r => r.id);
-  lastLoadTime = Date.now();
-  return bankTransactionsCache;
+  cache.bank.data = result.data.filter(r => r.id);
+  cache.bank.loadedAt = Date.now();
+  return cache.bank.data;
 }
 
 export function loadPayments() {
-  if (paymentsCache && !shouldReload()) return paymentsCache;
+  if (isFresh(cache.payments)) return cache.payments.data;
   const csv = fs.readFileSync(path.join(DATA_DIR, 'payments.csv'), 'utf-8');
   const result = parse(csv, { header: true, dynamicTyping: true });
-  paymentsCache = result.data.filter(r => r.id);
-  lastLoadTime = Date.now();
-  return paymentsCache;
+  cache.payments.data = result.data.filter(r => r.id);
+  cache.payments.loadedAt = Date.now();
+  return cache.payments.data;
 }
 
 export function loadSettlements() {
-  if (settlementsCache && !shouldReload()) return settlementsCache;
+  if (isFresh(cache.settlements)) return cache.settlements.data;
   const raw = fs.readFileSync(path.join(DATA_DIR, 'settlements.json'), 'utf-8');
-  settlementsCache = JSON.parse(raw);
-  lastLoadTime = Date.now();
-  return settlementsCache;
+  cache.settlements.data = JSON.parse(raw);
+  cache.settlements.loadedAt = Date.now();
+  return cache.settlements.data;
 }
 
 export function invalidateCache() {
-  bankTransactionsCache = null;
-  paymentsCache = null;
-  settlementsCache = null;
-  lastLoadTime = null;
+  cache.bank = { data: null, loadedAt: 0 };
+  cache.payments = { data: null, loadedAt: 0 };
+  cache.settlements = { data: null, loadedAt: 0 };
 }

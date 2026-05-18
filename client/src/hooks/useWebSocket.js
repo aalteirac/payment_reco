@@ -7,7 +7,8 @@ export function useWebSocket(url) {
 
   const connect = useCallback(() => {
     const protocol = window.location.protocol === 'https:' ? 'wss:' : 'ws:';
-    const wsUrl = url || `${protocol}//${window.location.host}/ws`;
+    const host = window.location.hostname;
+    const wsUrl = url || `${protocol}//${host}:4000/ws`;
     const ws = new WebSocket(wsUrl);
 
     ws.onopen = () => setConnected(true);
