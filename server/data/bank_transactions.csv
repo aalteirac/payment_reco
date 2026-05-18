@@ -5920,3 +5920,174 @@ f628bf63-cd70-4266-8f2f-aa4d63d6df8e,TXN-00105897,2026-05-18T21:48:07.261,9661.9
 72860382-701f-43c4-9bd9-2a0661e2f4b8,TXN-00105898,2026-05-18T21:48:07.261,5079.29,USD,PayPal Holdings,invoice,"Payment from PayPal Holdings",settled
 a1ca4b18-1f32-40c3-8375-386e57224952,TXN-00105899,2026-05-18T21:48:07.261,4579.43,USD,Worldpay Ltd,marketplace,"Payment from Worldpay Ltd",settled
 f75a80d3-4e6c-4e63-966d-2d03c23c3948,TXN-00105900,2026-05-18T21:48:07.261,2204.27,USD,Adyen NV,ecommerce,"Payment from Adyen NV",settled
+e1596f18-b603-45c6-9ec8-b246180123d9,TXN-00105901,2026-05-18T21:48:08.262,8414.17,USD,Worldpay Ltd,subscription,"Payment from Worldpay Ltd",settled
+25a91258-2d98-44a5-885f-c9c7093c4f0b,TXN-00105902,2026-05-18T21:48:08.262,8554.27,USD,Worldpay Ltd,subscription,"Payment from Worldpay Ltd",settled
+cabe563c-151f-4523-9b3f-0b784d0e3c65,TXN-00105903,2026-05-18T21:48:08.262,4919.10,USD,Worldpay Ltd,transfer,"Payment from Worldpay Ltd",settled
+74a4eea6-09c7-4d3a-9126-b971f55f3c3f,TXN-00105904,2026-05-18T21:48:08.262,2923.57,USD,Stripe Inc,ecommerce,"Payment from Stripe Inc",settled
+ca18182c-4faf-442e-94b3-f18eba855824,TXN-00105905,2026-05-18T21:48:08.262,167.53,USD,Checkout.com,invoice,"Payment from Checkout.com",settled
+642e610f-c88b-498a-97eb-503fbc558746,TXN-00105906,2026-05-18T21:48:08.262,9410.35,USD,Stripe Inc,transfer,"Payment from Stripe Inc",settled
+aead3b99-379a-4e6f-958c-ea1b7c1d7a24,TXN-00105907,2026-05-18T21:48:08.262,7461.11,USD,PayPal Holdings,marketplace,"Payment from PayPal Holdings",settled
+c4dfa65a-9053-4970-9dbb-23b86ac03acb,TXN-00105908,2026-05-18T21:48:08.262,1109.75,USD,Checkout.com,invoice,"Payment from Checkout.com",settled
+31cf2ea6-6b85-4eb7-9163-5492a690fe0a,TXN-00105909,2026-05-18T21:48:08.262,3840.38,USD,PayPal Holdings,marketplace,"Payment from PayPal Holdings",settled
+15edb243-5991-4bd7-93de-5507978244a2,TXN-00105910,2026-05-18T21:48:08.262,1334.17,USD,Square Payments,marketplace,"Payment from Square Payments",settled
+d365ffd4-6f16-4572-a262-1ecb6618dbac,TXN-00105911,2026-05-18T21:48:09.262,9564.25,USD,Adyen NV,ecommerce,"Payment from Adyen NV",settled
+59679a23-39c5-4e44-83dc-6f92763883ae,TXN-00105912,2026-05-18T21:48:09.262,8039.02,USD,Stripe Inc,ecommerce,"Payment from Stripe Inc",settled
+933be931-8596-4556-8c1b-6ab46e1b4349,TXN-00105913,2026-05-18T21:48:09.262,8135.26,USD,PayPal Holdings,transfer,"Payment from PayPal Holdings",settled
+b168f8ca-527d-4654-97f2-b0a5b19efc14,TXN-00105914,2026-05-18T21:48:09.262,4319.30,USD,PayPal Holdings,ecommerce,"Payment from PayPal Holdings",settled
+56a20fa1-48d3-489f-bc31-045dd6b3d0e2,TXN-00105915,2026-05-18T21:48:09.262,6505.64,USD,Checkout.com,subscription,"Payment from Checkout.com",settled
+b0a6807c-ec1a-440f-bf71-28b64aece908,TXN-00105916,2026-05-18T21:48:09.262,3879.80,USD,Square Payments,marketplace,"Payment from Square Payments",settled
+2ae1f540-e175-4d57-b300-368b32bfecf9,TXN-00105917,2026-05-18T21:48:09.262,6560.42,USD,PayPal Holdings,subscription,"Payment from PayPal Holdings",settled
+256e15c2-3f25-44d1-9629-c9aac4b4d6d2,TXN-00105918,2026-05-18T21:48:09.262,9034.34,USD,Square Payments,transfer,"Payment from Square Payments",settled
+8ae7fc1c-d6bf-4351-bb42-bb60b9989291,TXN-00105919,2026-05-18T21:48:09.262,4772.32,USD,Worldpay Ltd,marketplace,"Payment from Worldpay Ltd",settled
+7fb5756a-1782-49ae-a279-dee340ec2643,TXN-00105920,2026-05-18T21:48:09.262,3352.62,USD,Stripe Inc,invoice,"Payment from Stripe Inc",settled
+fd26f051-c25f-44d4-9412-7424edf27f35,TXN-00105921,2026-05-18T21:48:10.264,3754.25,USD,Checkout.com,marketplace,"Payment from Checkout.com",settled
+62c84edb-09d5-46a0-adb4-31822a290ad8,TXN-00105922,2026-05-18T21:48:10.264,5850.37,USD,PayPal Holdings,marketplace,"Payment from PayPal Holdings",settled
+0da6e959-876c-4282-b9d7-b248a2b39233,TXN-00105923,2026-05-18T21:48:10.264,3495.86,USD,Stripe Inc,ecommerce,"Payment from Stripe Inc",settled
+be86573e-839b-4cb7-9219-c4ee8515cc58,TXN-00105924,2026-05-18T21:48:10.264,7599.64,USD,Square Payments,marketplace,"Payment from Square Payments",settled
+3487d7e1-7ab6-4a91-af73-91a5a162a742,TXN-00105925,2026-05-18T21:48:10.265,472.04,USD,PayPal Holdings,transfer,"Payment from PayPal Holdings",settled
+499e6b93-f045-4cb0-9450-e26b2cee7303,TXN-00105926,2026-05-18T21:48:10.265,6080.42,USD,Adyen NV,subscription,"Payment from Adyen NV",settled
+66cd0602-6385-45ec-9aff-0c4cff5ec457,TXN-00105927,2026-05-18T21:48:10.265,8594.42,USD,Worldpay Ltd,ecommerce,"Payment from Worldpay Ltd",settled
+187d9ae1-3307-4285-98cc-28dd5a9f43e6,TXN-00105928,2026-05-18T21:48:10.265,9998.43,USD,Stripe Inc,marketplace,"Payment from Stripe Inc",settled
+9649e5eb-1aeb-467e-9113-7e462551714d,TXN-00105929,2026-05-18T21:48:10.265,805.05,USD,Square Payments,marketplace,"Payment from Square Payments",settled
+1890b792-ecc3-4276-bcc3-6515cc8a6ca9,TXN-00105930,2026-05-18T21:48:10.265,1112.15,USD,PayPal Holdings,marketplace,"Payment from PayPal Holdings",settled
+8c7fa34b-ce7a-49de-a763-d50eb4b63107,TXN-00105931,2026-05-18T21:48:11.273,7965.94,USD,Stripe Inc,invoice,"Payment from Stripe Inc",settled
+8616ce03-9e8f-4856-8a71-7ebde4fc9267,TXN-00105932,2026-05-18T21:48:11.273,8289.47,USD,Stripe Inc,subscription,"Payment from Stripe Inc",settled
+4e62ad5a-6ae2-4061-bb57-4e3a584074b2,TXN-00105933,2026-05-18T21:48:11.273,81.37,USD,Adyen NV,invoice,"Payment from Adyen NV",settled
+ae656628-8717-41e0-b3bf-0e24448e185f,TXN-00105934,2026-05-18T21:48:11.273,9306.54,USD,Checkout.com,transfer,"Payment from Checkout.com",settled
+5f11123c-a817-4627-a76e-dab822e53d4f,TXN-00105935,2026-05-18T21:48:11.273,8429.52,USD,Checkout.com,invoice,"Payment from Checkout.com",settled
+fd2d6fcc-0e64-43f9-a3f2-201e634b7d1f,TXN-00105936,2026-05-18T21:48:11.273,638.70,USD,PayPal Holdings,invoice,"Payment from PayPal Holdings",settled
+ce78f468-7635-4fa4-9c3d-c398a9c57417,TXN-00105937,2026-05-18T21:48:11.273,2306.13,USD,Adyen NV,ecommerce,"Payment from Adyen NV",settled
+d2a2367a-d135-480a-8f38-b421ad5a23f9,TXN-00105938,2026-05-18T21:48:11.273,5640.17,USD,Checkout.com,marketplace,"Payment from Checkout.com",settled
+f956b544-c034-41b7-8382-cd12def81fac,TXN-00105939,2026-05-18T21:48:11.273,7143.95,USD,Stripe Inc,transfer,"Payment from Stripe Inc",settled
+edf76a14-0119-428c-b4b9-8bca303e3e33,TXN-00105940,2026-05-18T21:48:11.273,3015.52,USD,Square Payments,subscription,"Payment from Square Payments",settled
+4de0355b-acaf-459a-8c11-82b341c6c044,TXN-00105941,2026-05-18T21:48:12.278,8374.79,USD,PayPal Holdings,marketplace,"Payment from PayPal Holdings",settled
+8dda7ae1-c85d-4ae0-9df7-d4218bbe931a,TXN-00105942,2026-05-18T21:48:12.279,7091.18,USD,Square Payments,ecommerce,"Payment from Square Payments",settled
+b8be2bae-e7ba-4e78-b3d2-a82fd230c1f8,TXN-00105943,2026-05-18T21:48:12.279,3680.35,USD,Checkout.com,marketplace,"Payment from Checkout.com",settled
+8aa66b31-314b-48a4-a78b-3b715826d432,TXN-00105944,2026-05-18T21:48:12.279,1405.12,USD,Adyen NV,ecommerce,"Payment from Adyen NV",settled
+8ec57db9-5e86-4ed2-98b4-8df5d55da27f,TXN-00105945,2026-05-18T21:48:12.279,132.96,USD,Stripe Inc,ecommerce,"Payment from Stripe Inc",settled
+c5edee64-6ff8-4ddc-9c21-ac65a5f77413,TXN-00105946,2026-05-18T21:48:12.279,9280.73,USD,Checkout.com,ecommerce,"Payment from Checkout.com",settled
+af118afd-bec2-4a5c-867d-67a612790da3,TXN-00105947,2026-05-18T21:48:12.279,5965.37,USD,Square Payments,subscription,"Payment from Square Payments",settled
+bb60bc1c-2148-43ca-9de9-65e62324ffec,TXN-00105948,2026-05-18T21:48:12.279,1090.28,USD,Stripe Inc,marketplace,"Payment from Stripe Inc",settled
+4230955c-bb66-4b1f-aa99-f209b8a07663,TXN-00105949,2026-05-18T21:48:12.279,9282.74,USD,Worldpay Ltd,invoice,"Payment from Worldpay Ltd",settled
+0b57c4be-c5e3-4517-8441-87e1987d8f76,TXN-00105950,2026-05-18T21:48:12.279,1371.20,USD,Stripe Inc,invoice,"Payment from Stripe Inc",settled
+49c4aa3d-bb89-443e-b9ab-e6940166665e,TXN-00105951,2026-05-18T21:48:13.273,320.98,USD,Worldpay Ltd,ecommerce,"Payment from Worldpay Ltd",settled
+7767101b-49f8-485e-b284-54188531a6a7,TXN-00105952,2026-05-18T21:48:13.273,1166.64,USD,Stripe Inc,marketplace,"Payment from Stripe Inc",settled
+dc7b3b75-28f4-411b-9656-d9e2a84a57d1,TXN-00105953,2026-05-18T21:48:13.273,8035.59,USD,Square Payments,marketplace,"Payment from Square Payments",settled
+ffcc8fa2-5371-415d-888f-0a962d330269,TXN-00105954,2026-05-18T21:48:13.273,1789.19,USD,Square Payments,invoice,"Payment from Square Payments",settled
+8d5bf432-4e34-405d-b67c-14e767f7183e,TXN-00105955,2026-05-18T21:48:13.273,7048.60,USD,Checkout.com,invoice,"Payment from Checkout.com",settled
+5534ff3c-aac5-4e2b-89b7-1a297a88d259,TXN-00105956,2026-05-18T21:48:13.273,5015.60,USD,Adyen NV,transfer,"Payment from Adyen NV",settled
+5c05853b-b4cd-48e0-9a21-51d46598fb2d,TXN-00105957,2026-05-18T21:48:13.273,8823.57,USD,Checkout.com,marketplace,"Payment from Checkout.com",settled
+ba4f67fd-4fdb-4577-aacf-4662e343350c,TXN-00105958,2026-05-18T21:48:13.273,3095.04,USD,Worldpay Ltd,invoice,"Payment from Worldpay Ltd",settled
+139719a4-7a94-47c8-a666-f9c659c3d3d1,TXN-00105959,2026-05-18T21:48:13.273,4057.92,USD,Square Payments,marketplace,"Payment from Square Payments",settled
+410513dd-0b4c-4e20-9732-3ff740532def,TXN-00105960,2026-05-18T21:48:13.273,1333.85,USD,PayPal Holdings,marketplace,"Payment from PayPal Holdings",settled
+7f1838a0-8038-4c54-bfa6-e9b244de9764,TXN-00105961,2026-05-18T21:48:14.282,9360.66,USD,Checkout.com,ecommerce,"Payment from Checkout.com",settled
+dc2328e5-6a15-475a-bf86-95c9e00f7f89,TXN-00105962,2026-05-18T21:48:14.282,903.85,USD,Square Payments,ecommerce,"Payment from Square Payments",settled
+bd2bed82-614d-47fb-88d9-fb08fea82e52,TXN-00105963,2026-05-18T21:48:14.282,8643.43,USD,Checkout.com,ecommerce,"Payment from Checkout.com",settled
+801e9f03-f80b-49d7-8f30-30ca45576c7b,TXN-00105964,2026-05-18T21:48:14.282,8409.39,USD,Worldpay Ltd,ecommerce,"Payment from Worldpay Ltd",settled
+d22b31f3-3a97-4e26-afc4-f2739bae76de,TXN-00105965,2026-05-18T21:48:14.282,4080.78,USD,PayPal Holdings,subscription,"Payment from PayPal Holdings",settled
+0c782752-fcdf-4657-855d-b148e35ca0a6,TXN-00105966,2026-05-18T21:48:14.282,9312.60,USD,Checkout.com,marketplace,"Payment from Checkout.com",settled
+2437c417-d077-4053-b721-2598fc0cc4bd,TXN-00105967,2026-05-18T21:48:14.282,6196.79,USD,Square Payments,invoice,"Payment from Square Payments",settled
+0efa830c-8cb7-4d31-8704-49d6385f3970,TXN-00105968,2026-05-18T21:48:14.282,3350.82,USD,Stripe Inc,marketplace,"Payment from Stripe Inc",settled
+bf8d9704-c010-46f0-aede-99435beb8621,TXN-00105969,2026-05-18T21:48:14.282,9984.06,USD,Adyen NV,ecommerce,"Payment from Adyen NV",settled
+af058c68-1d87-4e08-9c01-452c734b193c,TXN-00105970,2026-05-18T21:48:14.282,3799.96,USD,Stripe Inc,invoice,"Payment from Stripe Inc",settled
+893cb42e-5c81-4a55-9c69-fa383cc681ab,TXN-00105971,2026-05-18T21:48:15.283,2883.50,USD,Stripe Inc,invoice,"Payment from Stripe Inc",settled
+3936bab8-bca4-492f-8c08-74f2aa412e9d,TXN-00105972,2026-05-18T21:48:15.283,7427.98,USD,Worldpay Ltd,transfer,"Payment from Worldpay Ltd",settled
+6118b9ac-995c-40d5-bd72-bcab7e1588ef,TXN-00105973,2026-05-18T21:48:15.283,2635.13,USD,Stripe Inc,marketplace,"Payment from Stripe Inc",settled
+b4357652-07a9-45e7-b70c-e01140a9fdca,TXN-00105974,2026-05-18T21:48:15.283,9238.87,USD,Worldpay Ltd,transfer,"Payment from Worldpay Ltd",settled
+f03977e6-be95-4697-836c-0a369a785837,TXN-00105975,2026-05-18T21:48:15.283,1981.63,USD,Checkout.com,invoice,"Payment from Checkout.com",settled
+3ca3aea5-0cc9-47fb-9984-d82bd82be331,TXN-00105976,2026-05-18T21:48:15.283,4115.12,USD,Worldpay Ltd,invoice,"Payment from Worldpay Ltd",settled
+06dfcf9f-f80f-44a0-8139-fe4421f51454,TXN-00105977,2026-05-18T21:48:15.283,9659.26,USD,Stripe Inc,marketplace,"Payment from Stripe Inc",settled
+77274c20-f9dd-44bb-bc9e-2e139f4bfe0d,TXN-00105978,2026-05-18T21:48:15.283,2761.14,USD,Adyen NV,invoice,"Payment from Adyen NV",settled
+3f47061f-555f-4750-955a-dd7280be0ba8,TXN-00105979,2026-05-18T21:48:15.283,6410.88,USD,Square Payments,invoice,"Payment from Square Payments",settled
+028d586c-8592-4051-98f3-01fbd846fb8d,TXN-00105980,2026-05-18T21:48:15.283,7418.15,USD,Worldpay Ltd,subscription,"Payment from Worldpay Ltd",settled
+7219bd9a-ba4f-4089-ad7d-935a6dc518ca,TXN-00105981,2026-05-18T21:48:16.279,9263.76,USD,Stripe Inc,transfer,"Payment from Stripe Inc",settled
+09bdeed7-2dbe-4f01-ab87-c053ba9a4072,TXN-00105982,2026-05-18T21:48:16.279,6940.76,USD,PayPal Holdings,marketplace,"Payment from PayPal Holdings",settled
+5b4dc469-d907-4f67-aea8-a251934b67d9,TXN-00105983,2026-05-18T21:48:16.279,8363.77,USD,Worldpay Ltd,invoice,"Payment from Worldpay Ltd",settled
+131ce0e5-ab05-446c-b524-37708d514b71,TXN-00105984,2026-05-18T21:48:16.279,6891.06,USD,Checkout.com,invoice,"Payment from Checkout.com",settled
+f02c67f3-46d6-4077-8780-3d69cc8f0c6f,TXN-00105985,2026-05-18T21:48:16.279,6310.74,USD,Stripe Inc,invoice,"Payment from Stripe Inc",settled
+5a81e19f-dbd5-4041-bb10-1ea5c8802c07,TXN-00105986,2026-05-18T21:48:16.279,4338.08,USD,PayPal Holdings,subscription,"Payment from PayPal Holdings",settled
+3461c104-78c8-4c8f-898c-2cbd869da58e,TXN-00105987,2026-05-18T21:48:16.279,7776.93,USD,Adyen NV,ecommerce,"Payment from Adyen NV",settled
+5a4de97a-edf8-4bba-8d6f-a62b7f7c0972,TXN-00105988,2026-05-18T21:48:16.279,4305.94,USD,Worldpay Ltd,marketplace,"Payment from Worldpay Ltd",settled
+4abe3ba2-76e7-4706-bf35-58c42a1c9272,TXN-00105989,2026-05-18T21:48:16.279,1753.41,USD,Square Payments,marketplace,"Payment from Square Payments",settled
+5c21ee96-bfa4-4a83-a86e-90e16715d296,TXN-00105990,2026-05-18T21:48:16.279,7799.35,USD,Checkout.com,subscription,"Payment from Checkout.com",settled
+c9d5a225-605d-4606-aaca-8bc52d7fccd7,TXN-00105991,2026-05-18T21:48:17.282,5614.33,USD,PayPal Holdings,transfer,"Payment from PayPal Holdings",settled
+8408f580-3ec1-4f6c-97f3-4d748f5f5d0d,TXN-00105992,2026-05-18T21:48:17.282,5053.71,USD,PayPal Holdings,invoice,"Payment from PayPal Holdings",settled
+7db3680a-dd55-4696-a014-fc49ea63b4c0,TXN-00105993,2026-05-18T21:48:17.282,1405.67,USD,PayPal Holdings,ecommerce,"Payment from PayPal Holdings",settled
+7b3fb3ce-5047-4cd2-86ff-f2bc4d93c946,TXN-00105994,2026-05-18T21:48:17.282,9952.65,USD,Checkout.com,invoice,"Payment from Checkout.com",settled
+3e3e1853-4808-4057-8fb8-96327736bd9f,TXN-00105995,2026-05-18T21:48:17.282,1299.25,USD,PayPal Holdings,marketplace,"Payment from PayPal Holdings",settled
+1bbb24aa-65bc-4cd3-adc9-c034bf34e244,TXN-00105996,2026-05-18T21:48:17.282,4059.20,USD,PayPal Holdings,subscription,"Payment from PayPal Holdings",settled
+01e74171-b5f7-4e0c-a03a-0272a7ee3b9d,TXN-00105997,2026-05-18T21:48:17.282,252.09,USD,PayPal Holdings,subscription,"Payment from PayPal Holdings",settled
+b734fd90-888c-4240-a3c7-1c9687a4efc3,TXN-00105998,2026-05-18T21:48:17.282,2133.34,USD,Worldpay Ltd,subscription,"Payment from Worldpay Ltd",settled
+311cbf23-ac14-49f7-a20a-19f81602e90f,TXN-00105999,2026-05-18T21:48:17.282,7204.96,USD,Checkout.com,invoice,"Payment from Checkout.com",settled
+1b0eefc5-8d5b-4229-b197-f9ebcd7277b6,TXN-00106000,2026-05-18T21:48:17.282,7527.96,USD,Checkout.com,marketplace,"Payment from Checkout.com",settled
+4a4dcf35-bd50-4f2f-97fc-084658a9d911,TXN-00106001,2026-05-18T21:48:18.283,3780.13,USD,Adyen NV,marketplace,"Payment from Adyen NV",settled
+8a077e53-e3fa-4387-8ed9-54f6444fc007,TXN-00106002,2026-05-18T21:48:18.283,4708.60,USD,Worldpay Ltd,invoice,"Payment from Worldpay Ltd",settled
+087b83dd-b515-4fa3-8cdc-e561e66759f0,TXN-00106003,2026-05-18T21:48:18.283,6547.23,USD,PayPal Holdings,ecommerce,"Payment from PayPal Holdings",settled
+2c536ba0-f14f-44bd-a22f-a8caf7aedab9,TXN-00106004,2026-05-18T21:48:18.283,2850.27,USD,Worldpay Ltd,transfer,"Payment from Worldpay Ltd",settled
+70c79a8a-7592-472a-a884-790b09173b84,TXN-00106005,2026-05-18T21:48:18.283,3488.58,USD,PayPal Holdings,ecommerce,"Payment from PayPal Holdings",settled
+1050a8f8-824e-44ab-acd8-899ffb018ac0,TXN-00106006,2026-05-18T21:48:18.283,8396.35,USD,PayPal Holdings,invoice,"Payment from PayPal Holdings",settled
+e3e084e8-c6fa-4a69-a18b-3a6fe122d1cb,TXN-00106007,2026-05-18T21:48:18.283,2906.43,USD,Worldpay Ltd,subscription,"Payment from Worldpay Ltd",settled
+7cd27b7f-41a8-434b-b245-034ec98e8490,TXN-00106008,2026-05-18T21:48:18.283,7494.08,USD,Square Payments,invoice,"Payment from Square Payments",settled
+15bcf50e-63b9-4e15-835d-c49b3724c2d8,TXN-00106009,2026-05-18T21:48:18.283,4507.57,USD,Worldpay Ltd,transfer,"Payment from Worldpay Ltd",settled
+9d41b9c4-a59c-4427-926a-bd029c9e5d36,TXN-00106010,2026-05-18T21:48:18.283,5895.59,USD,Square Payments,marketplace,"Payment from Square Payments",settled
+3b4eadc4-97df-4b4e-909b-31e80aaee2ca,TXN-00106011,2026-05-18T21:48:19.283,9257.79,USD,Stripe Inc,invoice,"Payment from Stripe Inc",settled
+65b24dc8-412d-47cb-b5bc-e39a578808e1,TXN-00106012,2026-05-18T21:48:19.283,9108.72,USD,Square Payments,ecommerce,"Payment from Square Payments",settled
+4fc56ec5-fcd3-4c9a-b187-49ae7a98c0f9,TXN-00106013,2026-05-18T21:48:19.283,3278.07,USD,Checkout.com,marketplace,"Payment from Checkout.com",settled
+ed6807af-a51a-4df7-a239-86f19f89b9b0,TXN-00106014,2026-05-18T21:48:19.283,2464.17,USD,Stripe Inc,subscription,"Payment from Stripe Inc",settled
+96522321-5220-4066-8ada-945da1a9f426,TXN-00106015,2026-05-18T21:48:19.283,2962.55,USD,Worldpay Ltd,subscription,"Payment from Worldpay Ltd",settled
+16ee1649-0f35-4022-aedb-74a905c71a49,TXN-00106016,2026-05-18T21:48:19.283,8697.71,USD,Checkout.com,invoice,"Payment from Checkout.com",settled
+d335c852-a64b-483e-9836-fcd2341e8c2d,TXN-00106017,2026-05-18T21:48:19.283,9002.93,USD,Stripe Inc,invoice,"Payment from Stripe Inc",settled
+773642ef-4d6d-46df-a971-24502bf8bf03,TXN-00106018,2026-05-18T21:48:19.283,1674.48,USD,PayPal Holdings,invoice,"Payment from PayPal Holdings",settled
+610f5dec-db68-4ecd-b683-3973aa526a80,TXN-00106019,2026-05-18T21:48:19.283,9718.62,USD,Checkout.com,subscription,"Payment from Checkout.com",settled
+7e682512-2602-4e3a-b595-8ebe08db77dc,TXN-00106020,2026-05-18T21:48:19.283,2178.39,USD,Stripe Inc,transfer,"Payment from Stripe Inc",settled
+9f02f259-4f8e-4bc2-b0e4-2d6ce0b56087,TXN-CONFLICT-000015,2026-05-18T21:48:20.204,1022.13,USD,Stripe Inc,ecommerce,"Conflict payment - ecommerce",settled
+612d63bb-59c6-425d-95f0-4228ffa7dba0,TXN-00106021,2026-05-18T21:48:20.293,2183.05,USD,Adyen NV,invoice,"Payment from Adyen NV",settled
+a337be31-46cc-405e-aa71-ce6dbfb3ffa5,TXN-00106022,2026-05-18T21:48:20.293,8350.13,USD,Stripe Inc,marketplace,"Payment from Stripe Inc",settled
+3b798894-8fd1-49ad-b670-b75fd82f704e,TXN-00106023,2026-05-18T21:48:20.293,3357.21,USD,Checkout.com,subscription,"Payment from Checkout.com",settled
+9db35a12-a39b-4c44-be06-d18c17fc8015,TXN-00106024,2026-05-18T21:48:20.293,7711.96,USD,Adyen NV,invoice,"Payment from Adyen NV",settled
+b5cf574f-ff4f-4f0a-b4c5-b538175fc29e,TXN-00106025,2026-05-18T21:48:20.293,7870.04,USD,Adyen NV,transfer,"Payment from Adyen NV",settled
+c7f015c3-9e6f-47cb-af44-195da180ca19,TXN-00106026,2026-05-18T21:48:20.293,839.46,USD,Worldpay Ltd,ecommerce,"Payment from Worldpay Ltd",settled
+b22a934b-7b0e-4332-a3e3-fe863bbbb006,TXN-00106027,2026-05-18T21:48:20.293,9579.16,USD,Stripe Inc,transfer,"Payment from Stripe Inc",settled
+dfa504be-4556-4e3e-aef5-7d5c579c7951,TXN-00106028,2026-05-18T21:48:20.293,4037.30,USD,PayPal Holdings,invoice,"Payment from PayPal Holdings",settled
+cdb1b039-42c4-4b6a-816f-fe8605aa5079,TXN-00106029,2026-05-18T21:48:20.293,8755.30,USD,Square Payments,transfer,"Payment from Square Payments",settled
+4b265c23-483f-4eb4-b468-e8f638882b79,TXN-00106030,2026-05-18T21:48:20.293,9323.63,USD,Square Payments,invoice,"Payment from Square Payments",settled
+38891b65-44a2-4fbc-85b1-842683ac201e,TXN-00106031,2026-05-18T21:48:21.288,964.37,USD,PayPal Holdings,ecommerce,"Payment from PayPal Holdings",settled
+26bc0e81-3b9c-4917-b6aa-71abef198981,TXN-00106032,2026-05-18T21:48:21.288,4074.57,USD,Worldpay Ltd,invoice,"Payment from Worldpay Ltd",settled
+e3139db3-5866-4742-8838-db32df41f641,TXN-00106033,2026-05-18T21:48:21.288,7320.21,USD,Square Payments,transfer,"Payment from Square Payments",settled
+96c71d63-f4d0-43bb-9517-6ac316975da2,TXN-00106034,2026-05-18T21:48:21.288,9643.08,USD,Worldpay Ltd,subscription,"Payment from Worldpay Ltd",settled
+e1dd143f-8417-46f3-851e-6afc43276668,TXN-00106035,2026-05-18T21:48:21.288,817.54,USD,Worldpay Ltd,marketplace,"Payment from Worldpay Ltd",settled
+63c0961e-81a4-42e4-aca4-afac36674388,TXN-00106036,2026-05-18T21:48:21.288,9309.77,USD,Stripe Inc,subscription,"Payment from Stripe Inc",settled
+c690ca3e-8e8b-422b-a71b-a649b2c01aa7,TXN-00106037,2026-05-18T21:48:21.288,609.43,USD,Worldpay Ltd,ecommerce,"Payment from Worldpay Ltd",settled
+5ef69180-2269-4b11-a495-d29d12172f1c,TXN-00106038,2026-05-18T21:48:21.288,8773.95,USD,Square Payments,ecommerce,"Payment from Square Payments",settled
+f21b0e29-cc3b-4270-9fe6-84c80becd4d8,TXN-00106039,2026-05-18T21:48:21.288,9240.23,USD,Stripe Inc,invoice,"Payment from Stripe Inc",settled
+5ff93a4a-7d32-49d4-ab54-f47914d2b4d1,TXN-00106040,2026-05-18T21:48:21.288,1152.46,USD,Square Payments,invoice,"Payment from Square Payments",settled
+164df0c7-d9c2-49d0-be8d-ed4f56ceb752,TXN-00106041,2026-05-18T21:48:22.285,9524.73,USD,Square Payments,ecommerce,"Payment from Square Payments",settled
+c22fc18d-4a6f-4d66-a432-f6c63359d6d5,TXN-00106042,2026-05-18T21:48:22.285,7377.03,USD,Adyen NV,transfer,"Payment from Adyen NV",settled
+fb88605d-4470-458c-9cb0-94fb3fd1943d,TXN-00106043,2026-05-18T21:48:22.285,9184.02,USD,Worldpay Ltd,ecommerce,"Payment from Worldpay Ltd",settled
+3d0ff056-eb2a-4f1b-9a3d-deb0f79111e2,TXN-00106044,2026-05-18T21:48:22.285,2521.68,USD,Stripe Inc,invoice,"Payment from Stripe Inc",settled
+f97b260b-6656-4083-89a1-4b532bb3bd79,TXN-00106045,2026-05-18T21:48:22.285,8646.98,USD,Checkout.com,ecommerce,"Payment from Checkout.com",settled
+3b458327-7a79-45bf-ae38-81814e9364b9,TXN-00106046,2026-05-18T21:48:22.285,2865.09,USD,Checkout.com,ecommerce,"Payment from Checkout.com",settled
+06578422-c680-411f-a2b7-e6067dc30c0a,TXN-00106047,2026-05-18T21:48:22.285,521.02,USD,Stripe Inc,subscription,"Payment from Stripe Inc",settled
+8fb924b5-48bd-45bf-ab41-73d7c58ced48,TXN-00106048,2026-05-18T21:48:22.285,2593.79,USD,Worldpay Ltd,transfer,"Payment from Worldpay Ltd",settled
+53be4a89-017a-44e7-8b9b-319514f159a6,TXN-00106049,2026-05-18T21:48:22.285,5678.00,USD,Checkout.com,invoice,"Payment from Checkout.com",settled
+2db0fb46-53de-4a0d-a49d-b7b3eddf1d1a,TXN-00106050,2026-05-18T21:48:22.285,175.08,USD,Checkout.com,ecommerce,"Payment from Checkout.com",settled
+1a2d24df-992c-4900-b911-28011c9cddbd,TXN-00106051,2026-05-18T21:48:23.293,7656.91,USD,Square Payments,subscription,"Payment from Square Payments",settled
+b68775ad-d720-42fe-aba1-6990a5f84e19,TXN-00106052,2026-05-18T21:48:23.293,7614.35,USD,Worldpay Ltd,invoice,"Payment from Worldpay Ltd",settled
+692873b8-d21d-42dc-9f28-244c6bae5d4c,TXN-00106053,2026-05-18T21:48:23.293,9543.74,USD,Adyen NV,ecommerce,"Payment from Adyen NV",settled
+80289f8e-e70f-4656-895e-33b48d0d32ec,TXN-00106054,2026-05-18T21:48:23.293,1818.16,USD,Stripe Inc,invoice,"Payment from Stripe Inc",settled
+2de9f3d2-856f-4ff4-bf98-b1207a18b941,TXN-00106055,2026-05-18T21:48:23.293,6456.93,USD,Square Payments,marketplace,"Payment from Square Payments",settled
+87e72825-e4f8-4df3-946a-262445f6b760,TXN-00106056,2026-05-18T21:48:23.293,8518.10,USD,Adyen NV,transfer,"Payment from Adyen NV",settled
+9a3e3f52-ea7c-449e-917c-83e7189dd6b8,TXN-00106057,2026-05-18T21:48:23.293,8422.32,USD,Stripe Inc,ecommerce,"Payment from Stripe Inc",settled
+ceb82dd7-03e2-4ff3-b14b-c654274190a8,TXN-00106058,2026-05-18T21:48:23.293,3047.82,USD,Square Payments,marketplace,"Payment from Square Payments",settled
+58342b3a-9d74-4964-8f25-49661c90a15e,TXN-00106059,2026-05-18T21:48:23.293,7464.97,USD,Worldpay Ltd,ecommerce,"Payment from Worldpay Ltd",settled
+1fe6dfa5-1b2f-4f62-a9af-232da23044f1,TXN-00106060,2026-05-18T21:48:23.293,2392.94,USD,Worldpay Ltd,subscription,"Payment from Worldpay Ltd",settled
+24731124-ca09-4f70-a87c-d53473513ed1,TXN-00106061,2026-05-18T21:48:24.292,8602.02,USD,Square Payments,transfer,"Payment from Square Payments",settled
+a42378e6-c199-487c-a635-6e7c8625d228,TXN-00106062,2026-05-18T21:48:24.292,9965.87,USD,Adyen NV,marketplace,"Payment from Adyen NV",settled
+8abacffc-3abe-4519-b090-48b3d15883ba,TXN-00106063,2026-05-18T21:48:24.292,3825.28,USD,Adyen NV,transfer,"Payment from Adyen NV",settled
+dbe7fdfd-c31b-4aa4-ad9d-e46cccb3263b,TXN-00106064,2026-05-18T21:48:24.292,5972.79,USD,Stripe Inc,ecommerce,"Payment from Stripe Inc",settled
+891aafde-8faf-4f05-9b4b-24bc4cc0069d,TXN-00106065,2026-05-18T21:48:24.292,3159.76,USD,Checkout.com,marketplace,"Payment from Checkout.com",settled
+f1269fbc-7a49-4712-9b25-54ae15168b1c,TXN-00106066,2026-05-18T21:48:24.292,6502.93,USD,Adyen NV,transfer,"Payment from Adyen NV",settled
+0a7de829-6b83-43df-a1a0-e32757ba1fa9,TXN-00106067,2026-05-18T21:48:24.292,5909.68,USD,Square Payments,subscription,"Payment from Square Payments",settled
+847cb9d0-d2f8-4fdf-9dbf-a925f907a70e,TXN-00106068,2026-05-18T21:48:24.292,5128.24,USD,Square Payments,marketplace,"Payment from Square Payments",settled
+afd553e7-0ff9-4f7b-90bd-093b7f35b66d,TXN-00106069,2026-05-18T21:48:24.292,4991.67,USD,Stripe Inc,invoice,"Payment from Stripe Inc",settled
+f6395174-30a5-40e2-abe2-49dac8a32208,TXN-00106070,2026-05-18T21:48:24.292,7985.04,USD,Adyen NV,invoice,"Payment from Adyen NV",settled
